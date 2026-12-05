@@ -1,0 +1,450 @@
+{"moves": [1, 3, 2, 2, 6], "answer": "none", "id": "winner--classic--0", "task": "winner", "rules": "classic"}
+{"moves": [5, 5, 6, 1, 1, 1, 0, 0, 2, 4, 1, 3, 2, 2, 1, 1, 5], "answer": "none", "id": "winner--classic--1", "task": "winner", "rules": "classic"}
+{"moves": [4, 2, 0, 0, 3, 3, 6, 1], "answer": "none", "id": "winner--classic--2", "task": "winner", "rules": "classic"}
+{"moves": [2, 5, 5, 2, 3, 2, 6, 4, 5, 1, 6, 4, 5, 3, 2, 5, 0, 5, 3], "answer": "none", "id": "winner--classic--3", "task": "winner", "rules": "classic"}
+{"moves": [3, 2, 0, 2, 0, 4, 5, 1, 4, 4, 1, 6, 6, 2, 1], "answer": "none", "id": "winner--classic--4", "task": "winner", "rules": "classic"}
+{"moves": [4, 4, 0, 5, 2, 3, 1, 5, 6, 3, 2, 3, 2, 0, 2], "answer": "X", "id": "winner--classic--5", "task": "winner", "rules": "classic"}
+{"moves": [2, 3, 6, 4, 0, 1, 5, 3, 5, 3, 6, 3], "answer": "O", "id": "winner--classic--6", "task": "winner", "rules": "classic"}
+{"moves": [6, 5, 3, 5, 3, 1, 6, 4, 4, 0, 1, 1, 2, 3, 6, 4, 2], "answer": "X", "id": "winner--classic--7", "task": "winner", "rules": "classic"}
+{"moves": [4, 6, 3, 0, 0, 3, 5, 2, 3, 1, 4, 3, 5, 4, 6, 1, 1, 1, 6, 3, 2, 4, 3, 0, 2, 5, 2], "answer": "X", "id": "winner--classic--8", "task": "winner", "rules": "classic"}
+{"moves": [5, 3, 1, 0, 6, 0, 1, 2, 2, 5, 6, 5, 3, 0, 5, 5, 2, 3, 1, 3, 5, 6, 1], "answer": "X", "id": "winner--classic--9", "task": "winner", "rules": "classic"}
+{"moves": [6, 2, 3, 0, 4, 5, 2, 4, 3, 4, 3, 6, 2, 5, 5, 3, 5, 6, 0, 2, 4, 5, 4, 0, 6, 2], "answer": "O", "id": "winner--classic--10", "task": "winner", "rules": "classic"}
+{"moves": [0, 1, 2, 3, 5, 1, 2, 1, 0, 2, 2, 3, 5, 2, 0, 2, 3, 5, 6, 0, 5, 1], "answer": "O", "id": "winner--classic--11", "task": "winner", "rules": "classic"}
+{"moves": [1, 6, 0, 4, 6, 1, 4, 2, 6, 2, 6, 6, 5, 6, 2, 2, 5, 5, 5, 2, 0, 4, 4, 2, 1, 0, 1, 5, 3, 3, 4, 4, 3, 1, 0], "answer": "none", "id": "winner--classic--12", "task": "winner", "rules": "classic"}
+{"moves": [6, 4, 6, 4, 5, 4, 5, 6, 6, 0, 3, 3, 0, 0, 6, 1], "answer": "none", "id": "winner--classic--13", "task": "winner", "rules": "classic"}
+{"moves": [2, 1, 5, 2, 0, 5, 6, 0, 1, 1, 6, 5, 1, 5, 1, 2, 1, 2, 2, 0, 4, 6, 0, 0], "answer": "none", "id": "winner--classic--14", "task": "winner", "rules": "classic"}
+{"moves": [1, 0, 0, 6, 5, 4, 4, 0, 3, 0, 2, 0, 0, 3, 6, 1, 1, 1, 5, 2, 5, 2], "answer": "O", "id": "winner--classic--15", "task": "winner", "rules": "classic"}
+{"moves": [2, 0, 0, 1, 6, 5, 2, 4, 2, 2, 1, 6, 4, 6, 5, 4, 1, 4, 4, 0, 0, 6, 4, 0, 5, 1, 6, 1, 2, 1, 6, 0, 5, 2, 3], "answer": "X", "id": "winner--classic--16", "task": "winner", "rules": "classic"}
+{"moves": [6, 5, 3], "answer": "none", "id": "winner--classic--17", "task": "winner", "rules": "classic"}
+{"moves": [4, 1, 3, 6, 2, 5, 2, 4, 5, 0, 0, 2, 3, 0, 3, 2, 3], "answer": "X", "id": "winner--classic--18", "task": "winner", "rules": "classic"}
+{"moves": [2, 5, 6, 3, 1, 4, 3, 2, 6, 3, 1, 6, 0, 6, 6, 3, 5, 2, 1, 0, 5], "answer": "none", "id": "winner--classic--19", "task": "winner", "rules": "classic"}
+{"moves": [0, 1, 3, 3, 5, 4, 0, 5, 1, 0, 2, 1, 2, 1, 4, 6, 3, 0, 1, 6, 3, 5], "answer": "none", "id": "winner--classic--20", "task": "winner", "rules": "classic"}
+{"moves": [4], "answer": "none", "id": "winner--classic--21", "task": "winner", "rules": "classic"}
+{"moves": [3, 5, 0, 1, 3, 4, 5, 2, 1, 2, 4, 4, 0, 6, 0, 5], "answer": "none", "id": "winner--classic--22", "task": "winner", "rules": "classic"}
+{"moves": [], "answer": "none", "id": "winner--classic--23", "task": "winner", "rules": "classic"}
+{"moves": [0, 3, 0, 3], "answer": "none", "id": "winner--classic--24", "task": "winner", "rules": "classic"}
+{"moves": [3, 3, 6, 0, 4, 5, 3, 5, 4, 5, 4, 4, 3, 3, 4, 6], "answer": "O", "id": "winner--classic--25", "task": "winner", "rules": "classic"}
+{"moves": [0, 3, 2, 3, 4, 3, 4, 5, 2, 6, 2, 2, 0, 0, 4, 0, 1, 6, 2, 2, 6, 5, 0, 6, 3, 4, 0, 5, 4, 4, 6, 5], "answer": "O", "id": "winner--classic--26", "task": "winner", "rules": "classic"}
+{"moves": [1, 1, 1, 5, 2, 4, 0, 5, 0, 6, 2, 0, 2, 1, 0, 4, 2], "answer": "X", "id": "winner--classic--27", "task": "winner", "rules": "classic"}
+{"moves": [5, 6, 3, 4, 4, 3, 2, 0, 5, 3, 4, 0, 2, 3, 4, 3], "answer": "O", "id": "winner--classic--28", "task": "winner", "rules": "classic"}
+{"moves": [0, 6, 3, 0, 5, 5, 1, 2, 3, 4, 6, 6, 5, 2, 1, 4, 2, 2, 3, 1, 3], "answer": "X", "id": "winner--classic--29", "task": "winner", "rules": "classic"}
+{"moves": [6, 0, 6, 6, 4, 1, 2, 2, 0, 2, 4, 3, 6, 1, 4, 5, 0, 5], "answer": "none", "id": "winner--classic--30", "task": "winner", "rules": "classic"}
+{"moves": [3, 3, 1, 2, 6], "answer": "none", "id": "winner--classic--31", "task": "winner", "rules": "classic"}
+{"moves": [5, 5, 4, 6], "answer": "none", "id": "winner--classic--32", "task": "winner", "rules": "classic"}
+{"moves": [4, 6, 4], "answer": "none", "id": "winner--classic--33", "task": "winner", "rules": "classic"}
+{"moves": [1, 1, 1, 5, 5, 6, 2, 6, 3, 3, 2, 6, 6, 0, 5, 1, 6, 3, 2, 6, 2], "answer": "X", "id": "winner--classic--34", "task": "winner", "rules": "classic"}
+{"moves": [2, 5, 4, 1, 3, 1, 0, 1], "answer": "none", "id": "winner--classic--35", "task": "winner", "rules": "classic"}
+{"moves": [2, 6, 6, 2, 5, 4, 1, 5, 6, 0, 5, 3, 6, 0, 0, 6, 0, 2, 4, 2, 6, 0, 3, 2], "answer": "O", "id": "winner--classic--36", "task": "winner", "rules": "classic"}
+{"moves": [0, 3, 6, 5, 6, 1, 1, 0, 4, 5, 4, 0, 4, 5, 6, 4], "answer": "none", "id": "winner--classic--37", "task": "winner", "rules": "classic"}
+{"moves": [0, 1, 4, 0, 6, 6, 2, 2, 6, 4, 5, 3, 6, 5, 5, 1, 3, 1, 1, 0, 1, 1, 3, 4, 4, 3, 5, 0], "answer": "O", "id": "winner--classic--38", "task": "winner", "rules": "classic"}
+{"moves": [2, 5, 0, 2, 4, 3, 3, 5, 1, 2, 6, 1, 2, 3, 5, 2, 6, 2, 0, 6, 5, 0, 6, 6, 0, 6, 1, 3, 5, 4, 3], "answer": "X", "id": "winner--classic--39", "task": "winner", "rules": "classic"}
+{"moves": [5, 2, 6, 5, 0, 4], "answer": "none", "id": "winner--classic--40", "task": "winner", "rules": "classic"}
+{"moves": [3, 2, 2, 0, 6, 6, 1, 2, 1, 6, 1, 3, 5, 2, 6, 6, 5, 3, 6, 0, 2, 0, 3, 3, 5, 3, 2, 5, 0], "answer": "X", "id": "winner--classic--41", "task": "winner", "rules": "classic"}
+{"moves": [5, 2, 4, 0, 2, 3, 4, 5, 6, 4, 5, 2, 3, 5], "answer": "none", "id": "winner--classic--42", "task": "winner", "rules": "classic"}
+{"moves": [1, 0, 3, 1, 5, 2, 2, 4, 0, 0], "answer": "none", "id": "winner--classic--43", "task": "winner", "rules": "classic"}
+{"moves": [6, 5, 1, 2, 1, 5, 4, 6, 2, 6, 2, 1, 0, 3, 2, 1, 3, 3, 6, 4, 1, 0, 0, 4, 5, 4, 5, 1, 0, 4], "answer": "O", "id": "winner--classic--44", "task": "winner", "rules": "classic"}
+{"moves": [5, 6, 1, 0, 3, 4, 3, 4, 2, 1, 0, 2, 1, 4, 0, 0, 5, 4], "answer": "O", "id": "winner--classic--45", "task": "winner", "rules": "classic"}
+{"moves": [3, 6, 5, 3, 0, 1, 5, 1, 1, 6, 6, 6, 2, 2, 5, 3, 3, 1, 3, 6, 1, 4, 1, 3, 2, 5, 2, 5, 2, 0], "answer": "O", "id": "winner--classic--46", "task": "winner", "rules": "classic"}
+{"moves": [2, 1, 4, 3, 1, 2, 4, 5, 5, 3, 0, 0, 3, 1, 6, 2, 5, 3, 5, 1, 5], "answer": "X", "id": "winner--classic--47", "task": "winner", "rules": "classic"}
+{"moves": [3, 5, 4, 2, 0, 0, 4, 0, 0, 2, 1, 3, 2, 4, 5, 6, 4, 5, 5, 6, 0, 0, 3, 5, 5, 4, 3, 4, 3, 2, 1], "answer": "X", "id": "winner--classic--48", "task": "winner", "rules": "classic"}
+{"moves": [2, 1, 4, 3, 2, 3, 1, 0, 2, 5, 4, 3, 1, 2, 0, 2, 0, 1, 3], "answer": "none", "id": "winner--classic--49", "task": "winner", "rules": "classic"}
+{"moves": [2, 4, 2, 3, 1, 2, 5, 3], "answer": "none", "id": "winner--classic--50", "task": "winner", "rules": "classic"}
+{"moves": [3, 3, 0, 3, 0, 3, 2, 5, 4, 3], "answer": "O", "id": "winner--classic--51", "task": "winner", "rules": "classic"}
+{"moves": [0, 6, 5, 6, 1, 0, 2, 0, 1, 6, 2, 1, 6, 1, 5, 4, 6, 2, 4, 5, 4, 1, 4, 0, 4], "answer": "X", "id": "winner--classic--52", "task": "winner", "rules": "classic"}
+{"moves": [1, 3, 0, 1, 6, 3, 5, 0, 2, 0], "answer": "none", "id": "winner--classic--53", "task": "winner", "rules": "classic"}
+{"moves": [0, 3, 6, 5, 5, 3, 3, 5, 2, 4, 5, 0, 2, 0, 5, 4, 3, 2, 5, 6, 4], "answer": "X", "id": "winner--classic--54", "task": "winner", "rules": "classic"}
+{"moves": [6, 0, 6, 5, 2, 2, 6, 0, 5, 0, 4, 4, 3, 0], "answer": "O", "id": "winner--classic--55", "task": "winner", "rules": "classic"}
+{"moves": [1, 1, 6, 6, 3, 0, 0, 6, 1, 1, 3, 6, 3, 2, 5, 6], "answer": "O", "id": "winner--classic--56", "task": "winner", "rules": "classic"}
+{"moves": [1, 0, 2, 3, 6, 3, 5, 6, 2, 5, 4, 1, 2, 5, 0, 6], "answer": "none", "id": "winner--classic--57", "task": "winner", "rules": "classic"}
+{"moves": [3, 3, 3, 2, 4, 4, 3, 0, 6, 3, 6, 2, 4, 1, 3, 6, 4, 0, 0, 5, 2, 4, 6, 1], "answer": "O", "id": "winner--classic--58", "task": "winner", "rules": "classic"}
+{"moves": [5], "answer": "none", "id": "winner--classic--59", "task": "winner", "rules": "classic"}
+{"moves": [4, 3, 3, 0, 3], "answer": "none", "id": "winner--classic--60", "task": "winner", "rules": "classic"}
+{"moves": [6, 3, 0, 0, 3, 5, 2], "answer": "none", "id": "winner--classic--61", "task": "winner", "rules": "classic"}
+{"moves": [5, 3, 3, 5, 3, 6, 5, 5, 4, 5, 3, 2, 4, 6, 4, 2, 5, 6, 6, 6, 3], "answer": "X", "id": "winner--classic--62", "task": "winner", "rules": "classic"}
+{"moves": [0, 1, 1], "answer": "none", "id": "winner--classic--63", "task": "winner", "rules": "classic"}
+{"moves": [1, 5, 1, 3, 6, 5, 6, 6, 4, 1, 0, 2, 6, 3, 1, 3, 3, 0, 0, 1, 1, 6, 6, 4, 4, 4, 0, 4, 5, 2], "answer": "O", "id": "winner--classic--64", "task": "winner", "rules": "classic"}
+{"moves": [4, 6, 6, 3, 0, 2, 0, 0, 5, 6, 5, 3, 3, 6, 3, 5, 4, 4, 5, 4, 2, 0, 3, 3, 4, 5, 5, 6, 4, 1, 0, 0, 2], "answer": "X", "id": "winner--classic--65", "task": "winner", "rules": "classic"}
+{"moves": [5, 1, 3, 2, 3, 1, 4, 1, 4, 5, 2, 4, 6], "answer": "X", "id": "winner--classic--66", "task": "winner", "rules": "classic"}
+{"moves": [5, 3, 1], "answer": "none", "id": "winner--classic--67", "task": "winner", "rules": "classic"}
+{"moves": [3, 2, 1], "answer": "none", "id": "winner--classic--68", "task": "winner", "rules": "classic"}
+{"moves": [0, 4, 1, 3, 2, 2, 6, 2, 6, 0, 6], "answer": "none", "id": "winner--classic--69", "task": "winner", "rules": "classic"}
+{"moves": [4, 5, 0, 5, 0, 3, 6, 3, 6, 6, 0, 0, 6, 4, 4, 6, 6, 0, 4, 0, 5, 1], "answer": "none", "id": "winner--classic--70", "task": "winner", "rules": "classic"}
+{"moves": [4, 3, 5, 6, 0, 1, 5, 2, 2, 6, 1, 0, 6, 1, 3, 3, 6, 6, 0, 1, 6, 3, 2, 2, 4], "answer": "X", "id": "winner--classic--71", "task": "winner", "rules": "classic"}
+{"moves": [2, 2, 5, 6, 3, 2, 5, 5, 1, 1, 6, 6, 4], "answer": "X", "id": "winner--classic--72", "task": "winner", "rules": "classic"}
+{"moves": [1, 1, 6, 3, 3, 3, 3, 6, 4, 6, 5, 2, 0, 3, 1, 6, 0, 5, 6, 4, 0, 0, 2, 2, 3, 1, 4, 0, 4, 0, 2, 6, 1, 4, 5, 5, 4, 5, 5, 2], "answer": "O", "id": "winner--classic--73", "task": "winner", "rules": "classic"}
+{"moves": [0, 6, 2, 4, 4, 1, 5, 3, 3, 5, 1, 4], "answer": "none", "id": "winner--classic--74", "task": "winner", "rules": "classic"}
+{"moves": [2, 0, 0, 4, 2, 3, 5, 5, 5, 1, 4, 4, 2, 1, 0, 4, 4, 2, 4, 2, 6, 1, 0, 0, 5, 5], "answer": "none", "id": "winner--classic--75", "task": "winner", "rules": "classic"}
+{"moves": [1, 6, 5, 4, 4, 5, 5, 5, 4, 6, 4, 1, 2, 2, 2, 5, 6, 6, 5, 4, 6, 1, 6, 3, 4, 1, 0, 2, 1, 2, 3, 0, 1, 3, 2, 3, 0, 0], "answer": "O", "id": "winner--classic--76", "task": "winner", "rules": "classic"}
+{"moves": [1, 3, 1, 3, 0, 2, 5, 4, 3, 4, 4, 4, 6, 3, 6, 2, 4, 3, 5, 3, 4, 5, 5, 1, 1, 6, 1, 5, 5, 1, 6, 6, 6, 0, 0, 2, 2, 0], "answer": "O", "id": "winner--classic--77", "task": "winner", "rules": "classic"}
+{"moves": [2, 2, 1, 1, 6, 5, 3, 0, 0, 4, 2, 0, 6, 0, 3, 3], "answer": "none", "id": "winner--classic--78", "task": "winner", "rules": "classic"}
+{"moves": [6], "answer": "none", "id": "winner--classic--79", "task": "winner", "rules": "classic"}
+{"moves": [3, 5, 2, 5, 0], "answer": "none", "id": "winner--classic--80", "task": "winner", "rules": "classic"}
+{"moves": [5, 6, 6, 5, 2, 4, 5, 0, 5, 4, 0, 1, 4, 4, 4, 6, 0, 4, 5, 1, 3, 5, 0, 0, 6, 1, 0, 3, 2, 2, 6, 1], "answer": "O", "id": "winner--classic--81", "task": "winner", "rules": "classic"}
+{"moves": [4, 2, 3, 4, 0], "answer": "none", "id": "winner--classic--82", "task": "winner", "rules": "classic"}
+{"moves": [1, 2, 6, 0, 1, 2, 3, 5, 1, 0, 4, 2, 1], "answer": "X", "id": "winner--classic--83", "task": "winner", "rules": "classic"}
+{"moves": [0, 2, 3, 0, 2, 1, 3, 2, 2, 3, 6, 0, 0, 1, 1], "answer": "X", "id": "winner--classic--84", "task": "winner", "rules": "classic"}
+{"moves": [4, 1, 3, 4, 6, 4, 3], "answer": "none", "id": "winner--classic--85", "task": "winner", "rules": "classic"}
+{"moves": [0, 2, 4, 4, 5, 0, 1, 6, 4, 5, 6, 1, 2, 4], "answer": "none", "id": "winner--classic--86", "task": "winner", "rules": "classic"}
+{"moves": [6, 3, 6, 4, 2, 5, 1, 0, 0, 3, 2, 4, 2, 6, 5, 3, 2], "answer": "X", "id": "winner--classic--87", "task": "winner", "rules": "classic"}
+{"moves": [1, 4, 6, 4, 2, 0, 1, 5, 4, 4, 0, 2, 0, 3, 5, 0, 6], "answer": "none", "id": "winner--classic--88", "task": "winner", "rules": "classic"}
+{"moves": [3, 1], "answer": "none", "id": "winner--classic--89", "task": "winner", "rules": "classic"}
+{"moves": [0, 0, 5, 1, 3, 4, 5, 5, 3, 6, 3, 4, 0, 6, 5, 5, 0, 4, 0, 6, 6], "answer": "none", "id": "winner--classic--90", "task": "winner", "rules": "classic"}
+{"moves": [6, 3, 6, 4, 2, 3, 1, 6, 6, 6, 5, 0, 0, 3, 2, 1, 3, 0, 1, 5, 0, 6, 2, 5, 5, 2, 1, 0, 4, 5, 2, 5, 1, 1, 4, 3, 0, 3, 4], "answer": "X", "id": "winner--classic--91", "task": "winner", "rules": "classic"}
+{"moves": [5, 4, 1, 0, 1], "answer": "none", "id": "winner--classic--92", "task": "winner", "rules": "classic"}
+{"moves": [1, 5, 0, 1, 2, 4, 6, 1, 4, 5, 6, 2, 1, 6, 5, 0, 5, 5, 4, 4, 2, 5, 4, 3, 0, 3], "answer": "O", "id": "winner--classic--93", "task": "winner", "rules": "classic"}
+{"moves": [5, 0, 6, 2, 3, 6, 3], "answer": "none", "id": "winner--classic--94", "task": "winner", "rules": "classic"}
+{"moves": [4, 6, 0, 5, 1, 0, 2, 3, 4, 3, 2, 0, 3, 1, 2, 0, 4, 6, 0, 5, 1], "answer": "X", "id": "winner--classic--95", "task": "winner", "rules": "classic"}
+{"moves": [3, 0, 1, 1, 1, 2, 2, 0, 5, 5], "answer": "none", "id": "winner--classic--96", "task": "winner", "rules": "classic"}
+{"moves": [1, 0], "answer": "none", "id": "winner--classic--97", "task": "winner", "rules": "classic"}
+{"moves": [0, 3, 2, 6, 5, 0, 6, 1, 0, 6, 3, 0, 2, 4, 5, 3, 0, 0, 6], "answer": "none", "id": "winner--classic--98", "task": "winner", "rules": "classic"}
+{"moves": [1, 6, 4], "answer": "none", "id": "winner--classic--99", "task": "winner", "rules": "classic"}
+{"moves": [4, 5, 0, 4, 6, 6, 1, 4, 1, 5, 4, 2, 2, 3, 3, 5, 4, 3, 1, 1, 1, 6], "answer": "O", "id": "winner--classic--100", "task": "winner", "rules": "classic"}
+{"moves": [1, 2, 4, 3, 4, 5, 6, 2, 2, 4, 4, 6, 1, 1, 3, 2, 4, 2, 2, 3, 0, 5, 5, 6, 6, 1, 0, 1, 5, 5, 0, 4, 3], "answer": "X", "id": "winner--classic--101", "task": "winner", "rules": "classic"}
+{"moves": [1, 5, 1, 6, 0, 2, 1, 5, 3, 5, 5, 3, 4, 5, 2, 6, 4, 4, 2, 4, 2, 3, 2], "answer": "X", "id": "winner--classic--102", "task": "winner", "rules": "classic"}
+{"moves": [3, 6, 0, 3, 1, 0, 5, 1, 5, 1, 3, 4, 1, 1, 3, 5, 6, 6, 2], "answer": "X", "id": "winner--classic--103", "task": "winner", "rules": "classic"}
+{"moves": [3, 1, 3, 1, 6, 0, 2, 0, 0, 2, 0], "answer": "none", "id": "winner--classic--104", "task": "winner", "rules": "classic"}
+{"moves": [0, 1, 1, 2, 1, 1, 2, 5, 1, 2, 6, 4, 1, 2, 2, 0, 2, 4, 0, 0, 3, 5, 0, 4, 3, 4], "answer": "O", "id": "winner--classic--105", "task": "winner", "rules": "classic"}
+{"moves": [2, 6, 2, 5, 1, 4, 6, 4, 3, 5, 0], "answer": "X", "id": "winner--classic--106", "task": "winner", "rules": "classic"}
+{"moves": [1, 6, 1, 1, 4, 3, 5, 2, 2, 4, 3, 5, 1, 0, 6, 4, 4, 1, 6, 4, 2], "answer": "X", "id": "winner--classic--107", "task": "winner", "rules": "classic"}
+{"moves": [2, 1, 0, 5, 6], "answer": "none", "id": "winner--classic--108", "task": "winner", "rules": "classic"}
+{"moves": [2, 4, 5, 3, 5, 3, 3, 2, 4, 3, 5, 6, 4, 5, 0, 1, 1, 1, 3, 6, 1, 3, 1, 2, 4, 4, 5, 1, 4, 5], "answer": "O", "id": "winner--classic--109", "task": "winner", "rules": "classic"}
+{"moves": [1, 6, 0, 2, 3, 4, 2], "answer": "none", "id": "winner--classic--110", "task": "winner", "rules": "classic"}
+{"moves": [3, 2, 6, 3, 2, 2, 3, 0, 1, 3, 1, 2, 5, 0, 2, 0, 2, 5, 5, 5, 6, 0], "answer": "O", "id": "winner--classic--111", "task": "winner", "rules": "classic"}
+{"moves": [1, 0, 0, 0, 2, 0, 4, 1, 2, 1, 5, 2, 2, 2, 5, 6, 6, 5, 6, 2, 1, 6, 5, 1, 6], "answer": "none", "id": "winner--classic--112", "task": "winner", "rules": "classic"}
+{"moves": [6, 4, 6, 5, 0, 3], "answer": "none", "id": "winner--classic--113", "task": "winner", "rules": "classic"}
+{"moves": [5, 5, 1, 3, 1, 4, 4, 6, 4, 6, 3, 5, 6, 3, 2, 6, 0, 2, 6, 1, 3, 6, 5], "answer": "X", "id": "winner--classic--114", "task": "winner", "rules": "classic"}
+{"moves": [3, 3, 6, 4, 0, 2, 1, 4, 6, 1, 2, 5, 0, 3, 6, 5, 6], "answer": "X", "id": "winner--classic--115", "task": "winner", "rules": "classic"}
+{"moves": [1, 3, 3, 5, 6, 3, 6, 6, 5, 4, 2, 2, 4], "answer": "X", "id": "winner--classic--116", "task": "winner", "rules": "classic"}
+{"moves": [6, 0, 1, 1, 2, 4, 5, 6, 4, 4, 4, 6, 3, 3, 1, 3, 0, 4, 3, 1, 3, 0, 2, 4, 3, 2], "answer": "O", "id": "winner--classic--117", "task": "winner", "rules": "classic"}
+{"moves": [0, 5, 4, 1, 0, 6, 5, 4, 3, 0, 1, 1, 0, 3, 2, 1, 1, 2, 5, 4, 0, 3, 0, 3, 5, 1, 3, 4], "answer": "O", "id": "winner--classic--118", "task": "winner", "rules": "classic"}
+{"moves": [3, 0, 6, 3, 4, 6, 1], "answer": "none", "id": "winner--classic--119", "task": "winner", "rules": "classic"}
+{"moves": [4, 0, 5, 0, 2, 5, 3], "answer": "X", "id": "winner--classic--120", "task": "winner", "rules": "classic"}
+{"moves": [6, 5, 6, 2, 3, 4, 6, 6, 6, 1, 3, 1, 1, 4, 5, 3, 3, 3, 5, 1, 5, 4, 0, 3, 6, 0, 1, 1, 4, 4, 0, 2, 5], "answer": "X", "id": "winner--classic--121", "task": "winner", "rules": "classic"}
+{"moves": [6, 4, 0, 2, 0, 6, 0, 4, 6, 6, 2, 3, 3, 1], "answer": "O", "id": "winner--classic--122", "task": "winner", "rules": "classic"}
+{"moves": [4, 0, 3, 0, 0, 5, 5, 5, 5, 3, 3, 2, 5, 3, 6, 1, 3, 0, 0, 2, 0, 6, 2, 3, 5, 6, 6, 1], "answer": "O", "id": "winner--classic--123", "task": "winner", "rules": "classic"}
+{"moves": [5, 1, 5, 3, 1, 3, 6, 2, 6, 1, 1, 6, 0, 4], "answer": "O", "id": "winner--classic--124", "task": "winner", "rules": "classic"}
+{"moves": [2, 0, 4, 5, 3, 1, 0, 5, 6, 0, 5, 2, 1, 3, 2, 1, 1, 5, 0, 5, 4, 1, 3, 5, 0, 6, 4], "answer": "X", "id": "winner--classic--125", "task": "winner", "rules": "classic"}
+{"moves": [5, 5, 0, 3, 5, 2, 3], "answer": "none", "id": "winner--classic--126", "task": "winner", "rules": "classic"}
+{"moves": [0, 6, 6, 6, 5, 1, 5, 1, 0, 3, 4, 0, 6, 2, 2, 4, 5], "answer": "none", "id": "winner--classic--127", "task": "winner", "rules": "classic"}
+{"moves": [3, 0, 1, 1, 0, 2, 2, 1, 0, 3, 5, 2, 0, 3, 1, 3], "answer": "O", "id": "winner--classic--128", "task": "winner", "rules": "classic"}
+{"moves": [5, 6, 2, 5, 4, 2, 0, 0, 1, 3, 2, 6, 4, 3, 0, 5, 4, 6, 6, 4, 1, 2, 0, 4, 2, 5, 5, 3, 5, 6, 1, 2, 1], "answer": "X", "id": "winner--classic--129", "task": "winner", "rules": "classic"}
+{"moves": [5, 2, 6, 5, 3, 0, 2], "answer": "none", "id": "winner--classic--130", "task": "winner", "rules": "classic"}
+{"moves": [5, 5, 1, 4, 4, 5, 0, 1, 0, 4, 6, 0, 2, 1, 5, 3, 6, 1, 4, 0, 0, 1], "answer": "O", "id": "winner--classic--131", "task": "winner", "rules": "classic"}
+{"moves": [2, 1, 1, 3, 1, 5, 0, 1, 5, 4, 3, 5, 2, 1, 2, 2, 5, 6], "answer": "O", "id": "winner--classic--132", "task": "winner", "rules": "classic"}
+{"moves": [4, 6, 3, 5, 6, 2, 6, 0, 1, 6, 5, 2, 2, 1, 1, 4], "answer": "none", "id": "winner--classic--133", "task": "winner", "rules": "classic"}
+{"moves": [3, 5, 0, 0, 6, 3, 0, 1, 0, 5, 1, 1, 1, 0, 1, 4, 4, 6, 6, 1, 2, 5, 0, 5], "answer": "O", "id": "winner--classic--134", "task": "winner", "rules": "classic"}
+{"moves": [2, 1, 5, 1], "answer": "none", "id": "winner--classic--135", "task": "winner", "rules": "classic"}
+{"moves": [3, 0, 2, 3, 3, 1, 3, 3, 3, 5, 5, 6, 4, 1, 4, 0, 4, 4, 0], "answer": "none", "id": "winner--classic--136", "task": "winner", "rules": "classic"}
+{"moves": [4, 5, 1, 2, 3, 3, 2, 3, 2, 3, 4, 4, 3, 0, 2], "answer": "none", "id": "winner--classic--137", "task": "winner", "rules": "classic"}
+{"moves": [3, 3, 5, 2, 3, 3, 2, 5, 4, 0, 3, 0, 0, 3, 5, 1, 1, 4, 2, 6, 2, 5, 6, 4], "answer": "O", "id": "winner--classic--138", "task": "winner", "rules": "classic"}
+{"moves": [2, 5, 0, 5, 3, 3, 5, 1, 1, 3, 0, 6, 2, 5, 5, 5, 0, 6, 6, 6, 1], "answer": "none", "id": "winner--classic--139", "task": "winner", "rules": "classic"}
+{"moves": [0, 0, 6, 0, 5, 5, 3, 3, 5, 4, 0, 4, 1], "answer": "none", "id": "winner--classic--140", "task": "winner", "rules": "classic"}
+{"moves": [2, 4, 4, 5, 3, 4, 2, 5, 3, 6, 5, 6, 0, 0, 5, 4, 6, 6, 2, 6, 1], "answer": "X", "id": "winner--classic--141", "task": "winner", "rules": "classic"}
+{"moves": [1, 5, 3, 5, 2, 0, 1, 6, 3, 0, 0, 0, 6, 5, 3, 4, 3], "answer": "X", "id": "winner--classic--142", "task": "winner", "rules": "classic"}
+{"moves": [5, 3, 1, 1, 2, 1, 5, 1, 1], "answer": "none", "id": "winner--classic--143", "task": "winner", "rules": "classic"}
+{"moves": [0, 2, 0, 2, 0, 4, 1, 3, 3, 5], "answer": "O", "id": "winner--classic--144", "task": "winner", "rules": "classic"}
+{"moves": [0, 0, 2, 6, 0, 5, 4, 6, 0, 0, 1, 4, 6, 0, 4, 5, 5, 3, 4, 4, 3, 5, 4, 3, 3, 3, 3, 2, 5, 6, 6, 1, 5, 2, 1, 1, 2, 6], "answer": "none", "id": "winner--classic--145", "task": "winner", "rules": "classic"}
+{"moves": [4, 2, 5, 6, 6, 1, 2, 3, 4, 5, 5, 6, 3, 4, 3, 5, 1], "answer": "X", "id": "winner--classic--146", "task": "winner", "rules": "classic"}
+{"moves": [5, 6, 2, 0, 5, 2, 6, 0, 6, 5, 2, 5, 3, 1, 4], "answer": "X", "id": "winner--classic--147", "task": "winner", "rules": "classic"}
+{"moves": [5, 4, 6, 0, 2, 3, 3, 5, 6, 5, 0, 5, 3, 2, 4, 1, 5, 1, 6, 4, 4, 6, 6, 5, 4, 0, 1, 3, 0, 2], "answer": "O", "id": "winner--classic--148", "task": "winner", "rules": "classic"}
+{"moves": [2, 3, 6, 2, 1, 5, 2, 5, 3, 5, 0, 5], "answer": "O", "id": "winner--classic--149", "task": "winner", "rules": "classic"}
+{"moves": [4, 3, 0, 2, 1, 4, 4, 0, 2, 3, 3], "answer": "X", "id": "winner--5x5-k3--0", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 3, 1, 1, 2, 0, 2, 0, 0], "answer": "none", "id": "winner--5x5-k3--1", "task": "winner", "rules": "5x5-k3"}
+{"moves": [], "answer": "none", "id": "winner--5x5-k3--2", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 3, 3, 2], "answer": "none", "id": "winner--5x5-k3--3", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 1, 3, 3], "answer": "none", "id": "winner--5x5-k3--4", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 3, 3, 2, 3, 3, 0, 4], "answer": "none", "id": "winner--5x5-k3--5", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 2, 4, 0, 2, 3, 1, 4, 1], "answer": "X", "id": "winner--5x5-k3--6", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 2, 1, 1, 1, 1, 0, 2, 4, 0], "answer": "O", "id": "winner--5x5-k3--7", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 3, 3], "answer": "none", "id": "winner--5x5-k3--8", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 0, 4, 2, 4, 3, 1, 3, 1, 0, 0, 1, 3, 3, 2], "answer": "X", "id": "winner--5x5-k3--9", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 3, 0, 3, 3, 2, 3, 2, 0, 0], "answer": "none", "id": "winner--5x5-k3--10", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 1, 0, 4, 4, 4, 3, 2, 0], "answer": "none", "id": "winner--5x5-k3--11", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 0, 4, 1, 3], "answer": "X", "id": "winner--5x5-k3--12", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 3, 4, 4, 4, 3, 0, 4, 4, 0, 1, 0, 1, 1], "answer": "none", "id": "winner--5x5-k3--13", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 4, 2, 2, 4, 1, 3, 0, 1, 2, 0], "answer": "X", "id": "winner--5x5-k3--14", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 2, 4, 3, 1, 4, 3, 2, 4], "answer": "none", "id": "winner--5x5-k3--15", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 0, 0, 1], "answer": "none", "id": "winner--5x5-k3--16", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 3, 0, 4, 2, 2, 3, 1, 3, 3, 0, 2, 3, 1], "answer": "O", "id": "winner--5x5-k3--17", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 2, 1, 2, 4, 4], "answer": "none", "id": "winner--5x5-k3--18", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 1, 0, 2, 0, 4, 0], "answer": "X", "id": "winner--5x5-k3--19", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3], "answer": "none", "id": "winner--5x5-k3--20", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 3, 0, 0, 1, 4, 2], "answer": "X", "id": "winner--5x5-k3--21", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 0], "answer": "none", "id": "winner--5x5-k3--22", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 1, 2, 3, 1, 2, 4], "answer": "none", "id": "winner--5x5-k3--23", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 0, 4, 1], "answer": "none", "id": "winner--5x5-k3--24", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 2, 1, 4, 3, 3, 1, 3], "answer": "none", "id": "winner--5x5-k3--25", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 4, 1, 2, 0, 2, 3, 2], "answer": "O", "id": "winner--5x5-k3--26", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 0, 1, 0, 1, 4], "answer": "none", "id": "winner--5x5-k3--27", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 3, 3, 4, 4, 0, 3, 0, 4, 1, 0], "answer": "none", "id": "winner--5x5-k3--28", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 4, 0, 4, 3, 1, 4, 1, 1, 0, 2], "answer": "X", "id": "winner--5x5-k3--29", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 2, 0], "answer": "none", "id": "winner--5x5-k3--30", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 2, 2, 3], "answer": "none", "id": "winner--5x5-k3--31", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 2, 2, 0, 0, 2, 1, 3, 2, 0, 0, 4, 4], "answer": "none", "id": "winner--5x5-k3--32", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 0, 1, 2, 1, 3, 3, 2, 2, 2, 3], "answer": "X", "id": "winner--5x5-k3--33", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4], "answer": "none", "id": "winner--5x5-k3--34", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 0, 2, 1, 0, 1, 2, 0, 1], "answer": "X", "id": "winner--5x5-k3--35", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 0, 1, 1, 3], "answer": "X", "id": "winner--5x5-k3--36", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 0, 3], "answer": "none", "id": "winner--5x5-k3--37", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 2, 3, 4, 3, 1, 0, 0], "answer": "none", "id": "winner--5x5-k3--38", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 0, 2, 3, 4, 0, 3, 3, 2, 2, 3, 0], "answer": "O", "id": "winner--5x5-k3--39", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1], "answer": "none", "id": "winner--5x5-k3--40", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 2, 1, 3, 1, 3, 0, 4], "answer": "O", "id": "winner--5x5-k3--41", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 4, 1], "answer": "none", "id": "winner--5x5-k3--42", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 0, 4], "answer": "none", "id": "winner--5x5-k3--43", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 3, 0, 4, 3, 0, 2, 0, 2, 2], "answer": "O", "id": "winner--5x5-k3--44", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 3, 1, 2, 0], "answer": "X", "id": "winner--5x5-k3--45", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 0, 2, 1, 2, 3, 2], "answer": "X", "id": "winner--5x5-k3--46", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 3], "answer": "none", "id": "winner--5x5-k3--47", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 4, 4, 4, 2, 1, 2], "answer": "X", "id": "winner--5x5-k3--48", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 0, 0, 1, 4, 0, 0, 4, 1, 1, 3, 0, 1, 3, 3, 4, 2], "answer": "X", "id": "winner--5x5-k3--49", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 0, 1, 1, 3, 4], "answer": "none", "id": "winner--5x5-k3--50", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 2, 2, 3, 0, 3], "answer": "none", "id": "winner--5x5-k3--51", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 0, 1], "answer": "none", "id": "winner--5x5-k3--52", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 3, 4, 4, 0, 1], "answer": "none", "id": "winner--5x5-k3--53", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 1, 1, 0, 1, 4, 1], "answer": "X", "id": "winner--5x5-k3--54", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 4, 3], "answer": "none", "id": "winner--5x5-k3--55", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 2, 0, 1, 2, 1, 2, 0, 1, 1, 0, 0, 3, 3, 3], "answer": "X", "id": "winner--5x5-k3--56", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 2, 1, 3, 4, 2, 2, 0, 0, 2, 1, 2, 1], "answer": "X", "id": "winner--5x5-k3--57", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 4, 4, 0, 3, 2, 4, 4, 1, 3, 1, 2, 2], "answer": "X", "id": "winner--5x5-k3--58", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 1, 3, 1, 3], "answer": "X", "id": "winner--5x5-k3--59", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 0, 3, 1, 3], "answer": "X", "id": "winner--5x5-k3--60", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 1, 4, 3, 1, 2, 0, 2, 1, 1, 4, 2], "answer": "O", "id": "winner--5x5-k3--61", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 3, 1, 3, 3, 0, 4, 1, 0, 4, 0, 3, 3, 0, 1, 1, 4, 1, 2], "answer": "X", "id": "winner--5x5-k3--62", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 2, 1, 4, 0, 0, 0, 4, 2, 0, 2, 2, 4, 4, 2, 3], "answer": "O", "id": "winner--5x5-k3--63", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 1, 0, 4, 2], "answer": "X", "id": "winner--5x5-k3--64", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 0, 0, 0, 4, 2], "answer": "none", "id": "winner--5x5-k3--65", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 2, 1, 3, 0], "answer": "X", "id": "winner--5x5-k3--66", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 1, 0, 2, 2, 0, 4, 2, 0, 2, 0, 1], "answer": "O", "id": "winner--5x5-k3--67", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 3, 4, 2], "answer": "none", "id": "winner--5x5-k3--68", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 2, 3, 2, 2, 0, 0, 1, 1], "answer": "X", "id": "winner--5x5-k3--69", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 3, 3, 0, 0, 4, 3, 2, 1, 0, 2], "answer": "X", "id": "winner--5x5-k3--70", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 3], "answer": "none", "id": "winner--5x5-k3--71", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 4, 4, 1, 0, 1, 2, 0], "answer": "none", "id": "winner--5x5-k3--72", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 0, 0, 2, 2, 1, 2, 3, 1, 4], "answer": "O", "id": "winner--5x5-k3--73", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 1, 1, 1, 0, 1], "answer": "none", "id": "winner--5x5-k3--74", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 2], "answer": "none", "id": "winner--5x5-k3--75", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 1, 0, 0, 4, 3, 1, 1, 3, 1, 4, 2], "answer": "O", "id": "winner--5x5-k3--76", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 3, 0, 2, 0, 1, 0], "answer": "X", "id": "winner--5x5-k3--77", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 4, 1, 4], "answer": "none", "id": "winner--5x5-k3--78", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 2, 1], "answer": "none", "id": "winner--5x5-k3--79", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 1, 3, 1, 4, 4, 0, 3, 3, 2, 3, 3, 1, 0], "answer": "O", "id": "winner--5x5-k3--80", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 4, 0, 0, 1, 4, 0, 2, 1], "answer": "X", "id": "winner--5x5-k3--81", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 2, 0, 2, 2, 3, 4, 1], "answer": "O", "id": "winner--5x5-k3--82", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 2, 1, 0, 2, 3, 4, 0, 4, 1, 0, 4], "answer": "O", "id": "winner--5x5-k3--83", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 4, 0, 2, 1, 1, 3, 0, 0, 1, 1, 1], "answer": "none", "id": "winner--5x5-k3--84", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 2, 4, 3, 0, 3, 1], "answer": "X", "id": "winner--5x5-k3--85", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 4, 0, 1, 4, 3, 0, 0, 1, 2], "answer": "O", "id": "winner--5x5-k3--86", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 3, 0, 3], "answer": "none", "id": "winner--5x5-k3--87", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 0], "answer": "none", "id": "winner--5x5-k3--88", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 3, 0, 2, 2, 3, 3], "answer": "none", "id": "winner--5x5-k3--89", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 2, 2, 0, 3, 4, 3, 2, 0, 4, 0, 1], "answer": "O", "id": "winner--5x5-k3--90", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 0, 2, 3, 3, 4, 3, 0, 0, 1, 0, 3, 4, 1, 4, 2], "answer": "O", "id": "winner--5x5-k3--91", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 4, 3, 1, 3, 0, 2, 3, 0, 4, 1], "answer": "X", "id": "winner--5x5-k3--92", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 1, 2, 4], "answer": "none", "id": "winner--5x5-k3--93", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 2, 3, 3, 1, 0, 1, 0, 3, 2], "answer": "none", "id": "winner--5x5-k3--94", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 0, 2, 3, 0, 2, 3, 3, 4, 1, 2], "answer": "X", "id": "winner--5x5-k3--95", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 0, 3, 2, 2, 1, 1, 2, 3], "answer": "X", "id": "winner--5x5-k3--96", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 1, 3, 2, 4, 3, 0, 4], "answer": "O", "id": "winner--5x5-k3--97", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 1, 0, 4, 4, 1, 2], "answer": "none", "id": "winner--5x5-k3--98", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 2, 0, 3, 2, 4, 0, 3, 1], "answer": "none", "id": "winner--5x5-k3--99", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 1, 3, 4, 1, 4, 3, 1, 2], "answer": "X", "id": "winner--5x5-k3--100", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 4, 0, 2, 2, 0, 2, 2, 4, 0, 3, 3, 3], "answer": "X", "id": "winner--5x5-k3--101", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 4, 3, 4, 2, 0, 1], "answer": "X", "id": "winner--5x5-k3--102", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 1, 4, 4, 1, 4, 3], "answer": "X", "id": "winner--5x5-k3--103", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 2, 4, 0, 0, 0, 0, 0, 4, 1], "answer": "O", "id": "winner--5x5-k3--104", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 4, 0, 3, 4, 4, 0, 2, 3, 1], "answer": "O", "id": "winner--5x5-k3--105", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 4, 3, 0, 1, 3, 0, 2, 3, 3, 4, 0, 2], "answer": "X", "id": "winner--5x5-k3--106", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 2, 2, 2, 2, 3, 1, 0, 3, 0, 0, 0], "answer": "none", "id": "winner--5x5-k3--107", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 4, 2, 2, 1, 4, 3], "answer": "X", "id": "winner--5x5-k3--108", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 1, 4, 3, 0, 4, 3, 1, 3, 1], "answer": "O", "id": "winner--5x5-k3--109", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 4, 1, 3, 1, 0, 1], "answer": "X", "id": "winner--5x5-k3--110", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 3], "answer": "none", "id": "winner--5x5-k3--111", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 0, 4, 3, 0, 1, 3, 2], "answer": "O", "id": "winner--5x5-k3--112", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 2, 1, 4, 1], "answer": "X", "id": "winner--5x5-k3--113", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 2, 0, 2, 0], "answer": "none", "id": "winner--5x5-k3--114", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 0, 3], "answer": "none", "id": "winner--5x5-k3--115", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 3, 0, 3, 0], "answer": "X", "id": "winner--5x5-k3--116", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 3, 2, 3, 1], "answer": "X", "id": "winner--5x5-k3--117", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 1, 4, 4, 0, 0, 2, 2, 3], "answer": "X", "id": "winner--5x5-k3--118", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 4, 0, 1, 4, 2, 0, 1], "answer": "none", "id": "winner--5x5-k3--119", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 1, 1, 2, 0, 1, 0, 2, 1, 1, 0], "answer": "X", "id": "winner--5x5-k3--120", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 2, 2, 3], "answer": "none", "id": "winner--5x5-k3--121", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 3, 4, 3, 1, 2, 1, 1, 2, 3], "answer": "O", "id": "winner--5x5-k3--122", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 2, 1, 1, 3, 3, 3, 3, 4, 2], "answer": "O", "id": "winner--5x5-k3--123", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 0], "answer": "none", "id": "winner--5x5-k3--124", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 3, 1, 0, 4, 2, 4, 3, 2, 4], "answer": "O", "id": "winner--5x5-k3--125", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 2], "answer": "none", "id": "winner--5x5-k3--126", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 2, 1, 0, 1], "answer": "X", "id": "winner--5x5-k3--127", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 1, 2, 0, 0, 2, 0], "answer": "none", "id": "winner--5x5-k3--128", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 1], "answer": "none", "id": "winner--5x5-k3--129", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 1, 0, 4, 2, 4], "answer": "none", "id": "winner--5x5-k3--130", "task": "winner", "rules": "5x5-k3"}
+{"moves": [3, 2, 2], "answer": "none", "id": "winner--5x5-k3--131", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 3, 0, 0, 3, 1, 4, 2, 4, 3], "answer": "O", "id": "winner--5x5-k3--132", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 2, 0, 4, 0], "answer": "X", "id": "winner--5x5-k3--133", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 1, 3, 0], "answer": "none", "id": "winner--5x5-k3--134", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 0, 3, 0, 3, 2, 2, 2, 2, 3, 0, 4, 2, 4, 0, 3, 3, 4], "answer": "O", "id": "winner--5x5-k3--135", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 2, 4, 0, 0, 1, 0, 0, 2, 1, 3, 4, 2, 2, 1], "answer": "X", "id": "winner--5x5-k3--136", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 4, 0, 0, 2, 0, 0, 0, 3, 1, 3, 3, 4], "answer": "X", "id": "winner--5x5-k3--137", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 1, 4, 3, 0, 1, 2], "answer": "X", "id": "winner--5x5-k3--138", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 3, 3, 0, 4, 4, 1, 4, 3], "answer": "none", "id": "winner--5x5-k3--139", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 1, 0, 1, 3], "answer": "none", "id": "winner--5x5-k3--140", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 4, 4, 2, 2, 3, 1, 4, 0, 1, 1, 2, 3, 3, 4, 1, 3, 1, 0, 2], "answer": "O", "id": "winner--5x5-k3--141", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 4, 0, 1, 3, 0, 0, 1, 0, 3, 1, 2], "answer": "O", "id": "winner--5x5-k3--142", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 3, 2, 2, 0, 4, 0, 2, 3, 1, 1, 3], "answer": "O", "id": "winner--5x5-k3--143", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 2, 0, 3, 2, 2], "answer": "none", "id": "winner--5x5-k3--144", "task": "winner", "rules": "5x5-k3"}
+{"moves": [2, 4, 4, 3, 4, 3, 0, 0, 1], "answer": "X", "id": "winner--5x5-k3--145", "task": "winner", "rules": "5x5-k3"}
+{"moves": [1, 0, 0, 0], "answer": "none", "id": "winner--5x5-k3--146", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 3, 3, 3, 0, 1, 2, 3, 1, 1, 1, 2], "answer": "O", "id": "winner--5x5-k3--147", "task": "winner", "rules": "5x5-k3"}
+{"moves": [4, 2, 0, 0, 1, 4, 4, 3, 2, 1, 1, 2, 0, 1], "answer": "none", "id": "winner--5x5-k3--148", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 3, 3, 2, 0, 1], "answer": "O", "id": "winner--5x5-k3--149", "task": "winner", "rules": "5x5-k3"}
+{"moves": [0, 1, 5, 6, 6, 0, 4, 2, 3, 4, 0, 3, 6, 1, 3, 0], "answer": "none", "id": "winner--inverted--0", "task": "winner", "rules": "inverted"}
+{"moves": [], "answer": "none", "id": "winner--inverted--1", "task": "winner", "rules": "inverted"}
+{"moves": [5, 5, 3, 2, 1, 5, 0, 1, 3, 5, 0, 2, 5, 5, 4, 3, 4, 1, 2, 6, 2, 2, 3, 4, 3, 2, 3, 1, 0, 4, 0], "answer": "X", "id": "winner--inverted--2", "task": "winner", "rules": "inverted"}
+{"moves": [3, 4, 6, 6, 2, 2, 0, 0, 3, 5, 1], "answer": "X", "id": "winner--inverted--3", "task": "winner", "rules": "inverted"}
+{"moves": [1, 4, 2, 4, 4, 5, 1, 2, 3, 2, 0], "answer": "X", "id": "winner--inverted--4", "task": "winner", "rules": "inverted"}
+{"moves": [0, 3], "answer": "none", "id": "winner--inverted--5", "task": "winner", "rules": "inverted"}
+{"moves": [2, 1, 6, 5, 5, 3, 3, 3, 0, 2, 2, 4, 2, 1, 4, 3, 5, 2, 6], "answer": "X", "id": "winner--inverted--6", "task": "winner", "rules": "inverted"}
+{"moves": [5, 6, 1, 2, 1, 3, 4, 1], "answer": "none", "id": "winner--inverted--7", "task": "winner", "rules": "inverted"}
+{"moves": [6, 6, 3, 0, 1, 4, 3, 5, 2, 4, 5, 5, 2, 3, 2, 3, 3, 3, 4, 4, 0, 5, 0, 4, 0, 1, 5, 2], "answer": "O", "id": "winner--inverted--8", "task": "winner", "rules": "inverted"}
+{"moves": [4, 4, 2, 1, 4, 4, 4, 2, 0, 6, 6, 3, 1, 3, 5, 0, 3, 6, 6, 6, 4, 3, 0, 0, 0, 2], "answer": "none", "id": "winner--inverted--9", "task": "winner", "rules": "inverted"}
+{"moves": [3, 5, 2, 6, 0, 0, 5, 4, 5, 4, 5, 5, 0, 5, 1], "answer": "X", "id": "winner--inverted--10", "task": "winner", "rules": "inverted"}
+{"moves": [4, 5, 3, 1, 1, 5, 5, 6, 1, 2, 5, 2, 5, 0, 6, 3, 4, 5, 1], "answer": "none", "id": "winner--inverted--11", "task": "winner", "rules": "inverted"}
+{"moves": [4, 0, 1, 1, 0, 3, 0, 6, 4, 3, 3, 0, 0, 2, 3, 3, 1, 6, 1, 6, 6], "answer": "none", "id": "winner--inverted--12", "task": "winner", "rules": "inverted"}
+{"moves": [5, 4, 0, 3, 1, 5, 0, 1, 1, 6, 5, 5, 1, 1, 4, 5, 5, 4, 1, 4, 4, 3, 3, 0, 6, 4, 3, 3, 6, 6, 0, 6], "answer": "O", "id": "winner--inverted--13", "task": "winner", "rules": "inverted"}
+{"moves": [3, 1, 0, 2, 3, 0, 4, 3, 0, 4, 2, 0, 5, 5, 5, 4, 3, 0, 2, 1, 3, 5, 3, 2, 0, 2, 4, 6, 6], "answer": "X", "id": "winner--inverted--14", "task": "winner", "rules": "inverted"}
+{"moves": [5, 4, 3, 4, 0, 1, 5, 1, 2, 5, 5, 4, 2, 3, 5, 6, 6, 1, 2, 6, 6, 5, 2], "answer": "X", "id": "winner--inverted--15", "task": "winner", "rules": "inverted"}
+{"moves": [0, 6, 5, 3, 3, 3, 4, 5, 1, 4, 5, 4, 6, 5], "answer": "none", "id": "winner--inverted--16", "task": "winner", "rules": "inverted"}
+{"moves": [6, 5], "answer": "none", "id": "winner--inverted--17", "task": "winner", "rules": "inverted"}
+{"moves": [2, 4, 5, 6, 0, 1, 2, 0, 5, 3, 3, 1, 5, 4, 4, 1, 1, 2, 3, 3, 5], "answer": "X", "id": "winner--inverted--18", "task": "winner", "rules": "inverted"}
+{"moves": [1, 5, 1, 3, 6, 4, 6, 6, 1, 0, 4, 0, 5, 5, 0, 1, 0, 6, 1, 0, 2, 6, 3], "answer": "X", "id": "winner--inverted--19", "task": "winner", "rules": "inverted"}
+{"moves": [6, 0, 2, 1, 5, 5, 5, 5, 4, 3, 1], "answer": "none", "id": "winner--inverted--20", "task": "winner", "rules": "inverted"}
+{"moves": [4, 6, 1, 6, 0, 3, 3, 5, 3, 6, 0, 4, 0, 1, 6, 4, 2, 0, 0, 3, 1, 0, 5, 5, 3, 1, 2, 3, 4], "answer": "X", "id": "winner--inverted--21", "task": "winner", "rules": "inverted"}
+{"moves": [2, 0, 6, 6, 1, 2, 0, 4, 4, 1, 6, 4, 4, 4, 2, 3, 4, 0, 5, 6, 0, 5, 3, 2, 6, 0, 0, 3, 5, 3, 2, 3, 1, 2, 3, 6, 5, 1, 1, 5, 1, 5], "answer": "none", "id": "winner--inverted--22", "task": "winner", "rules": "inverted"}
+{"moves": [0, 3, 4, 5, 4, 0, 4, 3, 1, 2, 5, 0, 0, 0, 3, 4, 1, 5, 2, 3, 3, 2, 6, 6, 1, 0, 1], "answer": "X", "id": "winner--inverted--23", "task": "winner", "rules": "inverted"}
+{"moves": [6, 6, 1, 4, 4, 6, 3, 5, 5, 5, 0, 4, 3, 0, 3, 6, 3], "answer": "X", "id": "winner--inverted--24", "task": "winner", "rules": "inverted"}
+{"moves": [3, 5, 3, 4, 1, 0, 3, 0, 4, 2, 2, 1, 2, 3, 0, 1, 1], "answer": "none", "id": "winner--inverted--25", "task": "winner", "rules": "inverted"}
+{"moves": [6, 0, 6, 5, 1, 6, 0], "answer": "none", "id": "winner--inverted--26", "task": "winner", "rules": "inverted"}
+{"moves": [1, 4, 3, 3, 5, 0, 5, 0, 0, 2, 4], "answer": "none", "id": "winner--inverted--27", "task": "winner", "rules": "inverted"}
+{"moves": [2, 6, 5, 1, 4, 2, 2, 5, 4, 4, 0, 0, 2, 3, 5, 4, 3, 2, 0, 1, 1, 6, 4], "answer": "none", "id": "winner--inverted--28", "task": "winner", "rules": "inverted"}
+{"moves": [1, 0, 1, 5, 3, 5, 6, 3, 0, 0, 3, 6, 0, 2, 2], "answer": "none", "id": "winner--inverted--29", "task": "winner", "rules": "inverted"}
+{"moves": [3, 3, 3, 0, 1, 1, 3, 1, 5, 3, 4, 0, 5, 2, 0, 4, 6], "answer": "X", "id": "winner--inverted--30", "task": "winner", "rules": "inverted"}
+{"moves": [0, 4, 6, 2, 6, 2, 6, 6, 4, 1, 6, 0, 2, 5, 6, 4, 3, 3, 5, 5, 0, 0, 4, 3, 5, 5, 2, 4, 3], "answer": "X", "id": "winner--inverted--31", "task": "winner", "rules": "inverted"}
+{"moves": [5, 4, 6, 4, 2, 1, 3, 3, 5, 1, 1, 0, 2, 6, 5, 2, 0, 1], "answer": "O", "id": "winner--inverted--32", "task": "winner", "rules": "inverted"}
+{"moves": [2, 2, 4, 3, 0, 4, 2, 2, 2, 5, 2, 6, 5], "answer": "none", "id": "winner--inverted--33", "task": "winner", "rules": "inverted"}
+{"moves": [0, 2, 4, 4, 2, 0, 3, 1, 2, 6, 6, 2, 2, 6, 3, 1, 1, 5, 1], "answer": "X", "id": "winner--inverted--34", "task": "winner", "rules": "inverted"}
+{"moves": [4, 5, 0, 1, 0, 5, 0, 1, 5, 4, 6, 3, 4, 2, 0], "answer": "X", "id": "winner--inverted--35", "task": "winner", "rules": "inverted"}
+{"moves": [1, 0], "answer": "none", "id": "winner--inverted--36", "task": "winner", "rules": "inverted"}
+{"moves": [0], "answer": "none", "id": "winner--inverted--37", "task": "winner", "rules": "inverted"}
+{"moves": [2, 1, 0, 2, 4], "answer": "none", "id": "winner--inverted--38", "task": "winner", "rules": "inverted"}
+{"moves": [1, 4, 4, 4, 5, 4], "answer": "none", "id": "winner--inverted--39", "task": "winner", "rules": "inverted"}
+{"moves": [2, 1, 2, 1, 6, 6, 2], "answer": "none", "id": "winner--inverted--40", "task": "winner", "rules": "inverted"}
+{"moves": [3, 2, 0, 2], "answer": "none", "id": "winner--inverted--41", "task": "winner", "rules": "inverted"}
+{"moves": [1, 6, 3, 5], "answer": "none", "id": "winner--inverted--42", "task": "winner", "rules": "inverted"}
+{"moves": [0, 0, 3, 3, 4, 1, 4, 3, 5, 6, 1, 1, 3, 0, 1, 0, 3, 2, 6, 4, 5, 3, 6, 0], "answer": "O", "id": "winner--inverted--43", "task": "winner", "rules": "inverted"}
+{"moves": [0, 6, 3, 0, 5, 1, 0, 1, 4, 6, 4, 3, 3, 2, 1, 3, 5, 4, 1, 5, 2, 0, 2], "answer": "X", "id": "winner--inverted--44", "task": "winner", "rules": "inverted"}
+{"moves": [2, 4, 4, 4], "answer": "none", "id": "winner--inverted--45", "task": "winner", "rules": "inverted"}
+{"moves": [5, 6, 4, 6, 4, 0, 1, 0, 4, 4, 2, 5, 5, 3, 3], "answer": "none", "id": "winner--inverted--46", "task": "winner", "rules": "inverted"}
+{"moves": [4, 4, 4, 4, 4, 6, 3, 2, 2, 3, 2, 6, 1, 1, 0, 6, 5, 5], "answer": "O", "id": "winner--inverted--47", "task": "winner", "rules": "inverted"}
+{"moves": [4, 2, 4, 4, 2, 0, 2, 2, 1, 0, 2, 2, 4, 4, 1, 1, 3, 3, 5, 0, 1, 6, 3], "answer": "X", "id": "winner--inverted--48", "task": "winner", "rules": "inverted"}
+{"moves": [1, 4, 6, 4, 6, 1, 0, 4, 0, 4], "answer": "O", "id": "winner--inverted--49", "task": "winner", "rules": "inverted"}
+{"moves": [1, 0, 3, 6, 6, 0, 2, 1, 2], "answer": "none", "id": "winner--inverted--50", "task": "winner", "rules": "inverted"}
+{"moves": [5, 5, 6, 0, 3], "answer": "none", "id": "winner--inverted--51", "task": "winner", "rules": "inverted"}
+{"moves": [2], "answer": "none", "id": "winner--inverted--52", "task": "winner", "rules": "inverted"}
+{"moves": [5, 0, 1, 1, 4, 3], "answer": "none", "id": "winner--inverted--53", "task": "winner", "rules": "inverted"}
+{"moves": [0, 4, 6, 5, 5, 1, 0, 3, 0, 3, 4, 4, 1, 5, 1, 0, 3, 5, 2, 4, 3, 5, 4, 1, 5, 2], "answer": "none", "id": "winner--inverted--54", "task": "winner", "rules": "inverted"}
+{"moves": [2, 5, 3, 3, 6, 5, 3, 4, 2, 4, 3, 2, 0, 1, 0, 6], "answer": "O", "id": "winner--inverted--55", "task": "winner", "rules": "inverted"}
+{"moves": [3, 3, 2, 1, 5], "answer": "none", "id": "winner--inverted--56", "task": "winner", "rules": "inverted"}
+{"moves": [5], "answer": "none", "id": "winner--inverted--57", "task": "winner", "rules": "inverted"}
+{"moves": [2, 2, 5, 2, 3, 3, 6, 3, 3, 3, 2, 0, 2, 3], "answer": "none", "id": "winner--inverted--58", "task": "winner", "rules": "inverted"}
+{"moves": [4, 1, 4, 1, 6, 5, 0, 4, 4, 2, 1, 4, 4, 0, 6, 0, 3, 0, 6, 2, 2, 5, 0, 6, 0, 6, 2, 3], "answer": "O", "id": "winner--inverted--59", "task": "winner", "rules": "inverted"}
+{"moves": [1, 6, 4, 3, 6, 5, 1, 2, 6, 1, 2], "answer": "none", "id": "winner--inverted--60", "task": "winner", "rules": "inverted"}
+{"moves": [0, 0, 6, 0, 6, 4, 0, 4, 3, 6, 3, 0, 1, 2, 2, 0, 2, 6, 6, 2, 1, 3, 6, 1, 4, 4, 2, 3, 1, 1], "answer": "O", "id": "winner--inverted--61", "task": "winner", "rules": "inverted"}
+{"moves": [5, 5, 6, 5, 3, 0, 0, 5, 6, 4, 4, 1, 0, 5], "answer": "O", "id": "winner--inverted--62", "task": "winner", "rules": "inverted"}
+{"moves": [3, 1, 6, 4, 6, 2, 6, 2, 3, 4, 5, 0], "answer": "none", "id": "winner--inverted--63", "task": "winner", "rules": "inverted"}
+{"moves": [0, 1, 3, 4, 2, 3, 2, 5, 4, 4, 1, 3, 0, 3, 5, 3], "answer": "O", "id": "winner--inverted--64", "task": "winner", "rules": "inverted"}
+{"moves": [6, 4, 5, 0, 3, 1, 4, 0, 3, 6, 1, 3, 2, 3, 4, 0, 5, 2, 2, 1, 6, 5, 0, 0, 4, 1], "answer": "none", "id": "winner--inverted--65", "task": "winner", "rules": "inverted"}
+{"moves": [2, 6, 1, 0, 2, 5, 4, 4, 3], "answer": "X", "id": "winner--inverted--66", "task": "winner", "rules": "inverted"}
+{"moves": [2, 5, 1, 6], "answer": "none", "id": "winner--inverted--67", "task": "winner", "rules": "inverted"}
+{"moves": [5, 1, 2, 3, 5, 3, 4, 4, 6, 5, 5, 0, 0, 3, 5, 0, 3, 1, 6, 0, 1, 4, 5, 0, 1, 1, 3, 0], "answer": "O", "id": "winner--inverted--68", "task": "winner", "rules": "inverted"}
+{"moves": [3, 3, 1, 5, 6, 4, 3, 1, 5, 6, 4, 3, 3, 0, 2, 0, 3, 2], "answer": "O", "id": "winner--inverted--69", "task": "winner", "rules": "inverted"}
+{"moves": [5, 2, 4, 2, 4, 2, 4, 5, 1, 1, 2, 4, 5, 1, 6, 4, 5, 2, 4, 5, 2, 5, 6], "answer": "none", "id": "winner--inverted--70", "task": "winner", "rules": "inverted"}
+{"moves": [6, 1, 1, 4, 5, 6, 3, 0, 2, 3, 1], "answer": "none", "id": "winner--inverted--71", "task": "winner", "rules": "inverted"}
+{"moves": [1, 2, 5, 0, 1, 2, 2, 6, 6, 3, 4, 5, 2, 2, 4, 6, 3, 2, 5, 5, 6, 6, 1, 0, 5, 1, 0, 6, 1, 3, 1, 4, 0], "answer": "none", "id": "winner--inverted--72", "task": "winner", "rules": "inverted"}
+{"moves": [1, 0, 6, 4, 1, 1, 1, 3, 6], "answer": "none", "id": "winner--inverted--73", "task": "winner", "rules": "inverted"}
+{"moves": [0, 1, 4, 3, 3, 6], "answer": "none", "id": "winner--inverted--74", "task": "winner", "rules": "inverted"}
+{"moves": [5, 6, 2, 5, 1, 6, 3, 4], "answer": "none", "id": "winner--inverted--75", "task": "winner", "rules": "inverted"}
+{"moves": [5, 2, 1, 0, 6, 2, 6, 3, 6, 5, 2, 5, 3, 1, 4, 4, 1, 3, 2, 1, 5, 0, 1], "answer": "none", "id": "winner--inverted--76", "task": "winner", "rules": "inverted"}
+{"moves": [4, 0, 4, 2, 0, 5, 2, 5, 3, 3, 0, 5, 5, 2, 2, 5, 0, 4, 6, 0, 6, 5, 3], "answer": "none", "id": "winner--inverted--77", "task": "winner", "rules": "inverted"}
+{"moves": [5, 1, 5, 5, 1, 6, 6, 1, 0, 3, 6, 6, 0, 0, 3, 5, 5, 0, 2, 0, 6, 4, 2], "answer": "X", "id": "winner--inverted--78", "task": "winner", "rules": "inverted"}
+{"moves": [1, 5], "answer": "none", "id": "winner--inverted--79", "task": "winner", "rules": "inverted"}
+{"moves": [1, 5, 4, 3, 1, 5, 5, 6, 6, 0, 2, 2, 4, 2, 0, 2, 3, 4, 6, 5, 0, 4, 3, 0, 0, 0, 2, 6, 1, 2, 4, 6, 1], "answer": "X", "id": "winner--inverted--80", "task": "winner", "rules": "inverted"}
+{"moves": [6, 0, 1, 5, 2, 3, 0, 5, 1], "answer": "none", "id": "winner--inverted--81", "task": "winner", "rules": "inverted"}
+{"moves": [5, 2, 1, 2, 1, 4, 2, 3, 1, 6, 1], "answer": "X", "id": "winner--inverted--82", "task": "winner", "rules": "inverted"}
+{"moves": [1, 1, 2, 2, 5, 3, 2, 0, 3, 2, 4, 2, 2, 6, 5, 4, 6, 6, 1, 0, 5, 4, 1], "answer": "X", "id": "winner--inverted--83", "task": "winner", "rules": "inverted"}
+{"moves": [1, 5, 3, 2, 5, 6, 5, 6, 2, 1, 2, 5, 4, 4, 6], "answer": "none", "id": "winner--inverted--84", "task": "winner", "rules": "inverted"}
+{"moves": [4, 2, 2, 4, 3, 5, 4, 0, 2, 5, 0, 5, 2, 6, 0, 1, 3, 3, 2], "answer": "X", "id": "winner--inverted--85", "task": "winner", "rules": "inverted"}
+{"moves": [0, 1, 2, 2, 1, 3, 4, 1, 6, 0, 3, 6, 4, 3, 4, 4], "answer": "O", "id": "winner--inverted--86", "task": "winner", "rules": "inverted"}
+{"moves": [1, 6, 4, 0, 3, 3, 6, 2, 4, 3, 4, 0, 1, 4, 1, 2, 4, 5, 4, 1, 5, 1, 1, 3, 0, 0, 3, 2, 3], "answer": "none", "id": "winner--inverted--87", "task": "winner", "rules": "inverted"}
+{"moves": [1, 1, 1, 2, 2, 0, 1, 1, 6, 1, 4, 0, 6, 2, 2, 6, 5, 3, 0, 4, 2, 3, 0, 4, 5, 6, 4, 6, 2, 5], "answer": "O", "id": "winner--inverted--88", "task": "winner", "rules": "inverted"}
+{"moves": [6, 3], "answer": "none", "id": "winner--inverted--89", "task": "winner", "rules": "inverted"}
+{"moves": [5, 5, 4, 0, 1, 4, 1, 6, 1, 2, 2, 2, 4, 6, 0, 4, 4, 6, 3, 0, 5, 1, 1, 3], "answer": "O", "id": "winner--inverted--90", "task": "winner", "rules": "inverted"}
+{"moves": [1, 2, 3, 0, 2, 3, 5, 1, 3, 1, 2, 2, 3, 5, 6, 3, 0, 2, 3, 1, 1, 4, 6, 5, 0, 4, 0, 2, 0], "answer": "X", "id": "winner--inverted--91", "task": "winner", "rules": "inverted"}
+{"moves": [3, 6, 6, 0, 1, 2, 1, 4, 4, 3, 5], "answer": "none", "id": "winner--inverted--92", "task": "winner", "rules": "inverted"}
+{"moves": [4, 6, 3, 6], "answer": "none", "id": "winner--inverted--93", "task": "winner", "rules": "inverted"}
+{"moves": [6, 4, 5, 6, 3, 3, 0, 3, 2, 0, 0, 6, 3, 3, 2, 0, 4, 5, 2, 2, 3, 2, 6, 2, 0, 6, 4, 1, 4, 4, 5], "answer": "X", "id": "winner--inverted--94", "task": "winner", "rules": "inverted"}
+{"moves": [2, 2, 5, 0, 4, 0, 2, 5, 0, 4, 5, 3, 1, 1, 0, 4, 0, 1, 5, 1, 5, 3], "answer": "O", "id": "winner--inverted--95", "task": "winner", "rules": "inverted"}
+{"moves": [2, 2, 3, 5, 4, 1, 6, 6, 5, 6, 4, 4, 3, 0, 0, 2, 2, 0, 1, 4, 5, 5, 6], "answer": "X", "id": "winner--inverted--96", "task": "winner", "rules": "inverted"}
+{"moves": [3, 4, 5, 0, 2, 5, 5, 2, 3, 3, 0, 1, 5, 2, 5, 5], "answer": "none", "id": "winner--inverted--97", "task": "winner", "rules": "inverted"}
+{"moves": [6, 1, 5, 6, 0, 2, 4, 3, 1, 6, 3, 2, 5, 5, 6, 1, 2, 4, 5, 0, 4], "answer": "none", "id": "winner--inverted--98", "task": "winner", "rules": "inverted"}
+{"moves": [0, 3, 1, 0, 6, 3, 5, 1, 2, 2], "answer": "O", "id": "winner--inverted--99", "task": "winner", "rules": "inverted"}
+{"moves": [6, 5, 2, 0, 1, 1, 0, 5, 2, 1, 0, 4, 2, 5, 5, 4, 6, 3, 4, 3, 5, 4, 2], "answer": "X", "id": "winner--inverted--100", "task": "winner", "rules": "inverted"}
+{"moves": [3, 4, 0, 2, 2, 2, 2, 6, 3, 1, 3, 6, 5, 3, 1, 4, 5, 1, 5, 3, 2], "answer": "none", "id": "winner--inverted--101", "task": "winner", "rules": "inverted"}
+{"moves": [0, 5, 3, 4, 2], "answer": "none", "id": "winner--inverted--102", "task": "winner", "rules": "inverted"}
+{"moves": [2, 2, 2, 6, 2, 3, 5, 3, 0, 1, 4, 4, 1, 4, 2, 4, 3, 3, 6], "answer": "none", "id": "winner--inverted--103", "task": "winner", "rules": "inverted"}
+{"moves": [0, 0, 3, 1, 1, 0, 4, 2, 1, 6, 1, 6, 6, 5, 3, 4, 3, 2, 6], "answer": "none", "id": "winner--inverted--104", "task": "winner", "rules": "inverted"}
+{"moves": [6, 2, 5, 0, 5, 5, 5, 6, 5, 2, 4, 4, 4, 3, 1, 6, 3, 3, 6, 3, 2, 6, 3, 1, 6, 1, 3, 2, 0, 5, 2, 4, 1], "answer": "X", "id": "winner--inverted--105", "task": "winner", "rules": "inverted"}
+{"moves": [6, 5, 3, 4, 4, 6], "answer": "none", "id": "winner--inverted--106", "task": "winner", "rules": "inverted"}
+{"moves": [2, 0, 0, 1, 4, 3, 3, 1, 5, 4, 3, 1, 6, 1], "answer": "O", "id": "winner--inverted--107", "task": "winner", "rules": "inverted"}
+{"moves": [4], "answer": "none", "id": "winner--inverted--108", "task": "winner", "rules": "inverted"}
+{"moves": [0, 5, 5, 3, 6, 4, 3, 6, 3, 0, 6, 3, 2, 5, 4, 0, 5, 6, 4], "answer": "X", "id": "winner--inverted--109", "task": "winner", "rules": "inverted"}
+{"moves": [4, 5, 0, 3, 3], "answer": "none", "id": "winner--inverted--110", "task": "winner", "rules": "inverted"}
+{"moves": [5, 2, 1, 1, 6, 3, 1, 2, 0, 2, 5, 5, 0, 3, 5, 3, 6, 1, 6, 2], "answer": "O", "id": "winner--inverted--111", "task": "winner", "rules": "inverted"}
+{"moves": [5, 3, 2, 6, 3, 5, 2, 4, 2, 4, 0, 6, 1, 1, 4, 2, 0, 1, 2, 4, 2, 6, 3, 3, 6, 1], "answer": "O", "id": "winner--inverted--112", "task": "winner", "rules": "inverted"}
+{"moves": [5, 4, 5, 6, 4, 3, 3, 4, 1, 2, 5, 1, 4, 6, 4, 2, 4, 2, 3, 3, 6, 1, 5], "answer": "X", "id": "winner--inverted--113", "task": "winner", "rules": "inverted"}
+{"moves": [3, 3, 0, 5, 0, 2, 1, 2, 1, 1, 1, 2, 4, 6, 5, 6, 0, 5, 1, 2], "answer": "O", "id": "winner--inverted--114", "task": "winner", "rules": "inverted"}
+{"moves": [4, 5, 0, 6, 5, 6, 6, 6, 6, 4, 1, 5, 1, 2, 5, 0, 3, 5, 0, 2, 4, 0, 2, 4, 4, 6, 5, 4, 0, 0, 2, 3, 3, 1, 1, 2, 3], "answer": "X", "id": "winner--inverted--115", "task": "winner", "rules": "inverted"}
+{"moves": [5, 6, 1, 1, 5, 5, 3, 1, 0, 4, 2], "answer": "X", "id": "winner--inverted--116", "task": "winner", "rules": "inverted"}
+{"moves": [0, 5, 1, 5, 6, 0, 1, 4, 2, 0, 1, 1, 1, 4], "answer": "none", "id": "winner--inverted--117", "task": "winner", "rules": "inverted"}
+{"moves": [6, 0, 2, 6, 5, 0, 1, 3, 0, 3, 0, 3, 1, 0, 4, 4, 1, 4, 3, 2, 4, 0, 5, 4, 1], "answer": "X", "id": "winner--inverted--118", "task": "winner", "rules": "inverted"}
+{"moves": [3, 6, 5, 1, 4, 6, 5, 4, 6, 3, 0, 2, 6, 3, 4, 2, 3, 5, 1, 2], "answer": "none", "id": "winner--inverted--119", "task": "winner", "rules": "inverted"}
+{"moves": [6, 4, 1, 2, 2, 5, 4, 4, 2, 5, 3, 0, 6, 1, 3, 0, 2, 4, 3, 3, 1, 1, 0], "answer": "X", "id": "winner--inverted--120", "task": "winner", "rules": "inverted"}
+{"moves": [5, 2, 0, 6, 3, 2, 5, 5, 4, 6], "answer": "none", "id": "winner--inverted--121", "task": "winner", "rules": "inverted"}
+{"moves": [3, 0, 5, 2, 4, 1], "answer": "none", "id": "winner--inverted--122", "task": "winner", "rules": "inverted"}
+{"moves": [6, 1, 4, 5, 1, 2, 4, 3, 5], "answer": "none", "id": "winner--inverted--123", "task": "winner", "rules": "inverted"}
+{"moves": [2, 2, 5, 2, 6, 5, 2, 3, 2, 3, 4, 3, 6, 3], "answer": "O", "id": "winner--inverted--124", "task": "winner", "rules": "inverted"}
+{"moves": [3, 0, 3, 2, 5, 6, 1, 3, 6, 2, 0, 6, 5, 1, 1, 5, 5, 2, 2, 6, 2, 0, 2, 4, 4], "answer": "X", "id": "winner--inverted--125", "task": "winner", "rules": "inverted"}
+{"moves": [4, 5, 1, 6, 1, 4, 4, 3, 6, 2, 0, 0, 1, 1, 2, 5, 3, 5, 4, 3, 0, 6, 5, 3, 5, 5, 3, 1, 2, 4, 4, 3, 0, 0, 0, 6], "answer": "O", "id": "winner--inverted--126", "task": "winner", "rules": "inverted"}
+{"moves": [4, 2, 3, 2, 0, 3, 1, 5, 0, 2, 6, 5, 3, 6, 1, 6, 1, 4], "answer": "O", "id": "winner--inverted--127", "task": "winner", "rules": "inverted"}
+{"moves": [1, 4, 0, 3, 1, 2, 4, 4, 6, 5], "answer": "O", "id": "winner--inverted--128", "task": "winner", "rules": "inverted"}
+{"moves": [4, 6, 2, 5, 0, 1, 6, 6, 0, 6, 6, 5, 5, 5, 2, 6, 2, 3, 5, 1, 1, 2, 3, 1, 3, 2, 2, 1, 3, 3, 5, 0, 1, 0, 4, 3], "answer": "O", "id": "winner--inverted--129", "task": "winner", "rules": "inverted"}
+{"moves": [6, 3, 6, 0, 6, 4, 0, 4, 2, 0, 4, 3, 0, 4, 6], "answer": "X", "id": "winner--inverted--130", "task": "winner", "rules": "inverted"}
+{"moves": [6, 4, 3, 2, 4, 2, 5, 0, 5, 0, 4, 0, 4, 6, 0, 4, 1, 6, 4, 0], "answer": "none", "id": "winner--inverted--131", "task": "winner", "rules": "inverted"}
+{"moves": [6, 0, 6, 5, 3, 6, 2, 3, 3, 5], "answer": "none", "id": "winner--inverted--132", "task": "winner", "rules": "inverted"}
+{"moves": [6, 5, 5, 6, 3, 0, 3, 4, 2, 0, 4, 6, 3, 0, 0, 1, 2], "answer": "X", "id": "winner--inverted--133", "task": "winner", "rules": "inverted"}
+{"moves": [2, 6, 1, 4, 5, 6, 2, 4, 3, 5, 5, 1, 6, 6, 4, 2, 5, 6, 4, 1, 1, 6, 1, 1, 3], "answer": "X", "id": "winner--inverted--134", "task": "winner", "rules": "inverted"}
+{"moves": [0, 4, 4, 6, 0, 6, 1, 4, 2, 0, 2, 6, 2, 1, 5, 1, 1, 2, 1, 3, 2, 1, 2, 4, 0, 3, 5, 0, 5, 0, 6, 4, 6, 3, 6, 4], "answer": "O", "id": "winner--inverted--135", "task": "winner", "rules": "inverted"}
+{"moves": [1, 6, 3, 4, 6, 0, 0, 1, 4, 4, 5, 4, 0, 1, 6, 1, 0, 3, 5, 4, 2, 5, 2, 3, 1, 1, 0], "answer": "X", "id": "winner--inverted--136", "task": "winner", "rules": "inverted"}
+{"moves": [2, 3, 2, 4, 0, 3, 0, 0], "answer": "none", "id": "winner--inverted--137", "task": "winner", "rules": "inverted"}
+{"moves": [2, 0, 1, 6, 1, 1, 4, 0, 1, 4, 1], "answer": "none", "id": "winner--inverted--138", "task": "winner", "rules": "inverted"}
+{"moves": [6, 1, 3, 1, 1, 4, 1, 5, 6, 6, 5, 1, 2, 0, 6, 1, 0, 4, 2, 3, 4, 6, 3, 3, 5, 3, 0, 0, 3, 0, 5, 0, 4, 6], "answer": "none", "id": "winner--inverted--139", "task": "winner", "rules": "inverted"}
+{"moves": [4, 5, 4, 1, 1, 0, 0, 2, 1, 0, 3, 0, 0, 3, 3, 3, 6, 4, 3, 1, 6, 4, 6, 5, 0, 3, 5, 5], "answer": "O", "id": "winner--inverted--140", "task": "winner", "rules": "inverted"}
+{"moves": [2, 1], "answer": "none", "id": "winner--inverted--141", "task": "winner", "rules": "inverted"}
+{"moves": [5, 3, 2, 4, 0, 1, 1, 2, 1, 5, 5, 2, 2, 5, 3, 5, 4, 4], "answer": "none", "id": "winner--inverted--142", "task": "winner", "rules": "inverted"}
+{"moves": [6, 0, 5, 6, 3, 5, 0, 6, 1, 1, 0, 1, 5, 0], "answer": "none", "id": "winner--inverted--143", "task": "winner", "rules": "inverted"}
+{"moves": [3, 4], "answer": "none", "id": "winner--inverted--144", "task": "winner", "rules": "inverted"}
+{"moves": [3, 5, 0, 4, 1, 0, 1, 3, 6], "answer": "none", "id": "winner--inverted--145", "task": "winner", "rules": "inverted"}
+{"moves": [4, 0, 6, 4, 1, 3, 6, 4, 1, 1, 6, 5, 1, 6, 0, 1, 5, 5], "answer": "O", "id": "winner--inverted--146", "task": "winner", "rules": "inverted"}
+{"moves": [4, 6, 1, 4, 6, 4, 4, 0, 6, 4, 2, 4, 1, 6, 5, 1, 2, 1, 0, 6, 1, 6, 5, 1, 2, 5, 2], "answer": "X", "id": "winner--inverted--147", "task": "winner", "rules": "inverted"}
+{"moves": [3, 2, 3, 4, 3, 3, 3, 2, 1, 5, 2, 0, 0, 2, 5, 4, 5, 2, 1, 5, 4], "answer": "X", "id": "winner--inverted--148", "task": "winner", "rules": "inverted"}
+{"moves": [0, 0, 6, 3, 1, 1, 3, 6, 1, 6, 6, 1, 3, 6, 1, 5, 3, 3, 4, 1], "answer": "none", "id": "winner--inverted--149", "task": "winner", "rules": "inverted"}

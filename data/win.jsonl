@@ -1,0 +1,450 @@
+{"moves": [3, 3, 0, 5, 5, 0, 5, 3, 6, 3, 2, 6, 0], "answer": 3, "id": "win--classic--0", "task": "win", "rules": "classic"}
+{"moves": [0, 6, 1, 0, 6, 2, 4, 5, 3, 6, 4, 5, 2, 0, 4, 6, 6, 2, 1, 6, 5, 3], "answer": 4, "id": "win--classic--1", "task": "win", "rules": "classic"}
+{"moves": [4, 2, 6, 5, 3, 5, 3, 2, 6, 3, 5, 2, 6], "answer": 2, "id": "win--classic--2", "task": "win", "rules": "classic"}
+{"moves": [3, 5, 4, 5, 6, 0, 4, 3, 2, 5, 6], "answer": 5, "id": "win--classic--3", "task": "win", "rules": "classic"}
+{"moves": [0, 3, 3, 3, 3, 0, 5, 0, 3, 6, 5, 5, 2, 6, 4, 1, 0, 5, 4, 4], "answer": 2, "id": "win--classic--4", "task": "win", "rules": "classic"}
+{"moves": [1, 4, 2, 5, 3, 5, 5, 0, 6, 3, 5, 2, 1], "answer": 4, "id": "win--classic--5", "task": "win", "rules": "classic"}
+{"moves": [1, 6, 3, 4, 5, 6, 2, 3], "answer": 0, "id": "win--classic--6", "task": "win", "rules": "classic"}
+{"moves": [5, 2, 1, 0, 1, 5, 6, 6, 4, 0], "answer": 3, "id": "win--classic--7", "task": "win", "rules": "classic"}
+{"moves": [2, 5, 1, 2, 6, 1, 2, 3, 6, 4, 5, 5, 6, 5], "answer": 6, "id": "win--classic--8", "task": "win", "rules": "classic"}
+{"moves": [1, 5, 4, 6, 3, 0, 3, 0], "answer": 2, "id": "win--classic--9", "task": "win", "rules": "classic"}
+{"moves": [1, 3, 6, 3, 1, 3, 0, 1, 5], "answer": 3, "id": "win--classic--10", "task": "win", "rules": "classic"}
+{"moves": [2, 2, 6, 0, 0, 3, 2, 1, 3, 5, 4, 0, 5, 1, 6, 4, 1, 3, 3], "answer": 2, "id": "win--classic--11", "task": "win", "rules": "classic"}
+{"moves": [3, 2, 5, 1, 2, 4, 6, 6, 5, 2, 3, 6, 2, 0, 2, 0, 0, 1, 5, 4, 4, 0, 1, 3, 1, 0, 2, 1, 4, 4, 1, 5], "answer": 3, "id": "win--classic--12", "task": "win", "rules": "classic"}
+{"moves": [6, 0, 2, 5, 2, 5, 2, 3, 0, 4, 6, 4], "answer": 2, "id": "win--classic--13", "task": "win", "rules": "classic"}
+{"moves": [1, 3, 4, 0, 1, 5, 1, 3, 5, 5, 2, 2, 0, 1, 1, 3, 3, 0, 5, 3, 4, 6, 2, 5, 4, 0], "answer": 4, "id": "win--classic--14", "task": "win", "rules": "classic"}
+{"moves": [5, 2, 4, 4, 2, 0, 3, 0], "answer": 6, "id": "win--classic--15", "task": "win", "rules": "classic"}
+{"moves": [1, 0, 0, 0, 0, 4, 4, 3, 1, 6, 2], "answer": 5, "id": "win--classic--16", "task": "win", "rules": "classic"}
+{"moves": [3, 6, 0, 0, 4, 6, 6, 0, 3, 4, 6, 5, 5, 1, 6, 1, 1, 5], "answer": 6, "id": "win--classic--17", "task": "win", "rules": "classic"}
+{"moves": [3, 2, 5, 2, 1, 3, 1, 6, 2, 5, 1, 3, 2, 1, 1, 2, 3, 0, 0, 2], "answer": 3, "id": "win--classic--18", "task": "win", "rules": "classic"}
+{"moves": [1, 0, 2, 3, 5, 5, 6, 5, 1, 5, 2, 3, 6], "answer": 5, "id": "win--classic--19", "task": "win", "rules": "classic"}
+{"moves": [3, 2, 1, 1, 1, 2, 6, 2, 6, 1, 2, 0, 2, 5, 3, 5, 6, 3, 4, 1], "answer": 6, "id": "win--classic--20", "task": "win", "rules": "classic"}
+{"moves": [0, 6, 5, 3, 1, 2, 1, 2, 5, 4, 6, 2, 4, 6, 6, 4, 6], "answer": 2, "id": "win--classic--21", "task": "win", "rules": "classic"}
+{"moves": [5, 0, 0, 3, 1, 4, 4, 5, 6, 6, 3, 4, 5, 0, 3, 1, 6, 3, 4, 6, 0, 5, 1, 3, 0, 3, 0, 5, 1, 6, 6], "answer": 4, "id": "win--classic--22", "task": "win", "rules": "classic"}
+{"moves": [4, 0, 5, 5, 5, 4, 2, 6, 2, 3, 6, 4, 0, 0, 1, 5, 2, 5, 6, 2, 1, 6], "answer": 3, "id": "win--classic--23", "task": "win", "rules": "classic"}
+{"moves": [6, 3, 2, 3, 5, 3, 0], "answer": 3, "id": "win--classic--24", "task": "win", "rules": "classic"}
+{"moves": [6, 3, 2, 6, 1, 3, 0, 0, 3, 0, 1, 1, 2, 0, 6, 5, 4, 6, 2], "answer": 0, "id": "win--classic--25", "task": "win", "rules": "classic"}
+{"moves": [6, 1, 0, 1, 0, 2, 0, 3, 3, 5], "answer": 0, "id": "win--classic--26", "task": "win", "rules": "classic"}
+{"moves": [1, 2, 4, 0, 0, 0, 2, 0, 6, 0, 6, 2, 3, 3, 2], "answer": 0, "id": "win--classic--27", "task": "win", "rules": "classic"}
+{"moves": [6, 6, 5, 1, 2, 1, 5, 4, 3, 3, 3, 5, 1, 2, 4, 1, 1, 4, 3, 5, 4], "answer": 2, "id": "win--classic--28", "task": "win", "rules": "classic"}
+{"moves": [5, 1, 1, 0, 5, 1, 1, 5, 1, 3, 0, 0, 6, 0, 6], "answer": 2, "id": "win--classic--29", "task": "win", "rules": "classic"}
+{"moves": [6, 4, 1, 1, 1, 6, 1, 4, 4, 4, 3, 2, 0, 2, 6, 4, 0], "answer": 3, "id": "win--classic--30", "task": "win", "rules": "classic"}
+{"moves": [1, 2, 3, 0, 3, 6, 3, 5, 1, 6, 1, 5, 0, 1, 6, 1, 6, 3, 0, 0, 5, 6], "answer": 2, "id": "win--classic--31", "task": "win", "rules": "classic"}
+{"moves": [6, 2, 1, 3, 2, 1, 6, 6, 5, 2, 0, 2, 2, 1, 5, 6, 3, 2, 5, 0, 6, 5, 4, 3, 3, 6], "answer": 4, "id": "win--classic--32", "task": "win", "rules": "classic"}
+{"moves": [5, 2, 6, 4, 4, 1, 0], "answer": 3, "id": "win--classic--33", "task": "win", "rules": "classic"}
+{"moves": [6, 5, 4, 1, 1, 2, 6, 4, 5, 3, 6, 3, 4, 4], "answer": 6, "id": "win--classic--34", "task": "win", "rules": "classic"}
+{"moves": [6, 2, 6, 2, 2, 6, 3, 2, 4, 4], "answer": 5, "id": "win--classic--35", "task": "win", "rules": "classic"}
+{"moves": [0, 1, 4, 3, 2, 2, 6, 0, 4, 4, 0, 6, 6, 6, 3, 3, 0], "answer": 4, "id": "win--classic--36", "task": "win", "rules": "classic"}
+{"moves": [3, 3, 1, 3, 6, 0, 2, 0, 1, 5], "answer": 4, "id": "win--classic--37", "task": "win", "rules": "classic"}
+{"moves": [4, 1, 3, 2, 3, 0, 4, 1, 1, 2, 5, 4], "answer": 6, "id": "win--classic--38", "task": "win", "rules": "classic"}
+{"moves": [2, 4, 5, 4, 3, 0, 4, 5, 4, 2, 6, 2, 0], "answer": 3, "id": "win--classic--39", "task": "win", "rules": "classic"}
+{"moves": [0, 6, 4, 6, 3, 1, 1, 3, 6, 0, 0, 6, 4, 0, 4, 1, 3, 0, 3, 3], "answer": 4, "id": "win--classic--40", "task": "win", "rules": "classic"}
+{"moves": [3, 3, 2, 2, 2, 0, 1, 1, 2], "answer": 0, "id": "win--classic--41", "task": "win", "rules": "classic"}
+{"moves": [1, 3, 1, 0, 4, 2, 6, 2, 1, 1, 4, 5, 3, 0, 1, 0, 6], "answer": 0, "id": "win--classic--42", "task": "win", "rules": "classic"}
+{"moves": [6, 3, 6, 5, 3, 2, 4, 0, 4], "answer": 1, "id": "win--classic--43", "task": "win", "rules": "classic"}
+{"moves": [5, 2, 0, 5, 6, 3, 3, 3, 2, 2, 1, 4, 4, 0], "answer": 1, "id": "win--classic--44", "task": "win", "rules": "classic"}
+{"moves": [4, 3, 6, 4, 6, 5, 6, 1, 1, 2, 2, 5], "answer": 6, "id": "win--classic--45", "task": "win", "rules": "classic"}
+{"moves": [2, 5, 0, 5, 6, 6, 2, 3, 5, 0, 2, 1, 5, 0, 4, 3, 4, 4, 5, 5, 1, 4], "answer": 2, "id": "win--classic--46", "task": "win", "rules": "classic"}
+{"moves": [1, 5, 1, 2, 1, 4], "answer": 1, "id": "win--classic--47", "task": "win", "rules": "classic"}
+{"moves": [5, 6, 4, 2, 1, 3, 6, 3, 5, 5, 3, 5, 6, 6, 1, 2, 5], "answer": 4, "id": "win--classic--48", "task": "win", "rules": "classic"}
+{"moves": [1, 4, 4, 5, 5, 5, 3, 1, 6, 5, 6, 4, 4, 2, 5], "answer": 3, "id": "win--classic--49", "task": "win", "rules": "classic"}
+{"moves": [5, 4, 0, 0, 3, 6, 4, 5, 1, 5, 3, 0, 0, 1, 0, 3, 6, 1, 3, 1, 3, 0, 4, 6], "answer": 2, "id": "win--classic--50", "task": "win", "rules": "classic"}
+{"moves": [4, 4, 6, 5, 2, 0, 5, 0, 0, 6, 3, 3, 4, 1, 0, 0, 2, 4, 0, 1, 4, 1, 3, 5], "answer": 3, "id": "win--classic--51", "task": "win", "rules": "classic"}
+{"moves": [6, 0, 3, 0, 5, 0], "answer": 4, "id": "win--classic--52", "task": "win", "rules": "classic"}
+{"moves": [1, 4, 0, 1, 0, 5, 4, 5, 4, 4, 1, 0, 3, 1, 6, 2, 3, 4, 5, 5, 0, 5, 1, 3, 4, 5], "answer": 2, "id": "win--classic--53", "task": "win", "rules": "classic"}
+{"moves": [1, 5, 1, 2, 1, 1, 2, 4, 0, 6, 0], "answer": 3, "id": "win--classic--54", "task": "win", "rules": "classic"}
+{"moves": [5, 1, 4, 6, 2, 5, 4, 2], "answer": 3, "id": "win--classic--55", "task": "win", "rules": "classic"}
+{"moves": [6, 2, 6, 0, 1, 0, 6, 1, 4, 1, 4, 0, 2], "answer": 0, "id": "win--classic--56", "task": "win", "rules": "classic"}
+{"moves": [4, 4, 6, 1, 1, 0, 2, 6, 6, 2, 5, 6], "answer": 3, "id": "win--classic--57", "task": "win", "rules": "classic"}
+{"moves": [6, 2, 5, 3, 2, 6, 3, 4, 3, 3, 2, 4, 3], "answer": 1, "id": "win--classic--58", "task": "win", "rules": "classic"}
+{"moves": [4, 2, 3, 4, 1, 0, 4, 2, 3, 2, 4, 5, 6], "answer": 2, "id": "win--classic--59", "task": "win", "rules": "classic"}
+{"moves": [6, 6, 3, 4, 2, 0, 0, 4, 0, 1, 3, 6, 5, 0, 3, 4, 4, 5, 4, 5, 5, 1], "answer": 3, "id": "win--classic--60", "task": "win", "rules": "classic"}
+{"moves": [4, 4, 3, 1, 5, 6, 0, 5, 3, 6, 6, 1, 4, 6, 5, 6, 1, 3, 6, 3], "answer": 2, "id": "win--classic--61", "task": "win", "rules": "classic"}
+{"moves": [1, 2, 6, 2, 0, 0, 4, 5, 2, 1, 1, 6, 6, 2, 1, 5, 3, 5, 5], "answer": 3, "id": "win--classic--62", "task": "win", "rules": "classic"}
+{"moves": [0, 5, 0, 4, 0, 4, 6, 4], "answer": 0, "id": "win--classic--63", "task": "win", "rules": "classic"}
+{"moves": [3, 4, 0, 5, 0, 6, 2, 6, 6, 4], "answer": 1, "id": "win--classic--64", "task": "win", "rules": "classic"}
+{"moves": [4, 3, 3, 3, 6, 1, 5, 4, 4, 6, 1, 3, 1, 3, 4, 4, 5, 5, 2, 0], "answer": 5, "id": "win--classic--65", "task": "win", "rules": "classic"}
+{"moves": [2, 5, 4, 0, 2, 0, 0, 5, 2, 0, 6, 3, 0, 6, 3, 2, 3, 4, 4, 1, 4, 0, 2, 5, 3], "answer": 5, "id": "win--classic--66", "task": "win", "rules": "classic"}
+{"moves": [1, 5, 6, 0, 0, 3, 1, 2, 1], "answer": 4, "id": "win--classic--67", "task": "win", "rules": "classic"}
+{"moves": [0, 1, 2, 4, 6, 1, 3, 2, 2, 0, 6], "answer": 3, "id": "win--classic--68", "task": "win", "rules": "classic"}
+{"moves": [0, 3, 1, 5, 4, 0, 5, 3, 4, 1, 3, 6, 2], "answer": 2, "id": "win--classic--69", "task": "win", "rules": "classic"}
+{"moves": [1, 5, 4, 0, 5, 0, 5, 4, 3, 1, 6, 4, 1, 1, 0, 4, 4, 1], "answer": 2, "id": "win--classic--70", "task": "win", "rules": "classic"}
+{"moves": [3, 1, 2, 4, 2, 6, 6, 0, 6, 5, 5, 4, 6, 4, 2, 0, 1, 1, 3, 0, 4, 2, 0, 6, 0], "answer": 3, "id": "win--classic--71", "task": "win", "rules": "classic"}
+{"moves": [5, 6, 0, 5, 6, 5, 4, 4, 3, 6, 1, 6], "answer": 2, "id": "win--classic--72", "task": "win", "rules": "classic"}
+{"moves": [1, 5, 1, 1, 5, 5, 5, 6, 2, 5, 3, 0, 2, 2, 6, 3, 3, 1, 3, 3, 1], "answer": 4, "id": "win--classic--73", "task": "win", "rules": "classic"}
+{"moves": [3, 2, 1, 6, 5, 5, 1, 0, 3, 1, 6, 5, 1, 3, 0, 6, 6, 1], "answer": 2, "id": "win--classic--74", "task": "win", "rules": "classic"}
+{"moves": [6, 2, 5, 1, 4, 5, 1, 1, 2, 6, 2, 0], "answer": 3, "id": "win--classic--75", "task": "win", "rules": "classic"}
+{"moves": [3, 4, 4, 4, 4, 2, 3, 0, 3, 5], "answer": 3, "id": "win--classic--76", "task": "win", "rules": "classic"}
+{"moves": [6, 2, 3, 3, 3, 1, 5, 3], "answer": 4, "id": "win--classic--77", "task": "win", "rules": "classic"}
+{"moves": [4, 3, 3, 5, 5, 6, 6, 6, 3, 4, 1, 5, 4, 0, 5, 2, 5, 1, 2, 3, 2, 4], "answer": 1, "id": "win--classic--78", "task": "win", "rules": "classic"}
+{"moves": [6, 6, 3, 3, 2, 0, 1, 0, 1, 2, 0, 4, 5, 1, 0, 1, 2, 4, 2], "answer": 5, "id": "win--classic--79", "task": "win", "rules": "classic"}
+{"moves": [4, 6, 4, 2, 5, 1, 5, 0, 3, 4, 4, 2, 2, 4, 6, 4, 0, 5, 5, 2, 6, 6, 0, 1, 5, 3, 2, 2, 6, 0, 5, 6, 1, 3, 0, 0, 1], "answer": 1, "id": "win--classic--80", "task": "win", "rules": "classic"}
+{"moves": [4, 5, 6, 0, 0, 3, 0, 5, 5, 3, 5, 3, 5, 4, 0, 0], "answer": 5, "id": "win--classic--81", "task": "win", "rules": "classic"}
+{"moves": [5, 1, 1, 5, 2, 1, 6, 5, 0, 3, 4, 1, 3, 6, 4, 1, 1, 6, 0, 6], "answer": 2, "id": "win--classic--82", "task": "win", "rules": "classic"}
+{"moves": [2, 3, 6, 4, 5, 0, 2, 1, 2, 3, 1, 4, 1, 4], "answer": 2, "id": "win--classic--83", "task": "win", "rules": "classic"}
+{"moves": [1, 3, 1, 3, 2, 1, 4, 2, 3, 3, 5, 4, 2, 2, 5, 3, 0, 3, 5, 5, 0, 4, 2], "answer": 4, "id": "win--classic--84", "task": "win", "rules": "classic"}
+{"moves": [3, 5, 3, 0, 2, 6, 3, 6, 4, 1, 1, 5], "answer": 3, "id": "win--classic--85", "task": "win", "rules": "classic"}
+{"moves": [6, 2, 4, 2, 1, 5, 0, 6, 5, 2, 5], "answer": 2, "id": "win--classic--86", "task": "win", "rules": "classic"}
+{"moves": [3, 4, 2, 3, 2, 0, 1, 2, 2, 5, 5, 5, 3, 2, 0, 3, 4, 2, 6], "answer": 1, "id": "win--classic--87", "task": "win", "rules": "classic"}
+{"moves": [5, 0, 6, 1, 3, 1, 1, 1], "answer": 4, "id": "win--classic--88", "task": "win", "rules": "classic"}
+{"moves": [4, 0, 0, 2, 1, 0, 4, 3, 6, 2, 1, 3, 5, 2, 4], "answer": 2, "id": "win--classic--89", "task": "win", "rules": "classic"}
+{"moves": [6, 5, 4, 6, 5, 3, 5, 5, 5, 6, 1, 6, 0, 5, 3, 1, 0, 1, 1, 1, 2, 4, 3], "answer": 6, "id": "win--classic--90", "task": "win", "rules": "classic"}
+{"moves": [4, 1, 5, 6, 6, 3, 0, 5, 6, 0, 0, 3, 6, 1, 2, 0, 1], "answer": 2, "id": "win--classic--91", "task": "win", "rules": "classic"}
+{"moves": [1, 5, 4, 1, 1, 0, 1, 0, 3, 0, 0, 4, 5, 2, 4, 3, 3, 1], "answer": 2, "id": "win--classic--92", "task": "win", "rules": "classic"}
+{"moves": [2, 0, 5, 0, 1, 4, 3, 2, 2, 5, 0, 1, 0, 1, 5, 1, 5, 5, 5, 0, 0, 4, 3, 3, 3], "answer": 1, "id": "win--classic--93", "task": "win", "rules": "classic"}
+{"moves": [6, 1, 6, 5, 2, 0, 2, 5, 5, 1, 5, 5, 2, 4], "answer": 2, "id": "win--classic--94", "task": "win", "rules": "classic"}
+{"moves": [6, 6, 0, 3, 3, 0, 2, 0, 2, 1, 0, 2, 4, 4, 5, 3, 4, 6, 2, 5, 5, 3], "answer": 5, "id": "win--classic--95", "task": "win", "rules": "classic"}
+{"moves": [0, 4, 6, 5, 2, 3, 4, 0, 2, 5, 0, 5, 4, 3, 2], "answer": 5, "id": "win--classic--96", "task": "win", "rules": "classic"}
+{"moves": [3, 1, 5, 1, 3, 1, 2, 3, 2, 0, 3], "answer": 1, "id": "win--classic--97", "task": "win", "rules": "classic"}
+{"moves": [1, 6, 6, 6, 2, 1, 4, 1, 6, 5, 0, 0, 0, 4, 0, 2, 1, 2, 1, 4, 2, 4, 1, 0], "answer": 3, "id": "win--classic--98", "task": "win", "rules": "classic"}
+{"moves": [5, 2, 0, 1, 1, 6, 3, 2, 2, 4, 5, 4, 4, 4, 3, 0, 4, 1, 1, 4, 0, 6, 1], "answer": 3, "id": "win--classic--99", "task": "win", "rules": "classic"}
+{"moves": [2, 2, 2, 0, 6, 2, 2, 6, 4, 3, 3, 2, 1, 1, 1, 6, 6, 5, 3, 6, 5, 6, 4, 3, 3, 1], "answer": 4, "id": "win--classic--100", "task": "win", "rules": "classic"}
+{"moves": [1, 5, 1, 2, 1, 0], "answer": 1, "id": "win--classic--101", "task": "win", "rules": "classic"}
+{"moves": [3, 0, 3, 0, 2, 2, 4, 5, 0, 3, 6, 1, 6, 2, 3, 4, 1, 0, 5, 0, 3, 1], "answer": 4, "id": "win--classic--102", "task": "win", "rules": "classic"}
+{"moves": [0, 6, 4, 4, 1, 1, 0, 3, 1, 6, 0, 4, 5, 3, 6], "answer": 5, "id": "win--classic--103", "task": "win", "rules": "classic"}
+{"moves": [0, 5, 1, 0, 5, 5, 2, 3, 1, 3, 1, 0, 3, 1, 5, 3, 3, 5, 0, 1, 1, 2, 3, 6, 4, 0, 6, 0, 4], "answer": 2, "id": "win--classic--104", "task": "win", "rules": "classic"}
+{"moves": [2, 2, 0, 0, 3, 0, 3, 3, 2, 4], "answer": 1, "id": "win--classic--105", "task": "win", "rules": "classic"}
+{"moves": [4, 5, 2, 6, 1, 4, 2, 5, 5, 4, 6, 4, 4, 3, 4, 6, 0, 5, 2, 1], "answer": 2, "id": "win--classic--106", "task": "win", "rules": "classic"}
+{"moves": [5, 3, 0, 6, 5, 2, 1, 2, 4, 5, 4, 1, 4, 4, 2, 5, 5, 5, 4, 6, 0, 3, 4, 6, 3, 2, 6, 2, 3], "answer": 3, "id": "win--classic--107", "task": "win", "rules": "classic"}
+{"moves": [5, 3, 2, 3, 5, 6, 4, 0, 3, 3, 4, 2, 6, 1, 2, 5, 0, 3, 6, 5], "answer": 2, "id": "win--classic--108", "task": "win", "rules": "classic"}
+{"moves": [6, 4, 2, 0, 4, 1, 5, 2, 2, 2, 2, 5, 3, 0, 1, 0, 0, 3, 0, 3, 2, 0, 3, 5, 4], "answer": 4, "id": "win--classic--109", "task": "win", "rules": "classic"}
+{"moves": [2, 0, 3, 5, 3, 0, 1, 1, 6, 1], "answer": 4, "id": "win--classic--110", "task": "win", "rules": "classic"}
+{"moves": [6, 0, 3, 4, 5, 2, 0, 5, 1, 0, 2, 0, 1, 2, 5, 2, 4, 3, 1, 5, 6, 5], "answer": 1, "id": "win--classic--111", "task": "win", "rules": "classic"}
+{"moves": [3, 4, 0, 5, 5, 3, 6, 0, 6, 4, 2, 2, 3, 6, 0, 6], "answer": 1, "id": "win--classic--112", "task": "win", "rules": "classic"}
+{"moves": [0, 0, 0, 5, 0, 5, 4, 2, 6, 5, 6, 0, 4], "answer": 5, "id": "win--classic--113", "task": "win", "rules": "classic"}
+{"moves": [6, 3, 3, 4, 3, 2, 1, 6, 3, 6, 5, 3, 4, 3, 1, 4], "answer": 2, "id": "win--classic--114", "task": "win", "rules": "classic"}
+{"moves": [2, 2, 0, 2, 2, 5, 1, 5, 5, 3, 1, 4, 5, 5, 0, 3, 0, 2, 4], "answer": 6, "id": "win--classic--115", "task": "win", "rules": "classic"}
+{"moves": [6, 2, 3, 2, 5, 2, 2, 1], "answer": 4, "id": "win--classic--116", "task": "win", "rules": "classic"}
+{"moves": [1, 3, 1, 2, 6, 1, 0, 6, 0, 1, 0, 6, 1, 4], "answer": 0, "id": "win--classic--117", "task": "win", "rules": "classic"}
+{"moves": [6, 2, 1, 1, 0, 6, 4, 0, 5, 4, 6, 4, 0, 4, 1, 0, 5], "answer": 4, "id": "win--classic--118", "task": "win", "rules": "classic"}
+{"moves": [6, 1, 1, 5, 3, 0, 0, 3, 0, 5, 5, 2, 4, 6, 0], "answer": 4, "id": "win--classic--119", "task": "win", "rules": "classic"}
+{"moves": [0, 4, 4, 1, 3, 5, 5, 0, 6, 2, 2, 2, 5, 5, 2, 3, 2, 2, 1, 6, 4, 5, 1, 4, 5], "answer": 1, "id": "win--classic--120", "task": "win", "rules": "classic"}
+{"moves": [6, 3, 1, 5, 6, 6, 5, 4, 4, 6, 5, 6, 2, 5, 1], "answer": 6, "id": "win--classic--121", "task": "win", "rules": "classic"}
+{"moves": [5, 1, 2, 0, 1, 5, 3, 0, 2, 1, 1, 1, 6, 1, 6, 0, 6, 6, 5, 5], "answer": 4, "id": "win--classic--122", "task": "win", "rules": "classic"}
+{"moves": [4, 4, 2, 4, 2, 4, 2, 0, 1], "answer": 4, "id": "win--classic--123", "task": "win", "rules": "classic"}
+{"moves": [2, 2, 6, 5, 2, 3, 2, 3, 6, 5, 5, 2, 1, 0, 3, 0, 4, 3, 1, 0, 0], "answer": 4, "id": "win--classic--124", "task": "win", "rules": "classic"}
+{"moves": [6, 2, 3, 4, 2, 3, 3, 0, 2, 4, 6, 0, 1, 3, 3, 2, 3, 2, 4, 4, 6, 5], "answer": 6, "id": "win--classic--125", "task": "win", "rules": "classic"}
+{"moves": [1, 6, 4, 0, 0, 0, 0, 1, 6, 2, 6, 2, 6, 3, 0, 4, 0], "answer": 3, "id": "win--classic--126", "task": "win", "rules": "classic"}
+{"moves": [0, 3, 4, 6, 2, 0, 3, 2, 3, 5, 0, 1, 0, 0, 4, 3, 0, 6, 1, 5, 1], "answer": 4, "id": "win--classic--127", "task": "win", "rules": "classic"}
+{"moves": [5, 5, 6, 1, 6, 5, 4, 6, 4, 1, 1, 0, 1, 2, 2, 4, 6, 5], "answer": 3, "id": "win--classic--128", "task": "win", "rules": "classic"}
+{"moves": [5, 0, 0, 3, 2, 3, 1, 6, 3, 5, 3, 6, 5, 2, 0, 1, 0, 2, 6, 3, 1, 1], "answer": 0, "id": "win--classic--129", "task": "win", "rules": "classic"}
+{"moves": [2, 5, 1, 5, 0, 6, 6, 2, 5, 5, 6, 0, 2, 6, 0, 6], "answer": 3, "id": "win--classic--130", "task": "win", "rules": "classic"}
+{"moves": [1, 6, 1, 2, 6, 4, 3, 1, 4, 3, 6, 4, 3, 0, 0, 0, 6, 0, 5, 1], "answer": 6, "id": "win--classic--131", "task": "win", "rules": "classic"}
+{"moves": [2, 1, 2, 2, 4, 4, 3, 2], "answer": 5, "id": "win--classic--132", "task": "win", "rules": "classic"}
+{"moves": [5, 2, 6, 4, 5, 3, 5, 0], "answer": 5, "id": "win--classic--133", "task": "win", "rules": "classic"}
+{"moves": [5, 4, 0, 0, 5, 3, 5, 2, 4, 2, 2, 5, 6, 4, 6, 5, 5, 2], "answer": 3, "id": "win--classic--134", "task": "win", "rules": "classic"}
+{"moves": [1, 1, 4, 4, 0, 5, 6, 3, 6, 3, 0, 2, 6, 0, 0, 0, 0, 1, 2, 5, 1, 3, 3], "answer": 2, "id": "win--classic--135", "task": "win", "rules": "classic"}
+{"moves": [1, 3, 2, 3, 4, 1, 6, 0, 2, 4, 4, 0, 0, 0, 6, 5, 4, 3, 0], "answer": 3, "id": "win--classic--136", "task": "win", "rules": "classic"}
+{"moves": [2, 0, 6, 2, 1, 3, 3, 1, 4, 5, 0, 4, 5, 2, 5, 6, 5, 4, 4, 3], "answer": 5, "id": "win--classic--137", "task": "win", "rules": "classic"}
+{"moves": [4, 2, 2, 0, 1, 3, 6, 6, 2, 2, 4, 6, 0, 6, 3, 4, 0], "answer": 6, "id": "win--classic--138", "task": "win", "rules": "classic"}
+{"moves": [6, 4, 0, 5, 6, 4, 2, 0, 3, 2, 4, 2, 4, 3, 3, 4], "answer": 1, "id": "win--classic--139", "task": "win", "rules": "classic"}
+{"moves": [5, 6, 5, 4, 5, 0], "answer": 5, "id": "win--classic--140", "task": "win", "rules": "classic"}
+{"moves": [4, 3, 0, 2, 5, 4, 6, 0, 3, 4, 0, 6, 0, 5, 6, 6, 3, 6, 5, 2, 0, 0, 4, 3, 1, 4, 1, 4, 6, 2, 3, 5, 3], "answer": 2, "id": "win--classic--141", "task": "win", "rules": "classic"}
+{"moves": [4, 0, 1, 0, 6, 3, 4, 6, 6, 4, 1, 6, 5, 6, 3, 6, 2, 1, 5, 0, 3, 3, 5], "answer": 0, "id": "win--classic--142", "task": "win", "rules": "classic"}
+{"moves": [4, 3, 1, 4, 6, 4, 5, 1, 2, 6, 5, 2, 5, 5, 2, 1, 4, 6, 0, 2, 6], "answer": 3, "id": "win--classic--143", "task": "win", "rules": "classic"}
+{"moves": [6, 2, 2, 5, 4, 3, 3, 0, 5], "answer": 1, "id": "win--classic--144", "task": "win", "rules": "classic"}
+{"moves": [4, 4, 4, 2, 5, 5, 0, 0, 0, 2, 2, 6, 6, 4, 1, 4, 0, 0, 0, 3, 2, 2, 1, 2, 5, 4, 1, 1, 3, 3], "answer": 3, "id": "win--classic--145", "task": "win", "rules": "classic"}
+{"moves": [4, 0, 4, 2, 2, 3, 6, 5, 6, 6, 2, 4, 6, 6, 3], "answer": 1, "id": "win--classic--146", "task": "win", "rules": "classic"}
+{"moves": [6, 6, 4, 2, 3, 4, 0, 3, 3, 4, 3, 2, 0, 2, 4, 0, 3, 5], "answer": 3, "id": "win--classic--147", "task": "win", "rules": "classic"}
+{"moves": [2, 0, 3, 2, 5, 5, 6, 5, 2, 6, 2, 6, 1, 5], "answer": 4, "id": "win--classic--148", "task": "win", "rules": "classic"}
+{"moves": [0, 5, 3, 6, 3, 6, 2, 0], "answer": 1, "id": "win--classic--149", "task": "win", "rules": "classic"}
+{"moves": [2, 3, 1, 1, 3, 0, 4, 1, 3, 0, 1, 3, 0, 0, 4, 3, 0, 4, 1], "answer": 2, "id": "win--5x5-k3--0", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 3, 4, 1, 0, 0], "answer": 2, "id": "win--5x5-k3--1", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 0, 4, 1, 0, 3, 3], "answer": 2, "id": "win--5x5-k3--2", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 2, 3, 4, 0, 1], "answer": 3, "id": "win--5x5-k3--3", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 0, 4, 0], "answer": 2, "id": "win--5x5-k3--4", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 1, 4, 3, 4, 1], "answer": 4, "id": "win--5x5-k3--5", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 1, 4, 1, 0, 3, 3, 4, 3], "answer": 1, "id": "win--5x5-k3--6", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 4, 2, 4, 0], "answer": 4, "id": "win--5x5-k3--7", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 2, 4, 1, 0, 0, 0, 4, 0], "answer": 1, "id": "win--5x5-k3--8", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 0, 1, 1, 4, 1, 2, 3], "answer": 4, "id": "win--5x5-k3--9", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 4, 0, 0], "answer": 1, "id": "win--5x5-k3--10", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 1, 2, 1, 2], "answer": 1, "id": "win--5x5-k3--11", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 3, 0, 0], "answer": 1, "id": "win--5x5-k3--12", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 3, 3, 2, 0], "answer": 4, "id": "win--5x5-k3--13", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 4, 2, 3], "answer": 0, "id": "win--5x5-k3--14", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 0, 0, 1, 1, 0], "answer": 2, "id": "win--5x5-k3--15", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 1, 0, 2, 4, 0, 2, 2, 0, 4, 3, 1, 2], "answer": 1, "id": "win--5x5-k3--16", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 4, 3, 1], "answer": 2, "id": "win--5x5-k3--17", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 0, 1, 4, 0, 4, 0, 1, 3, 2, 4], "answer": 2, "id": "win--5x5-k3--18", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 0, 1, 0], "answer": 3, "id": "win--5x5-k3--19", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 3, 4, 3, 2], "answer": 3, "id": "win--5x5-k3--20", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 0, 4, 2, 2], "answer": 1, "id": "win--5x5-k3--21", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 3, 0, 1, 0, 3], "answer": 0, "id": "win--5x5-k3--22", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 1, 3, 4, 2, 1, 0, 2, 2, 2], "answer": 1, "id": "win--5x5-k3--23", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 2, 2, 0, 3, 4, 4, 3], "answer": 1, "id": "win--5x5-k3--24", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 0, 3, 2], "answer": 3, "id": "win--5x5-k3--25", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 3, 4, 4, 4, 4], "answer": 2, "id": "win--5x5-k3--26", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 0, 2, 4, 4, 4], "answer": 1, "id": "win--5x5-k3--27", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 4, 4, 2, 0, 1, 1, 1, 1], "answer": 3, "id": "win--5x5-k3--28", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 2, 4, 3, 1, 3, 2], "answer": 3, "id": "win--5x5-k3--29", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 0, 1, 3, 1, 0, 3], "answer": 0, "id": "win--5x5-k3--30", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 3, 2, 4], "answer": 0, "id": "win--5x5-k3--31", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 3, 4, 0, 0, 4, 0, 3], "answer": 0, "id": "win--5x5-k3--32", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 4, 0, 0, 0, 3], "answer": 1, "id": "win--5x5-k3--33", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 3, 0, 2, 0, 3, 4, 1], "answer": 0, "id": "win--5x5-k3--34", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 2, 3, 4, 1, 3, 4, 1, 0, 1, 1, 3], "answer": 2, "id": "win--5x5-k3--35", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 2, 0, 3, 3, 3, 0, 2, 2], "answer": 1, "id": "win--5x5-k3--36", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 3, 4, 4, 0, 0, 0, 1, 3, 0, 4, 0, 3, 2], "answer": 3, "id": "win--5x5-k3--37", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 0, 1, 0], "answer": 1, "id": "win--5x5-k3--38", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 0, 2, 0, 1], "answer": 0, "id": "win--5x5-k3--39", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 2, 2, 4, 4, 2, 0, 2], "answer": 3, "id": "win--5x5-k3--40", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 2, 2, 4, 0, 2], "answer": 1, "id": "win--5x5-k3--41", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 1, 2, 1, 1, 4, 0, 3], "answer": 0, "id": "win--5x5-k3--42", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 2, 3, 3, 1, 1, 4, 0, 1, 4, 4, 0, 1, 4, 0, 0, 2, 4], "answer": 3, "id": "win--5x5-k3--43", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 4, 0, 0, 0, 2], "answer": 1, "id": "win--5x5-k3--44", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 2, 2, 3, 1], "answer": 4, "id": "win--5x5-k3--45", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 3, 3, 4, 3], "answer": 2, "id": "win--5x5-k3--46", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 2, 4, 3, 2], "answer": 1, "id": "win--5x5-k3--47", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 3, 1, 3, 3, 4, 1, 1, 1, 2], "answer": 2, "id": "win--5x5-k3--48", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 3, 1, 1, 1, 2], "answer": 0, "id": "win--5x5-k3--49", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 0, 0, 2, 0, 2, 4, 3], "answer": 0, "id": "win--5x5-k3--50", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 3, 4, 3, 1, 4, 4], "answer": 3, "id": "win--5x5-k3--51", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 2, 2, 4, 1, 2], "answer": 1, "id": "win--5x5-k3--52", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 2, 4, 1, 2, 2, 0], "answer": 3, "id": "win--5x5-k3--53", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 3, 2, 3, 0, 0, 3, 0, 3], "answer": 0, "id": "win--5x5-k3--54", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 4, 2, 0, 3, 3, 2, 2, 3, 1, 3], "answer": 1, "id": "win--5x5-k3--55", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 1, 3, 2, 4, 1, 1], "answer": 0, "id": "win--5x5-k3--56", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 3, 0, 1], "answer": 0, "id": "win--5x5-k3--57", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 4, 3, 1, 0, 1, 4], "answer": 1, "id": "win--5x5-k3--58", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 4, 0, 2, 2, 3, 0], "answer": 1, "id": "win--5x5-k3--59", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 0, 4, 1], "answer": 2, "id": "win--5x5-k3--60", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 0, 4, 0, 4, 4, 3, 1], "answer": 2, "id": "win--5x5-k3--61", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 3, 3, 4, 0, 1, 3, 3, 3, 4], "answer": 0, "id": "win--5x5-k3--62", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 2, 3, 1, 4], "answer": 0, "id": "win--5x5-k3--63", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 1, 2, 2, 1, 3, 2], "answer": 3, "id": "win--5x5-k3--64", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 2, 3, 3, 3, 3, 0, 1], "answer": 4, "id": "win--5x5-k3--65", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 2, 2, 0, 0, 4, 0], "answer": 1, "id": "win--5x5-k3--66", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 1, 1, 1, 4, 2], "answer": 4, "id": "win--5x5-k3--67", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 0, 3, 2, 4, 0, 4, 2, 2, 3], "answer": 4, "id": "win--5x5-k3--68", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 0, 1, 0, 4, 4, 2], "answer": 0, "id": "win--5x5-k3--69", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 2, 4, 2, 0, 4, 2, 1, 4, 2, 0], "answer": 0, "id": "win--5x5-k3--70", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 1, 1, 4, 4, 3, 3, 3, 3, 3, 0, 4, 1], "answer": 2, "id": "win--5x5-k3--71", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 2, 1, 0, 4, 0], "answer": 3, "id": "win--5x5-k3--72", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 1, 4, 1, 4, 3], "answer": 4, "id": "win--5x5-k3--73", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 1, 4, 1, 0, 3, 0, 2], "answer": 0, "id": "win--5x5-k3--74", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 0, 1, 1], "answer": 3, "id": "win--5x5-k3--75", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 0, 2, 3, 3, 3, 3, 4], "answer": 1, "id": "win--5x5-k3--76", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 2, 3, 2], "answer": 3, "id": "win--5x5-k3--77", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 3, 1, 3, 2, 2], "answer": 0, "id": "win--5x5-k3--78", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 3, 1, 4, 4, 0], "answer": 1, "id": "win--5x5-k3--79", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 2, 1, 3, 0, 3], "answer": 1, "id": "win--5x5-k3--80", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 2, 0, 4, 2, 2, 2, 2, 3, 0, 1, 3], "answer": 3, "id": "win--5x5-k3--81", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 3, 1, 4, 3, 4, 2], "answer": 4, "id": "win--5x5-k3--82", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 1, 3, 1], "answer": 3, "id": "win--5x5-k3--83", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 3, 2, 4], "answer": 1, "id": "win--5x5-k3--84", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 2, 0, 1, 2, 1], "answer": 1, "id": "win--5x5-k3--85", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 4, 4, 0, 2, 1], "answer": 3, "id": "win--5x5-k3--86", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 3, 3, 2, 2, 1, 4, 4, 4, 2, 1, 4, 2], "answer": 0, "id": "win--5x5-k3--87", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 0, 2, 0], "answer": 2, "id": "win--5x5-k3--88", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 3, 1, 0], "answer": 2, "id": "win--5x5-k3--89", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 1, 0, 3, 1, 3, 3], "answer": 2, "id": "win--5x5-k3--90", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 3, 2, 1], "answer": 4, "id": "win--5x5-k3--91", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 4, 1, 0], "answer": 1, "id": "win--5x5-k3--92", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 1, 4, 2, 1, 3, 0, 4, 4, 2, 1, 1, 4, 4], "answer": 3, "id": "win--5x5-k3--93", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 4, 2, 1, 0, 3, 1, 0, 4, 4], "answer": 0, "id": "win--5x5-k3--94", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 3, 1, 4], "answer": 0, "id": "win--5x5-k3--95", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 3, 3, 0, 3, 0], "answer": 3, "id": "win--5x5-k3--96", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 4, 4, 2, 2, 1, 3, 1, 2, 2, 4], "answer": 1, "id": "win--5x5-k3--97", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 1, 2, 0, 4, 3, 1, 3], "answer": 4, "id": "win--5x5-k3--98", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 1, 0, 3], "answer": 2, "id": "win--5x5-k3--99", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 2, 1, 1, 2, 1, 0, 3], "answer": 0, "id": "win--5x5-k3--100", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 0, 1, 3, 3, 4], "answer": 1, "id": "win--5x5-k3--101", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 3, 1, 2, 3], "answer": 4, "id": "win--5x5-k3--102", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 0, 2, 0, 3, 4, 3], "answer": 0, "id": "win--5x5-k3--103", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 2, 4, 2], "answer": 4, "id": "win--5x5-k3--104", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 0, 4, 0, 2], "answer": 0, "id": "win--5x5-k3--105", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 2, 0, 2, 0], "answer": 2, "id": "win--5x5-k3--106", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 1, 0, 2, 4, 4, 2, 0], "answer": 1, "id": "win--5x5-k3--107", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 0, 4, 1, 2, 2, 2], "answer": 1, "id": "win--5x5-k3--108", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 4, 2, 4], "answer": 3, "id": "win--5x5-k3--109", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 0, 4, 1, 4, 4, 2, 2], "answer": 3, "id": "win--5x5-k3--110", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 1, 1, 4, 0, 0, 3, 3, 0, 0, 4, 2, 3, 3], "answer": 2, "id": "win--5x5-k3--111", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 2, 1, 2, 0], "answer": 2, "id": "win--5x5-k3--112", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 4, 0, 0, 1, 1], "answer": 2, "id": "win--5x5-k3--113", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 3, 2, 3, 3, 1, 0, 0], "answer": 4, "id": "win--5x5-k3--114", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 2, 1, 4], "answer": 1, "id": "win--5x5-k3--115", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 1, 2, 1, 2], "answer": 1, "id": "win--5x5-k3--116", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 2, 0, 1, 0, 4, 4, 2], "answer": 0, "id": "win--5x5-k3--117", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 2, 1, 1, 0, 1, 2, 2, 3], "answer": 1, "id": "win--5x5-k3--118", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 3, 3, 3, 4, 0, 4, 4, 4, 3, 1], "answer": 3, "id": "win--5x5-k3--119", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 0, 0, 4, 2, 3], "answer": 2, "id": "win--5x5-k3--120", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 3, 1, 4], "answer": 1, "id": "win--5x5-k3--121", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 4, 0, 4, 3], "answer": 4, "id": "win--5x5-k3--122", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 2, 0, 1, 0, 0, 2], "answer": 1, "id": "win--5x5-k3--123", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 1, 4, 0, 3, 0], "answer": 2, "id": "win--5x5-k3--124", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 0, 3, 4], "answer": 1, "id": "win--5x5-k3--125", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 3, 1, 3, 2], "answer": 3, "id": "win--5x5-k3--126", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 2, 4, 0, 0, 1, 2, 1, 3], "answer": 1, "id": "win--5x5-k3--127", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 1, 1, 4, 1, 4], "answer": 1, "id": "win--5x5-k3--128", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 4, 3, 2], "answer": 1, "id": "win--5x5-k3--129", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 0, 0, 4, 2, 0, 4, 4, 0, 4, 3], "answer": 4, "id": "win--5x5-k3--130", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 3, 0, 4, 1, 3], "answer": 2, "id": "win--5x5-k3--131", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 3, 1, 3], "answer": 0, "id": "win--5x5-k3--132", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 1, 3, 3, 0, 4, 4, 2], "answer": 2, "id": "win--5x5-k3--133", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 2, 4, 3, 2, 4, 4, 0, 4, 3, 1], "answer": 3, "id": "win--5x5-k3--134", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 4, 3, 0, 4, 3, 4, 3], "answer": 4, "id": "win--5x5-k3--135", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 1, 3, 1, 3, 3, 1, 0, 4, 3, 3, 1, 1], "answer": 2, "id": "win--5x5-k3--136", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 0, 3, 4], "answer": 2, "id": "win--5x5-k3--137", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 0, 0, 2, 2, 4, 2, 0, 4], "answer": 3, "id": "win--5x5-k3--138", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 1, 2, 3, 2, 4, 0, 1], "answer": 2, "id": "win--5x5-k3--139", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 0, 2, 2], "answer": 1, "id": "win--5x5-k3--140", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 1, 2, 1, 3, 0, 1, 3, 3, 4, 4, 3, 3, 1, 1], "answer": 2, "id": "win--5x5-k3--141", "task": "win", "rules": "5x5-k3"}
+{"moves": [4, 3, 0, 3, 1, 1], "answer": 2, "id": "win--5x5-k3--142", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 2, 1, 3, 0, 2], "answer": 0, "id": "win--5x5-k3--143", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 2, 0, 4], "answer": 1, "id": "win--5x5-k3--144", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 0, 2, 3, 4, 4, 0, 4], "answer": 2, "id": "win--5x5-k3--145", "task": "win", "rules": "5x5-k3"}
+{"moves": [1, 0, 3, 1, 3, 0, 1, 3, 1, 1, 3], "answer": 0, "id": "win--5x5-k3--146", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 3, 4, 2, 4, 0], "answer": 4, "id": "win--5x5-k3--147", "task": "win", "rules": "5x5-k3"}
+{"moves": [3, 0, 4, 3, 1, 1], "answer": 2, "id": "win--5x5-k3--148", "task": "win", "rules": "5x5-k3"}
+{"moves": [0, 2, 3, 4, 4, 3, 0, 3], "answer": 0, "id": "win--5x5-k3--149", "task": "win", "rules": "5x5-k3"}
+{"moves": [2, 1, 5, 0, 4, 4], "answer": 3, "id": "win--inverted--0", "task": "win", "rules": "inverted"}
+{"moves": [0, 5, 0, 6, 1, 6, 2, 4, 5, 4, 0, 2, 1, 1, 1, 0, 6, 6], "answer": 3, "id": "win--inverted--1", "task": "win", "rules": "inverted"}
+{"moves": [3, 6, 3, 1, 2, 1, 2, 0, 1, 5, 0, 1, 5, 1, 6, 4, 6, 6, 3, 3, 0, 0, 3], "answer": 2, "id": "win--inverted--2", "task": "win", "rules": "inverted"}
+{"moves": [3, 3, 2, 1, 0, 6, 6, 3, 2, 3, 2, 2, 1, 6, 1, 0, 3, 6, 6, 2, 4, 6, 2, 0, 4, 0, 3, 4], "answer": 5, "id": "win--inverted--3", "task": "win", "rules": "inverted"}
+{"moves": [0, 4, 6, 6, 4, 1, 0, 2, 0], "answer": 3, "id": "win--inverted--4", "task": "win", "rules": "inverted"}
+{"moves": [6, 3, 1, 1, 2, 5, 1, 2, 5, 6, 5, 6, 4, 3, 1], "answer": 4, "id": "win--inverted--5", "task": "win", "rules": "inverted"}
+{"moves": [0, 4, 3, 6, 1, 4], "answer": 2, "id": "win--inverted--6", "task": "win", "rules": "inverted"}
+{"moves": [0, 4, 0, 4, 6, 4, 1, 3, 0], "answer": 4, "id": "win--inverted--7", "task": "win", "rules": "inverted"}
+{"moves": [6, 2, 2, 2, 0, 3, 6, 3, 0, 0, 2, 1, 2, 2, 6, 5, 5, 1, 1, 3, 5, 6, 0, 6, 0, 5, 0, 6, 3, 3], "answer": 1, "id": "win--inverted--8", "task": "win", "rules": "inverted"}
+{"moves": [2, 6, 6, 1, 1, 5, 0, 3, 6, 0, 3, 3, 3, 5, 3], "answer": 4, "id": "win--inverted--9", "task": "win", "rules": "inverted"}
+{"moves": [3, 0, 6, 1, 3, 4, 5, 5, 1, 0, 3, 0, 6, 4], "answer": 3, "id": "win--inverted--10", "task": "win", "rules": "inverted"}
+{"moves": [6, 6, 5, 2, 2, 2, 3, 2, 5, 3, 5, 5, 5, 4, 6, 0, 6, 5, 3, 2, 2, 1], "answer": 4, "id": "win--inverted--11", "task": "win", "rules": "inverted"}
+{"moves": [5, 0, 2, 6, 0, 2, 5, 5, 4, 0], "answer": 3, "id": "win--inverted--12", "task": "win", "rules": "inverted"}
+{"moves": [3, 0, 4, 0, 6, 2, 6, 6, 2, 3, 2, 2], "answer": 5, "id": "win--inverted--13", "task": "win", "rules": "inverted"}
+{"moves": [6, 6, 6, 4, 2, 3, 1, 6, 4, 1, 5, 5, 2, 4, 5, 6, 6, 4, 3, 4, 0, 5, 3, 1, 3], "answer": 4, "id": "win--inverted--14", "task": "win", "rules": "inverted"}
+{"moves": [2, 6, 5, 5, 2, 1, 4, 4, 2, 3], "answer": 2, "id": "win--inverted--15", "task": "win", "rules": "inverted"}
+{"moves": [4, 0, 0, 2, 0, 3, 3, 5, 6], "answer": 1, "id": "win--inverted--16", "task": "win", "rules": "inverted"}
+{"moves": [6, 6, 3, 3, 4, 3, 3, 0], "answer": 5, "id": "win--inverted--17", "task": "win", "rules": "inverted"}
+{"moves": [0, 2, 2, 5, 1, 4, 2, 6, 1, 5, 3, 3, 6, 5, 0, 4, 4, 0, 5, 2, 6], "answer": 3, "id": "win--inverted--18", "task": "win", "rules": "inverted"}
+{"moves": [4, 5, 4, 0, 1, 5, 6, 0, 2, 4, 4, 6], "answer": 3, "id": "win--inverted--19", "task": "win", "rules": "inverted"}
+{"moves": [4, 5, 6, 4, 6, 4, 0, 0, 1, 5, 6, 1], "answer": 6, "id": "win--inverted--20", "task": "win", "rules": "inverted"}
+{"moves": [4, 0, 1, 2, 3, 6, 5, 0, 6, 0, 6], "answer": 0, "id": "win--inverted--21", "task": "win", "rules": "inverted"}
+{"moves": [1, 4, 3, 6, 2, 4], "answer": 0, "id": "win--inverted--22", "task": "win", "rules": "inverted"}
+{"moves": [1, 3, 2, 4, 6, 0, 2, 2, 3, 4, 0, 5, 6, 2, 5, 4, 6, 1, 0, 2], "answer": 6, "id": "win--inverted--23", "task": "win", "rules": "inverted"}
+{"moves": [1, 0, 5, 6, 0, 3, 2, 5, 0, 2, 5, 2, 0, 2, 3, 4, 4, 6, 1, 1, 6, 6, 1, 3, 3, 5, 4, 1, 6, 6, 3, 4], "answer": 0, "id": "win--inverted--24", "task": "win", "rules": "inverted"}
+{"moves": [0, 5, 2, 5, 2, 5, 4, 6, 2, 2, 3, 4, 6, 0, 2, 0, 6, 4, 4, 2], "answer": 1, "id": "win--inverted--25", "task": "win", "rules": "inverted"}
+{"moves": [3, 1, 4, 0, 6, 4, 6, 4, 1, 1, 1, 6, 0, 4, 3, 0, 0], "answer": 4, "id": "win--inverted--26", "task": "win", "rules": "inverted"}
+{"moves": [4, 1, 1, 5, 2, 0, 5, 4, 4, 6, 3, 4, 3, 0, 1, 0, 0, 4, 0, 4, 1, 2, 5], "answer": 3, "id": "win--inverted--27", "task": "win", "rules": "inverted"}
+{"moves": [5, 4, 4, 3, 5, 5, 2, 1, 5, 0, 4, 3, 5, 4, 0, 6, 5, 1, 3, 4, 1, 6, 2, 6, 1, 3, 0, 1], "answer": 2, "id": "win--inverted--28", "task": "win", "rules": "inverted"}
+{"moves": [5, 3, 2, 0, 6, 0, 2, 3, 3, 2, 3, 3, 1, 0, 4, 4, 5, 3, 5, 6, 2], "answer": 0, "id": "win--inverted--29", "task": "win", "rules": "inverted"}
+{"moves": [6, 2, 1, 2, 2, 4, 6, 3, 3, 3, 1, 4, 1], "answer": 5, "id": "win--inverted--30", "task": "win", "rules": "inverted"}
+{"moves": [2, 5, 2, 3, 5, 4, 5, 3, 1, 4, 3, 3, 0], "answer": 6, "id": "win--inverted--31", "task": "win", "rules": "inverted"}
+{"moves": [5, 5, 6, 3, 5, 2, 6, 6, 5, 5, 1, 6, 6, 0, 5, 2, 1, 6, 1, 2, 4], "answer": 2, "id": "win--inverted--32", "task": "win", "rules": "inverted"}
+{"moves": [0, 0, 3, 2, 1, 1, 3, 3, 6, 2, 1, 2, 6], "answer": 2, "id": "win--inverted--33", "task": "win", "rules": "inverted"}
+{"moves": [2, 4, 5, 1, 0, 2, 5, 0, 5, 2, 2, 1], "answer": 5, "id": "win--inverted--34", "task": "win", "rules": "inverted"}
+{"moves": [4, 5, 6, 5, 2, 6, 2, 4, 0, 5, 3, 1, 5, 5, 6, 0, 1, 4, 1, 0, 5, 0, 0, 1, 3, 2, 6, 1, 0, 6, 1], "answer": 3, "id": "win--inverted--35", "task": "win", "rules": "inverted"}
+{"moves": [6, 6, 3, 0, 6, 0, 2, 0, 5, 1], "answer": 4, "id": "win--inverted--36", "task": "win", "rules": "inverted"}
+{"moves": [6, 5, 6, 6, 6, 3, 2, 5, 3, 1, 5, 1, 4, 5, 3, 3, 2, 0, 6], "answer": 2, "id": "win--inverted--37", "task": "win", "rules": "inverted"}
+{"moves": [0, 4, 6, 5, 3, 0, 2, 6], "answer": 1, "id": "win--inverted--38", "task": "win", "rules": "inverted"}
+{"moves": [4, 6, 4, 1, 0, 4, 5, 6, 3, 4, 4, 2, 5, 3, 3, 6, 4, 5, 5, 5, 1, 2, 1], "answer": 6, "id": "win--inverted--39", "task": "win", "rules": "inverted"}
+{"moves": [4, 0, 2, 0, 4, 6, 1, 4], "answer": 3, "id": "win--inverted--40", "task": "win", "rules": "inverted"}
+{"moves": [0, 3, 2, 4, 4, 4, 3, 1, 6, 1, 5, 2, 4, 2, 5, 3, 3, 2], "answer": 6, "id": "win--inverted--41", "task": "win", "rules": "inverted"}
+{"moves": [6, 2, 1, 5, 5, 1, 1, 2, 1, 2, 5, 1, 0, 5, 1, 5, 3], "answer": 2, "id": "win--inverted--42", "task": "win", "rules": "inverted"}
+{"moves": [4, 0, 6, 6, 5, 6, 2, 1, 4, 1, 4, 4, 4, 5, 0, 6, 1, 5, 1], "answer": 6, "id": "win--inverted--43", "task": "win", "rules": "inverted"}
+{"moves": [3, 6, 6, 2, 3, 5, 5, 2, 6, 1, 6, 5, 3, 6, 6, 3, 2, 2, 2, 0, 1, 5, 2, 4], "answer": 4, "id": "win--inverted--44", "task": "win", "rules": "inverted"}
+{"moves": [0, 3, 5, 6, 4, 1, 4, 5, 1, 4, 1, 0, 3, 1, 4, 4, 5, 3, 0, 2, 5, 1], "answer": 2, "id": "win--inverted--45", "task": "win", "rules": "inverted"}
+{"moves": [4, 0, 4, 5, 2, 4, 5, 4, 2, 2, 6, 6, 2, 1, 6, 6, 3, 1, 6, 0, 6, 1, 1, 3, 5, 5, 3], "answer": 3, "id": "win--inverted--46", "task": "win", "rules": "inverted"}
+{"moves": [0, 0, 1, 5, 3, 0, 1, 0, 6, 4, 5, 4, 6], "answer": 0, "id": "win--inverted--47", "task": "win", "rules": "inverted"}
+{"moves": [3, 5, 1, 3, 1, 2, 0, 0, 2, 6, 6, 4, 2, 3, 0, 3, 1, 0], "answer": 1, "id": "win--inverted--48", "task": "win", "rules": "inverted"}
+{"moves": [0, 5, 0, 0, 6, 4, 2, 0, 3, 1, 5, 3, 3, 2, 0, 0, 6, 3, 4, 5, 2, 6, 1, 3, 4, 3], "answer": 1, "id": "win--inverted--49", "task": "win", "rules": "inverted"}
+{"moves": [3, 6, 3, 3, 5, 2, 6, 0, 2, 3, 0, 3, 5, 1, 5, 1], "answer": 5, "id": "win--inverted--50", "task": "win", "rules": "inverted"}
+{"moves": [0, 1, 2, 6, 5, 3, 5, 0, 6, 3, 5, 4], "answer": 5, "id": "win--inverted--51", "task": "win", "rules": "inverted"}
+{"moves": [6, 0, 6, 4, 1, 6, 1, 6, 3, 5, 4, 0, 2, 3, 4, 2, 1, 4], "answer": 1, "id": "win--inverted--52", "task": "win", "rules": "inverted"}
+{"moves": [5, 4, 3, 5, 0, 3, 1, 6, 6, 1, 6, 3, 3, 3, 0, 5, 3, 1], "answer": 2, "id": "win--inverted--53", "task": "win", "rules": "inverted"}
+{"moves": [0, 2, 1, 2, 2, 2, 0, 1, 2, 6, 6, 3, 3, 5, 0], "answer": 4, "id": "win--inverted--54", "task": "win", "rules": "inverted"}
+{"moves": [6, 4, 1, 4, 2, 6, 4, 4, 4, 0, 3, 6, 0, 5, 0, 1, 3, 5, 3, 1, 6, 1, 4, 2, 0], "answer": 1, "id": "win--inverted--55", "task": "win", "rules": "inverted"}
+{"moves": [2, 3, 2, 6, 6, 2, 2, 3, 6, 0, 3, 4, 1, 2, 6, 1, 3], "answer": 5, "id": "win--inverted--56", "task": "win", "rules": "inverted"}
+{"moves": [1, 1, 0, 6, 2, 1, 6, 2, 0, 2, 0, 2, 5, 3, 2, 4, 5, 2, 6, 1], "answer": 0, "id": "win--inverted--57", "task": "win", "rules": "inverted"}
+{"moves": [3, 5, 1, 3, 2, 2, 5, 0], "answer": 4, "id": "win--inverted--58", "task": "win", "rules": "inverted"}
+{"moves": [2, 5, 5, 3, 5, 3, 0, 1, 1, 3, 0], "answer": 3, "id": "win--inverted--59", "task": "win", "rules": "inverted"}
+{"moves": [2, 3, 3, 1, 4, 1, 0, 1, 2, 5, 6, 2, 6, 6, 2, 0, 5, 3, 1, 5], "answer": 4, "id": "win--inverted--60", "task": "win", "rules": "inverted"}
+{"moves": [5, 0, 5, 3, 4, 6, 5, 2, 1, 3], "answer": 5, "id": "win--inverted--61", "task": "win", "rules": "inverted"}
+{"moves": [1, 0, 4, 3, 0, 6, 2, 1, 4, 6, 5, 1, 0, 3, 3, 1, 1, 1, 3, 4, 6, 3, 3, 5, 0, 0, 5, 0, 6, 2, 6], "answer": 2, "id": "win--inverted--62", "task": "win", "rules": "inverted"}
+{"moves": [2, 0, 3, 5, 3, 0, 1, 5, 1, 5, 5, 1, 5, 3], "answer": 4, "id": "win--inverted--63", "task": "win", "rules": "inverted"}
+{"moves": [3, 4, 0, 5, 4, 3, 3, 4, 5, 6, 1, 2, 3, 1, 2, 5, 2, 0], "answer": 4, "id": "win--inverted--64", "task": "win", "rules": "inverted"}
+{"moves": [5, 3, 0, 5, 5, 6, 2, 0, 5, 0, 2, 6, 3, 2, 5, 2], "answer": 5, "id": "win--inverted--65", "task": "win", "rules": "inverted"}
+{"moves": [0, 1, 3, 3, 5, 0, 2, 3], "answer": 4, "id": "win--inverted--66", "task": "win", "rules": "inverted"}
+{"moves": [4, 1, 3, 3, 2, 2, 1, 6, 3, 5, 2, 4, 3], "answer": 5, "id": "win--inverted--67", "task": "win", "rules": "inverted"}
+{"moves": [1, 3, 0, 0, 4, 0, 2, 4, 4, 0, 5, 6, 0, 6, 4, 6, 4], "answer": 6, "id": "win--inverted--68", "task": "win", "rules": "inverted"}
+{"moves": [4, 5, 0, 4, 2, 1, 0, 6, 4, 3, 5, 2, 1, 5, 0, 5, 3, 6, 4, 5], "answer": 0, "id": "win--inverted--69", "task": "win", "rules": "inverted"}
+{"moves": [2, 5, 5, 0, 2, 5, 5, 5, 1, 2, 6, 6, 0, 3, 1, 5], "answer": 3, "id": "win--inverted--70", "task": "win", "rules": "inverted"}
+{"moves": [6, 5, 1, 1, 2, 2, 2, 3, 1, 4, 2, 4, 4, 0, 4, 6, 1, 4, 2, 1, 4, 5], "answer": 2, "id": "win--inverted--71", "task": "win", "rules": "inverted"}
+{"moves": [4, 2, 1, 3, 0, 2, 0, 4, 1, 0, 5, 3, 0, 4, 0], "answer": 5, "id": "win--inverted--72", "task": "win", "rules": "inverted"}
+{"moves": [4, 1, 2, 2, 6, 4, 5, 4, 4, 3, 5, 3, 6], "answer": 1, "id": "win--inverted--73", "task": "win", "rules": "inverted"}
+{"moves": [6, 4, 0, 5, 6, 4, 0, 2, 1, 6, 0], "answer": 3, "id": "win--inverted--74", "task": "win", "rules": "inverted"}
+{"moves": [4, 2, 0, 4, 5, 1, 2, 6, 3, 1, 1, 1, 5, 5, 5, 1, 0, 0], "answer": 0, "id": "win--inverted--75", "task": "win", "rules": "inverted"}
+{"moves": [6, 2, 0, 4, 5, 6, 3, 4, 1, 5, 6, 1, 3, 6, 6, 5, 0, 5, 1, 2, 6, 1, 5, 5, 2, 2, 0, 0, 0, 2, 2, 4], "answer": 3, "id": "win--inverted--76", "task": "win", "rules": "inverted"}
+{"moves": [1, 0, 0, 5, 4, 3, 2, 5, 4, 5, 0, 0, 2, 2, 4, 0, 6, 0, 6, 6, 1, 4, 2, 6, 2, 6], "answer": 3, "id": "win--inverted--77", "task": "win", "rules": "inverted"}
+{"moves": [3, 0, 5, 6, 2, 5, 1, 0, 0, 6, 2, 2, 6, 0, 1, 0], "answer": 4, "id": "win--inverted--78", "task": "win", "rules": "inverted"}
+{"moves": [4, 5, 4, 0, 4, 3, 2, 3, 5, 4, 4, 6, 6, 2, 0, 3, 3, 0, 4], "answer": 1, "id": "win--inverted--79", "task": "win", "rules": "inverted"}
+{"moves": [4, 5, 1, 5, 2, 1, 5, 4, 0, 0, 1, 2], "answer": 3, "id": "win--inverted--80", "task": "win", "rules": "inverted"}
+{"moves": [2, 1, 5, 2, 6, 3, 2, 4, 1, 6, 4, 1, 4, 6, 2, 2, 5, 5, 0, 5, 5, 2, 6, 3], "answer": 3, "id": "win--inverted--81", "task": "win", "rules": "inverted"}
+{"moves": [3, 4, 6, 0, 4, 0, 2, 2, 4, 4, 3, 0, 1, 4, 5, 3, 6], "answer": 0, "id": "win--inverted--82", "task": "win", "rules": "inverted"}
+{"moves": [1, 6, 2, 5, 1, 3, 1, 2, 3, 6, 3, 0, 0, 2], "answer": 1, "id": "win--inverted--83", "task": "win", "rules": "inverted"}
+{"moves": [1, 3, 6, 4, 0, 2, 3, 0, 6, 3, 1, 0, 5, 3, 1, 3], "answer": 1, "id": "win--inverted--84", "task": "win", "rules": "inverted"}
+{"moves": [5, 2, 4, 5, 4, 2, 3, 4], "answer": 6, "id": "win--inverted--85", "task": "win", "rules": "inverted"}
+{"moves": [2, 2, 1, 2, 3, 6, 6, 6, 6, 0, 0, 2, 2, 4, 1, 6, 1, 0, 4, 0, 6, 4, 2, 0, 4], "answer": 0, "id": "win--inverted--86", "task": "win", "rules": "inverted"}
+{"moves": [4, 0, 3, 6, 0, 3, 3, 3, 5, 3], "answer": 2, "id": "win--inverted--87", "task": "win", "rules": "inverted"}
+{"moves": [4, 2, 6, 4, 6, 6, 6, 3, 3, 0, 1, 0, 5, 6, 3, 0, 2], "answer": 0, "id": "win--inverted--88", "task": "win", "rules": "inverted"}
+{"moves": [3, 4, 5, 5, 2, 4, 2, 1, 5, 0, 3, 2, 4, 3, 4, 0, 6, 1], "answer": 5, "id": "win--inverted--89", "task": "win", "rules": "inverted"}
+{"moves": [2, 5, 5, 0, 2, 0, 2, 0], "answer": 2, "id": "win--inverted--90", "task": "win", "rules": "inverted"}
+{"moves": [3, 0, 2, 2, 0, 1, 5, 5], "answer": 4, "id": "win--inverted--91", "task": "win", "rules": "inverted"}
+{"moves": [2, 6, 5, 0, 4, 3, 5, 2, 6, 1, 5, 3, 6, 0, 1, 0, 3, 6], "answer": 5, "id": "win--inverted--92", "task": "win", "rules": "inverted"}
+{"moves": [2, 4, 0, 5, 6, 5, 0, 0, 0, 0, 1, 5, 1, 1, 5, 0, 1, 4, 4, 5], "answer": 3, "id": "win--inverted--93", "task": "win", "rules": "inverted"}
+{"moves": [2, 3, 3, 1, 0, 0, 5, 4, 3, 1, 3, 2, 0, 0], "answer": 3, "id": "win--inverted--94", "task": "win", "rules": "inverted"}
+{"moves": [6, 4, 4, 5, 6, 5, 0, 2, 2, 2, 0, 4, 2], "answer": 3, "id": "win--inverted--95", "task": "win", "rules": "inverted"}
+{"moves": [0, 4, 6, 2, 3, 2, 0, 5, 6, 2, 5, 1, 1, 0, 0, 0, 1, 6, 6], "answer": 2, "id": "win--inverted--96", "task": "win", "rules": "inverted"}
+{"moves": [4, 4, 6, 5, 4, 2, 0, 6, 0, 0, 2, 3, 4, 3, 1, 1], "answer": 3, "id": "win--inverted--97", "task": "win", "rules": "inverted"}
+{"moves": [5, 3, 5, 4, 6, 1, 3], "answer": 2, "id": "win--inverted--98", "task": "win", "rules": "inverted"}
+{"moves": [0, 0, 1, 5, 3, 6], "answer": 2, "id": "win--inverted--99", "task": "win", "rules": "inverted"}
+{"moves": [0, 5, 0, 6, 0, 6, 5, 1], "answer": 0, "id": "win--inverted--100", "task": "win", "rules": "inverted"}
+{"moves": [4, 3, 3, 3, 5, 0, 2, 0, 6, 3, 1, 1, 1, 0, 6], "answer": 0, "id": "win--inverted--101", "task": "win", "rules": "inverted"}
+{"moves": [3, 2, 1, 0, 2, 5, 6, 1, 2, 1, 1, 0, 3, 6], "answer": 4, "id": "win--inverted--102", "task": "win", "rules": "inverted"}
+{"moves": [6, 0, 1, 4, 5, 3, 3, 0, 2, 0, 1, 2, 3, 6, 6], "answer": 0, "id": "win--inverted--103", "task": "win", "rules": "inverted"}
+{"moves": [3, 3, 0, 3, 4, 4, 1, 1, 5, 2, 0, 4], "answer": 6, "id": "win--inverted--104", "task": "win", "rules": "inverted"}
+{"moves": [0, 4, 0, 3, 4, 2, 3, 2, 1, 0, 0, 0, 1, 6, 1], "answer": 5, "id": "win--inverted--105", "task": "win", "rules": "inverted"}
+{"moves": [0, 2, 2, 1, 5, 3, 2, 0, 1], "answer": 4, "id": "win--inverted--106", "task": "win", "rules": "inverted"}
+{"moves": [6, 3, 0, 3, 0, 3, 6], "answer": 3, "id": "win--inverted--107", "task": "win", "rules": "inverted"}
+{"moves": [6, 4, 6, 6, 4, 2, 6, 0, 5, 5, 3, 4, 6, 3, 1, 4, 3, 3, 1, 6], "answer": 5, "id": "win--inverted--108", "task": "win", "rules": "inverted"}
+{"moves": [4, 6, 3, 1, 6, 3, 3, 2, 2, 2, 3, 3, 6, 4, 5, 0, 4, 2, 0, 2, 1], "answer": 2, "id": "win--inverted--109", "task": "win", "rules": "inverted"}
+{"moves": [6, 0, 4, 2, 3, 1, 3, 5, 5, 0, 1, 4, 2, 5, 2, 1, 4, 6, 4, 1, 1, 0, 1], "answer": 0, "id": "win--inverted--110", "task": "win", "rules": "inverted"}
+{"moves": [1, 4, 3, 0, 0, 3, 6, 0, 6, 3, 2, 6, 1, 5, 2, 4, 6, 2, 2], "answer": 1, "id": "win--inverted--111", "task": "win", "rules": "inverted"}
+{"moves": [1, 6, 6, 0, 4, 4, 5, 3, 5, 1, 4, 2, 2, 5, 5, 2, 0, 3, 4, 1, 5, 6], "answer": 3, "id": "win--inverted--112", "task": "win", "rules": "inverted"}
+{"moves": [5, 2, 0, 0, 6, 5, 0, 2, 3, 2, 5], "answer": 2, "id": "win--inverted--113", "task": "win", "rules": "inverted"}
+{"moves": [0, 4, 0, 1, 5, 2, 4, 1, 6, 0, 4, 1, 2, 0, 1, 0, 0, 4, 1, 4, 6], "answer": 3, "id": "win--inverted--114", "task": "win", "rules": "inverted"}
+{"moves": [0, 3, 5, 2, 4, 0, 2, 2, 0, 4, 0, 4, 5, 0, 5, 1, 4, 5, 2], "answer": 3, "id": "win--inverted--115", "task": "win", "rules": "inverted"}
+{"moves": [3, 1, 0, 4, 1, 4, 5, 2, 6, 4, 0], "answer": 4, "id": "win--inverted--116", "task": "win", "rules": "inverted"}
+{"moves": [2, 2, 6, 6, 4, 4, 1, 5, 4, 2, 1, 5, 6, 1, 2, 4, 6, 5], "answer": 3, "id": "win--inverted--117", "task": "win", "rules": "inverted"}
+{"moves": [3, 1, 6, 0, 0, 0, 2, 4, 3, 1, 1, 3, 6, 0, 4, 4, 4, 5, 0, 6], "answer": 5, "id": "win--inverted--118", "task": "win", "rules": "inverted"}
+{"moves": [1, 3, 4, 6, 5, 0, 6, 2, 3, 4, 5, 5, 2, 4, 0, 3], "answer": 1, "id": "win--inverted--119", "task": "win", "rules": "inverted"}
+{"moves": [1, 3, 3, 5, 2, 1, 2, 0, 1, 0, 6, 2, 5, 5, 3, 4], "answer": 4, "id": "win--inverted--120", "task": "win", "rules": "inverted"}
+{"moves": [4, 4, 2, 6, 4, 4, 5, 5, 4, 4, 6, 6, 0, 5, 0, 0, 5, 5, 2, 1, 5, 0], "answer": 3, "id": "win--inverted--121", "task": "win", "rules": "inverted"}
+{"moves": [5, 6, 2, 1, 6, 1, 3, 1, 2, 3, 3, 3], "answer": 4, "id": "win--inverted--122", "task": "win", "rules": "inverted"}
+{"moves": [5, 0, 2, 4, 6, 3, 2, 1, 2, 2, 4, 3, 4, 0, 3, 2, 1, 3, 0, 4], "answer": 1, "id": "win--inverted--123", "task": "win", "rules": "inverted"}
+{"moves": [0, 6, 5, 5, 5, 5, 2, 2, 6, 1, 2, 0, 0, 2, 0, 5, 5, 2, 1, 6, 3, 4, 0, 6, 4, 3, 4, 0, 6, 6, 2, 3], "answer": 3, "id": "win--inverted--124", "task": "win", "rules": "inverted"}
+{"moves": [3, 1, 4, 0, 0, 6, 2, 4, 3, 1, 0, 5, 4, 3, 3, 3, 6, 3, 4, 1, 5, 4, 0, 6, 1, 6, 5, 4, 2, 6, 6], "answer": 5, "id": "win--inverted--125", "task": "win", "rules": "inverted"}
+{"moves": [0, 3, 2, 6, 4, 2, 6, 2, 6, 2, 5], "answer": 2, "id": "win--inverted--126", "task": "win", "rules": "inverted"}
+{"moves": [5, 0, 1, 5, 0, 6, 2, 1, 3, 3, 2, 6, 6, 4, 2, 2, 1], "answer": 4, "id": "win--inverted--127", "task": "win", "rules": "inverted"}
+{"moves": [5, 0, 6, 1, 6, 5, 4, 4, 0, 0], "answer": 3, "id": "win--inverted--128", "task": "win", "rules": "inverted"}
+{"moves": [1, 4, 6, 4, 2, 3, 2, 1, 6, 4, 4, 3, 6, 6, 1, 5, 2, 2], "answer": 3, "id": "win--inverted--129", "task": "win", "rules": "inverted"}
+{"moves": [4, 4, 4, 1, 1, 6, 2, 2, 2, 5, 2, 0, 5, 5, 2, 1, 0, 0, 0, 0], "answer": 2, "id": "win--inverted--130", "task": "win", "rules": "inverted"}
+{"moves": [4, 4, 3, 0, 0, 6, 6, 6, 3, 3, 4, 2, 6, 2, 2, 1, 4, 5, 6], "answer": 2, "id": "win--inverted--131", "task": "win", "rules": "inverted"}
+{"moves": [2, 5, 4, 1, 2, 5, 5, 4, 5, 4, 0, 0, 2, 6, 6, 2, 4, 6, 6, 1, 2, 3, 1, 5, 3], "answer": 3, "id": "win--inverted--132", "task": "win", "rules": "inverted"}
+{"moves": [2, 1, 5, 6, 1, 6, 0, 3, 0, 6, 1, 0, 5, 4, 4], "answer": 6, "id": "win--inverted--133", "task": "win", "rules": "inverted"}
+{"moves": [4, 2, 1, 5, 5, 3, 3, 2, 0, 2, 1], "answer": 2, "id": "win--inverted--134", "task": "win", "rules": "inverted"}
+{"moves": [2, 6, 0, 6, 2, 0, 1, 6, 0, 2], "answer": 3, "id": "win--inverted--135", "task": "win", "rules": "inverted"}
+{"moves": [2, 6, 6, 0, 0, 3, 2, 6, 3, 6, 1, 4, 5, 5, 4, 3, 3, 6, 3], "answer": 6, "id": "win--inverted--136", "task": "win", "rules": "inverted"}
+{"moves": [5, 1, 0, 2, 1, 2, 0, 0, 2, 6, 1, 0, 5, 3, 3], "answer": 4, "id": "win--inverted--137", "task": "win", "rules": "inverted"}
+{"moves": [4, 6, 6, 5, 4, 6, 4, 5, 6, 2], "answer": 4, "id": "win--inverted--138", "task": "win", "rules": "inverted"}
+{"moves": [4, 0, 2, 0, 6, 0, 6], "answer": 0, "id": "win--inverted--139", "task": "win", "rules": "inverted"}
+{"moves": [0, 1, 3, 5, 2, 1, 1, 6, 3, 5, 1, 1, 0, 1, 3, 6], "answer": 3, "id": "win--inverted--140", "task": "win", "rules": "inverted"}
+{"moves": [0, 1, 1, 2, 5, 0, 5, 6, 5, 2], "answer": 5, "id": "win--inverted--141", "task": "win", "rules": "inverted"}
+{"moves": [5, 6, 0, 3, 6, 2, 3, 2, 6, 4, 2, 5, 4, 0, 5, 6, 6, 4, 3, 4, 5, 5], "answer": 2, "id": "win--inverted--142", "task": "win", "rules": "inverted"}
+{"moves": [0, 1, 1, 3, 3, 2, 6, 1, 5, 6, 2, 5, 6], "answer": 4, "id": "win--inverted--143", "task": "win", "rules": "inverted"}
+{"moves": [1, 1, 6, 5, 2, 3, 3, 3, 0, 1, 4, 1, 6, 5, 4], "answer": 1, "id": "win--inverted--144", "task": "win", "rules": "inverted"}
+{"moves": [5, 1, 1, 2, 0, 3, 6, 6, 5], "answer": 4, "id": "win--inverted--145", "task": "win", "rules": "inverted"}
+{"moves": [1, 3, 4, 3, 1, 5, 5, 2, 1, 0, 4, 4], "answer": 1, "id": "win--inverted--146", "task": "win", "rules": "inverted"}
+{"moves": [5, 4, 3, 0, 4, 0, 4, 0, 2, 5, 4, 3], "answer": 4, "id": "win--inverted--147", "task": "win", "rules": "inverted"}
+{"moves": [4, 2, 0, 0, 3, 1, 4, 5, 5, 2, 6, 1, 4], "answer": 3, "id": "win--inverted--148", "task": "win", "rules": "inverted"}
+{"moves": [5, 5, 4, 1, 6, 5, 2, 5, 6, 2, 5, 0, 2, 0], "answer": 3, "id": "win--inverted--149", "task": "win", "rules": "inverted"}

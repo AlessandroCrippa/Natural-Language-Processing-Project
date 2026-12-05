@@ -1,0 +1,75 @@
+import json
+import random
+from pathlib import Path
+
+from connect4.board import CLASSIC, INVERTED, SMALL
+from connect4.positions import random_game, random_position, winning_moves
+
+VARIANTS = [CLASSIC, SMALL, INVERTED]
+TASKS = ["landing", "winner", "state", "win", "block"]
+WINNER_NAMES = {0:"none", 1:"X", 2:"O"}
+
+def landing_item(rules, rng):
+    board = random_position(rules, rng)
+    col = rng.choice(board.legal_moves())
+    return {"moves":board.moves, "col":col, "answer":board.landing_row(col)}
+
+def winner_item(rules, rng):
+    if rng.random() < 0.5:
+        board = random_game(rules, rng)
+    else:
+        board = random_position(rules, rng)
+    winner = board.winner if board.winner is not None else 0
+    return {"moves":board.moves, "answer":WINNER_NAMES[winner]}
+
+def state_item(rules, rng):
+    board = random_position(rules, rng)
+    return {"moves":board.moves, "answer": board.grid}
+
+def puzzle_item(rules, rng, kind):
+    while True: 
+        board = random_position(rules, rng)
+        opponent = 2 if board.player == 1 else 1
+        mine = winning_moves(board, board.player)
+        theirs = winning_moves(board, opponent)
+        if kind == "win" and len(mine) == 1:
+            return {"moves":board.moves, "answer":mine[0]}
+        if kind == "block" and len(mine) == 0 and len(theirs) == 1:
+            return {"moves":board.moves, "answer":theirs[0]}
+
+def make_items(task, rules, n, rng):
+    items = []
+    seen = set()
+    while len(items) < n: 
+        if task == "landing":
+            item = landing_item(rules, rng)
+        elif task == "winner":
+            item = winner_item(rules, rng)
+        elif task == "state":
+            item = state_item(rules, rng)
+        else: 
+            item = puzzle_item(rules, rng, task)
+
+        key = str(item["moves"]) + str(item.get("col"))
+        if key in seen: 
+            continue
+        seen.add(key)
+
+        item["id"] = f"{task}--{rules.name}--{len(items)}"
+        item["task"] = task
+        item["rules"] = rules.name
+        items.append(item)
+    return items
+
+def main(n=150, seed=42, out_dir="data"):
+    rng = random.Random(seed)
+    Path(out_dir).mkdir(exist_ok=True)
+    for task in TASKS:
+        with open(f"{out_dir}/{task}.jsonl","w") as f:
+            for rules in VARIANTS:
+                for item in make_items(task, rules, n, rng):
+                    f.write(json.dumps(item)+"\n")
+        print("written", task)
+
+if __name__ == "__main__":
+    main()
