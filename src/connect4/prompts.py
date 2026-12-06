@@ -44,8 +44,10 @@ def question(item, rules):
         example = "\n".join([empty_row]*rules.rows)
         return ("Draw the board after these moves, one row per line from the top to the bottom, " 
                 "using X, O and . for empty cells. Do not explain, write only the board.\n" 
-                f"The answer must have exactly {rules.rows} lines of {rules.cols} symbols, " 
-                f"like this empty board:\n{example}\n"
+                f"The answer must have exactly {rules.rows} lines of {rules.cols} symbols. " 
+                "For example, a board with 2 rows and 3 columns looks like this:\n"
+                ". X .\n"
+                "O X O\n"
                 "Write ANSWER: and then the board.")
 
     if task == "win":

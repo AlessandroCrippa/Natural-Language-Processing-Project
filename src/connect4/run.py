@@ -30,7 +30,7 @@ def run(model, model_name, out_path, data_dir="data", limit=None, batch_size=16)
     with open(out_path, "a") as out:
         for task in TASKS:
             reps = ["moves"] if task == "state" else REPRESENTATIONS
-            max_tokens = 256 if task == "state" else 96
+            max_tokens = 128 if task == "state" else 96
 
             jobs = []
             for item in load_items(f"{data_dir}/{task}.jsonl", limit):
