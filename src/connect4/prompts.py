@@ -30,7 +30,7 @@ def describe_position(item, rules, representation):
 def player_to_move(item):
     return "X" if len(item["moves"]) %2 == 0 else "O"
 
-def question(item):
+def question(item, rules):
     task = item["task"]
     player = player_to_move(item)
     if task == "landing":
@@ -40,7 +40,13 @@ def question(item):
         return("Has one of the players already won the game?\n" "Reply in the form ANSWER: X, ANSWER: O or ANSWER: none")
 
     if task == "state":
-        return ("Draw the board after these moves, one row per line from the top to the bottom, using X, O and . for empty cells.\n" "Write ANSWER: and then the board.")
+        empty_row = " ".join(["."]*rules.cols)
+        example = "\n".join([empty_row]*rules.rows)
+        return ("Draw the board after these moves, one row per line from the top to the bottom, " 
+                "using X, O and . for empty cells. Do not explain, write only the board.\n" 
+                f"The answer must have exaclty {rules.rows} lines of {rules.cols} symbols, " 
+                f"like this empty board:\n{example}\n"
+                "Write ANSWER: and then the board.")
 
     if task == "win":
         return (f"It is {player}'s turn. Which column lets {player} win immediately?\n" "Reply in the form ANSWER: <column>")
@@ -55,5 +61,5 @@ def build_prompt(item, representation="grid"):
     rules = RULES_BY_NAME[item["rules"]]
     if item["task"] == "state":
         representation = "moves"
-    parts = [describe_rules(rules), describe_position(item, rules, representation), question(item)]
+    parts = [describe_rules(rules), describe_position(item, rules, representation), question(item, rules)]
     return "\n\n".join(parts)

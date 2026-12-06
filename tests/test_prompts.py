@@ -34,3 +34,8 @@ def test_player_to_move():
 def test_every_prompt_asks_for_answer():
     for task in ["landing", "winner","state","win","block"]:
         assert "ANSWER:" in build_prompt(make_item(task, col=0))
+
+def test_state_prompt_shows_the_answer_shape():
+    prompt = build_prompt(make_item("state"), "moves")
+    assert "Do not explain" in prompt
+    assert ". . . . . . ." in prompt 
