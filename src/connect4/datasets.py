@@ -8,6 +8,7 @@ from connect4.positions import random_game, random_position, winning_moves
 VARIANTS = [CLASSIC, SMALL, INVERTED]
 TASKS = ["landing", "winner", "state", "win", "block"]
 WINNER_NAMES = {0:"none", 1:"X", 2:"O"}
+CELL_NAMES = {0:"empty", 1:"X",2:"O"}
 
 def landing_item(rules, rng):
     board = random_position(rules, rng)
@@ -23,8 +24,21 @@ def winner_item(rules, rng):
     return {"moves":board.moves, "answer":WINNER_NAMES[winner]}
 
 def state_item(rules, rng):
-    board = random_position(rules, rng)
-    return {"moves":board.moves, "answer": board.grid}
+    while True:    
+        board = random_position(rules, rng)
+        target = rng.choice([0,1,2])
+        if target == 0:
+            col = rng.choice(board.legal_moves())
+            row = board.landing_row(col)
+            return {"moves":board.moves,"row":row,"col":col,"answer":"empty"}
+        cells = []
+        for row in range(rules.rows):
+            for col in range(rules.cols):
+                if board.grid[row][col] == target:
+                    cells.append((row,col))
+        if cells:
+            row, col = rng.choice(cells)
+            return {"moves":board.moves,"row":row,"col":col,"answer":CELL_NAMES[target]}
 
 def puzzle_item(rules, rng, kind):
     while True: 
@@ -50,7 +64,7 @@ def make_items(task, rules, n, rng):
         else: 
             item = puzzle_item(rules, rng, task)
 
-        key = str(item["moves"]) + str(item.get("col"))
+        key = str(item["moves"]) + str(item.get("col")) + str(item.get("row"))
         if key in seen: 
             continue
         seen.add(key)

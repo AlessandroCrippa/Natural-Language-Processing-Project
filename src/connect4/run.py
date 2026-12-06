@@ -30,7 +30,6 @@ def run(model, model_name, out_path, data_dir="data", limit=None, batch_size=16)
     with open(out_path, "a") as out:
         for task in TASKS:
             reps = ["moves"] if task == "state" else REPRESENTATIONS
-            max_tokens = 128 if task == "state" else 96
 
             jobs = []
             for item in load_items(f"{data_dir}/{task}.jsonl", limit):
@@ -42,7 +41,7 @@ def run(model, model_name, out_path, data_dir="data", limit=None, batch_size=16)
             for start in range(0, len(jobs), batch_size):
                 batch = jobs[start:start+batch_size]
                 prompts = [build_prompt(item, rep) for item, rep in batch]
-                answers = model.ask(prompts, max_tokens)
+                answers = model.ask(prompts)
                 for (item, rep), answer in zip(batch, answers):
                     row ={"id":item["id"], "task":task, "rules":item["rules"],
                           "representation":rep,"model":model_name,"response":answer}

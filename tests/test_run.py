@@ -6,7 +6,7 @@ class FakeModel:
     def __init__(self):
         self.asked = 0
 
-    def ask(self, prompts, max_new_tokens):
+    def ask(self, prompts, max_new_tokens=96):
         self.asked += len(prompts)
         return ["ANSWER: 0"]*len(prompts)
 

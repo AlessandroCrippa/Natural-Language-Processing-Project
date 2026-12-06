@@ -16,7 +16,7 @@ def test_moves_representation_shows_only_moves():
     assert "X:3, O:3, X:4" in prompt
 
 def test_state_task_never_shows_the_board():
-    prompt = build_prompt(make_item("state"), "grid")
+    prompt = build_prompt(make_item("state", row=5, col=3), "grid")
     assert "Current board" not in prompt
 
 def test_inverted_rules_are_explained():
@@ -33,10 +33,9 @@ def test_player_to_move():
 
 def test_every_prompt_asks_for_answer():
     for task in ["landing", "winner","state","win","block"]:
-        assert "ANSWER:" in build_prompt(make_item(task, col=0))
+        assert "ANSWER:" in build_prompt(make_item(task, row=0, col=0))
 
-def test_state_prompt_shows_the_answer_shape():
-    prompt = build_prompt(make_item("state"), "moves")
-    assert "do not use tables" in prompt
-    assert "Write exactly 6 lines" in prompt
-    assert "X . . . . . O" in prompt 
+def test_state_prompt_asks_for_one_cell():
+    prompt = build_prompt(make_item("state", row=5, col=3), "moves")
+    assert "row 5, column 3" in prompt
+    assert "ANSWER: empty" in prompt

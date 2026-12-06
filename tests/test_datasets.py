@@ -9,9 +9,16 @@ def test_landing_answer_are_right():
         board = replay(INVERTED, item["moves"])
         assert board.landing_row(item["col"]) == item["answer"]
 
-def test_state_answer_is_the_grid():
-    for item in make_items("state", SMALL, 30, random.Random(0)):
-        assert replay(SMALL, item["moves"]).grid == item["answer"]
+def test_state_answer_is_the_cell():
+    names = {0:"empty",1:"X",2:"O"}
+    for item in make_items("state", INVERTED, 30, random.Random(0)):
+        board = replay(INVERTED, item["moves"])
+        assert names[board.grid[item["row"]][item["col"]]] == item["answer"]
+
+def test_state_answers_are_balanced():
+    answers = [i["answer"] for i in make_items("state", CLASSIC, 90, random.Random(0))]
+    for name in ["X","O","empty"]:
+        assert answers.count(name) > 15
 
 def test_win_puzzles_have_one_solution():
     for item in make_items("win", CLASSIC, 20, random.Random(0)):

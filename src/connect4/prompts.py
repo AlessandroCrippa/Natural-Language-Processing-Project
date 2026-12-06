@@ -40,13 +40,8 @@ def question(item, rules):
         return("Has one of the players already won the game?\n" "Reply in the form ANSWER: X, ANSWER: O or ANSWER: none")
 
     if task == "state":
-        example_row = " ".join(["X","."]+["."]*(rules.cols-3)+["O"])
-        return ("Draw the board after these moves, one row per line from the top to the bottom. " 
-                "Do not explain and do not use tables, | or ---.\n" 
-                f"Write exactly {rules.rows} lines. Each line has {rules.cols} symbols separated by spaces: "
-                "X, O, or . for an empty cell. For example, a line can look like this:\n"
-                f"{example_row}\n"
-                "Write ANSWER: and then the board.")
+        return (f"After these moves, which piece is in row {item['row']}, column {item['col']}?\n"
+                "Reply in the form ANSWER: X, ANSWER: O or ANSWER: empty")
 
     if task == "win":
         return (f"It is {player}'s turn. Which column lets {player} win immediately?\n" "Reply in the form ANSWER: <column>")
