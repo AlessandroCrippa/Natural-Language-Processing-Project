@@ -4,8 +4,14 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 class ChatModel:
     def __init__(self, name):
         self.tokenizer = AutoTokenizer.from_pretrained(name, padding_side = "left")
-        self.model = AutoModelForCausalLM.from_pretrained(name, torch_dtype=torch.float16)
-        self.model.to("cuda")
+        if torch.cuda.is_available():
+            self.device = "cuda"
+            dtype = torch.float16
+        else:
+            self.device = "cpu"
+            dtype = torch.float32
+        self.model = AutoModelForCausalLM.from_pretrained(name, dtype=dtype)
+        self.model.to(self.device)
 
     def ask(self, prompts, max_new_tokens=96):
         texts =[]
@@ -13,7 +19,7 @@ class ChatModel:
             messages = [{"role":"user", "content":prompt}]
             texts.append(self.tokenizer.apply_chat_template(
                 messages, tokenize=False, add_generation_prompt=True))
-        inputs = self.tokenizer(texts, return_tensors="pt",padding=True).to("cuda")
+        inputs = self.tokenizer(texts, return_tensors="pt",padding=True).to(self.device)
         with torch.no_grad():
             output = self.model.generate(**inputs, max_new_tokens=max_new_tokens, do_sample=False)
         new_tokens = output[:, inputs["input_ids"].shape[1]:]
