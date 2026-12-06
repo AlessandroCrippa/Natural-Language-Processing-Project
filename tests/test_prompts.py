@@ -37,5 +37,6 @@ def test_every_prompt_asks_for_answer():
 
 def test_state_prompt_shows_the_answer_shape():
     prompt = build_prompt(make_item("state"), "moves")
-    assert "Do not explain" in prompt
-    assert "exactly 6 lines of 7 symbols" in prompt 
+    assert "do not use tables" in prompt
+    assert "Write exactly 6 lines" in prompt
+    assert "X . . . . . O" in prompt 
