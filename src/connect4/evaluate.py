@@ -92,6 +92,47 @@ def chance_baselines(items):
             baselines[key] = total / len(group)
     return baselines
 
+def mcnemar_p(b,c):
+    n = b+c
+    if n == 0:
+        return 1.0
+    tail = 0
+    for i in range(min(b,c)+1):
+        tail += math.comb(n,i)
+    return min(1.0, 2*tail/2**n)
+
+def grid_vs_moves(rows):
+    pairs = {}
+    for row in rows:
+        if row["task"] == "state":
+            continue
+        key = (row["model"], row["task"], row["rules"])
+        if key not in pairs:
+            pairs[key] = {}
+        if row["id"] not in pairs[key]:
+            pairs[key][row["id"]] = {}
+        pairs[key][row["id"]][row["representation"]] = row["correct"]
+
+    table = []
+    for key in sorted(pairs):
+        b = 0
+        c = 0
+        for answer in pairs[key].values():
+            if answer["grid"] and not answer["moves"]:
+                b += 1
+            if answer["moves"] and not answer["grid"]:
+                c += 1
+        table.append({"model":key[0], "task":key[1], "rules":key[2],
+                      "grid_only":b,"moves_only":c,"p":mcnemar_p(b,c)})
+    return table
+
+def print_mcnemar(table):
+    for t in table:
+        print(f"{t['model']:14} {t['task']:8} {t['rules']:8} "
+              f"grid_only={t['grid_only']:3} moves_only={t['moves_only']:3} p={t['p']:.4f}")
+
+
+
 def print_table(table, baselines):
     for t in table:
         line = (f"{t['model']:14} {t['task']:8} {t['rules']:8} {t['representation']:6} "
@@ -108,3 +149,5 @@ if __name__ == "__main__":
     for path in sorted(glob.glob("results/*.jsonl")):
         rows += load_results(path,items)  
     print_table(accuracy_table(rows), chance_baselines(items))
+    print()
+    print_mcnemar(grid_vs_moves(rows))

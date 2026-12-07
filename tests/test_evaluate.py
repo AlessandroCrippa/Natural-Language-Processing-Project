@@ -1,4 +1,4 @@
-from connect4.evaluate import accuracy_table, wilson, balanced_accuracy, chance_baselines
+from connect4.evaluate import accuracy_table, wilson, balanced_accuracy, chance_baselines, mcnemar_p, grid_vs_moves
 
 def test_wilson_known_values():
     low, high = wilson(8,10)
@@ -36,3 +36,24 @@ def test_chance_baselines():
     assert baselines[("winner","classic")] == 2/3
     assert baselines[("landing","5x5-k3")] == 1/5
     assert baselines[("win","classic")] == 1/7
+
+def test_mcnemar_equal_counts_is_not_significant():
+    assert mcnemar_p(10,10) == 1.0
+    assert mcnemar_p(0,0) == 1.0
+
+def test_mcnemar_known_value():
+    assert round(mcnemar_p(0,10),4) == 0.0020
+
+def test_grid_vs_moves_counts_pairs():
+    rows = [
+        {"model":"m","task":"win","rules":"classic","id":"a","representation":"grid","correct":True},
+        {"model":"m","task":"win","rules":"classic","id":"a","representation":"moves","correct":False},
+        {"model":"m","task":"win","rules":"classic","id":"b","representation":"grid","correct":False},
+        {"model":"m","task":"win","rules":"classic","id":"b","representation":"moves","correct":True},
+        {"model":"m","task":"win","rules":"classic","id":"c","representation":"grid","correct":False},
+        {"model":"m","task":"win","rules":"classic","id":"c","representation":"moves","correct":True},
+    ]
+
+    t = grid_vs_moves(rows)[0]
+    assert t["grid_only"] == 1
+    assert t["moves_only"] == 2
