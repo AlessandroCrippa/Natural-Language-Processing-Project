@@ -1,4 +1,4 @@
-from connect4.evaluate import accuracy_table, wilson, balanced_accuracy, chance_baselines, mcnemar_p, grid_vs_moves, error_type
+from connect4.evaluate import accuracy_table, wilson, balanced_accuracy, chance_baselines, mcnemar_p, grid_vs_moves, error_type, bottow_row_rate
 from connect4.parse import score
 
 def test_wilson_known_values():
@@ -73,3 +73,19 @@ def test_winner_errors():
 def test_win_illegal_move():
     item = {"task":"win","rules":"classic","moves":[0,1,0,1,0,1],"answer":0}
     assert error_type(score(item, "ANSWER: 9"), item) == "illegal_move"
+
+def test_bottom_row_rate():
+    items = {
+        "a":{"task":"landing","rules":"classic","moves":[],"col":0,"answer":5},
+        "b":{"task":"landing","rules":"classic","moves":[0],"col":0,"answer":4},
+    }
+
+    rows = [
+        {"id":"a","model":"m","task":"landing","rules":"classic","representation":"grid","parsed":5},
+        {"id":"b","model":"m","task":"landing","rules":"classic","representation":"grid","parsed":5},
+    ]
+
+    t = bottow_row_rate(rows,items)[0]
+    assert t["said"] == 1.0
+    assert t["truth"] == 0.5
+    

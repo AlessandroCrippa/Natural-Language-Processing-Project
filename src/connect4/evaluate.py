@@ -196,6 +196,35 @@ def print_errors(groups):
                 parts.append(f"{kind}={counts[kind]/n:.2f}")
         print(f"{key[0]:14} {key[1]:8} {key[2]:8} {key[3]:6} "+" ".join(parts))
 
+def bottow_row_rate(rows,items):
+    groups = {}
+    for row in rows:
+        if row["task"] != "landing":
+            continue
+        key = (row["model"], row["rules"], row["representation"])
+        if key not in groups:
+            groups[key] = {"n":0,"said":0,"truth":0}
+        bottom = RULES_BY_NAME[row["rules"]].rows -1
+        groups[key]["n"] += 1
+        if row["parsed"] == bottom:
+            groups[key]["said"] += 1
+        if items[row["id"]]["answer"] == bottom:
+            groups[key]["truth"] += 1
+
+    table = []
+    for key in sorted(groups):
+        g = groups[key]
+        table.append({"model":key[0], "rules":key[1], "representation":key[2],
+                      "said":g["said"]/g["n"], "truth":g["truth"]/g["n"]})
+    return table
+
+def print_bottom_rows(table):
+    for t in table:
+        print(f"{t['model']:14} landing {t['rules']:8} {t['representation']:6}"
+              f"says_bottom={t['said']:.2f} truth_bottom={t['truth']:.2f}")
+
+
+
 def print_table(table, baselines):
     for t in table:
         line = (f"{t['model']:14} {t['task']:8} {t['rules']:8} {t['representation']:6} "
@@ -216,3 +245,5 @@ if __name__ == "__main__":
     print_mcnemar(grid_vs_moves(rows))
     print()
     print_errors(error_table(rows,items))
+    print()
+    print_bottom_rows(bottow_row_rate(rows,items))
