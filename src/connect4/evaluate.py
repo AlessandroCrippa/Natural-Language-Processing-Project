@@ -5,6 +5,7 @@ from connect4.datasets import TASKS
 from connect4.parse import score
 from connect4.positions import replay
 from connect4.prompts import RULES_BY_NAME
+from connect4.board import CLASSIC
 
 def load_items(data_dir="data"):
     items = {}
@@ -131,7 +132,69 @@ def print_mcnemar(table):
         print(f"{t['model']:14} {t['task']:8} {t['rules']:8} "
               f"grid_only={t['grid_only']:3} moves_only={t['moves_only']:3} p={t['p']:.4f}")
 
+def landing_error(row,item):
+    rules = RULES_BY_NAME[item["rules"]]
+    col = item["col"]
+    if rules.gravity == "up":
+        board = replay(rules, item["moves"])
+        lowest_empty = None
+        for r in range (rules.rows):
+            if board.grid[r][col] == 0:
+                lowest_empty = r
+        classic_row = replay(CLASSIC, item["moves"]).landing_row(col)
+        if row["parsed"] == lowest_empty or row["parsed"] == classic_row:
+            return "classic_gravity"
+    if abs(row["parsed"] - item["answer"]) == 1:
+        return "off_by_one"
+    return "other"   
 
+def error_type(row,item):
+    if not row["valid"]:
+        return "invalid"
+    if row["correct"]:
+        return "correct"
+    task = item["task"]
+    said = row["parsed"]
+    truth = item["answer"]
+    if task == "landing":
+        return landing_error(row,item)
+    if task =="winner":
+        if said == "none":
+            return "missed_win"
+        if truth == "none":
+            return "false_win"
+        return "wrong_player"
+    if task == "state":
+        if said == "empty":
+            return "missed_piece"
+        if truth == "empty":
+            return "invented_piece"
+        return "wrong_player"
+    if not row["legal"]:
+        return "illegal_move"
+    return "wrong_move"
+
+def error_table(rows,items):
+    groups = {}
+    for row in rows: 
+        key = (row["model"], row["task"], row["rules"], row["representation"])
+        if key not in groups:
+            groups[key] = {}
+        kind = error_type(row,items[row["id"]])
+        if kind not in groups[key]:
+            groups[key][kind] = 0
+        groups[key][kind] += 1
+    return groups
+
+def print_errors(groups):
+    for key in sorted(groups):
+        counts = groups[key]
+        n = sum(counts.values())
+        parts = []
+        for kind in sorted(counts):
+            if kind != "correct":
+                parts.append(f"{kind}={counts[kind]/n:.2f}")
+        print(f"{key[0]:14} {key[1]:8} {key[2]:8} {key[3]:6} "+" ".join(parts))
 
 def print_table(table, baselines):
     for t in table:
@@ -151,3 +214,5 @@ if __name__ == "__main__":
     print_table(accuracy_table(rows), chance_baselines(items))
     print()
     print_mcnemar(grid_vs_moves(rows))
+    print()
+    print_errors(error_table(rows,items))

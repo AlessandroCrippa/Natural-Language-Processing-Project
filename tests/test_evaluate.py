@@ -1,4 +1,5 @@
-from connect4.evaluate import accuracy_table, wilson, balanced_accuracy, chance_baselines, mcnemar_p, grid_vs_moves
+from connect4.evaluate import accuracy_table, wilson, balanced_accuracy, chance_baselines, mcnemar_p, grid_vs_moves, error_type
+from connect4.parse import score
 
 def test_wilson_known_values():
     low, high = wilson(8,10)
@@ -57,3 +58,18 @@ def test_grid_vs_moves_counts_pairs():
     t = grid_vs_moves(rows)[0]
     assert t["grid_only"] == 1
     assert t["moves_only"] == 2
+
+def test_inverted_landing_classic_gravity_error():
+    item = {"task":"landing","rules":"inverted","moves":[],"col":3,"answer":0}
+    assert error_type(score(item, "ANSWER: 5"), item) == "classic_gravity"
+    assert error_type(score(item, "ANSWER: 1"), item) == "off_by_one"
+    assert error_type(score(item, "ANSWER: 0"), item) == "correct"
+
+def test_winner_errors():
+    item = {"task":"winner","rules":"classic","moves":[],"answer":"X"}
+    assert error_type(score(item, "ANSWER: none"), item) == "missed_win"
+    assert error_type(score(item, "ANSWER: O"), item) == "wrong_player"
+
+def test_win_illegal_move():
+    item = {"task":"win","rules":"classic","moves":[0,1,0,1,0,1],"answer":0}
+    assert error_type(score(item, "ANSWER: 9"), item) == "illegal_move"
