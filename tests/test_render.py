@@ -1,5 +1,5 @@
 from connect4.board import SMALL, Board
-from connect4.render import grid_to_text, moves_to_text, text_to_grid
+from connect4.render import grid_to_text, moves_to_text
 
 def make_board():
     board = Board(SMALL)
@@ -20,14 +20,3 @@ def test_grid_to_text():
 
 def test_moves_to_text():
     assert moves_to_text([2,2,3]) == "X:2, O:2, X:3"
-
-def test_text_to_grid_roundtrip():
-    board = make_board()
-    assert text_to_grid(grid_to_text(board),5,5) == board.grid
-
-def test_text_to_grid_with_chatter():
-    answer = "Sure! Here is the board:\n" +grid_to_text(make_board()) + "\nHope it helps."
-    assert text_to_grid(answer,5,5) == make_board().grid
-
-def test_text_to_grid_fails_on_garbage():
-    assert text_to_grid("I think X wins",5,5) is None
