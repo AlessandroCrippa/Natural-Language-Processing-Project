@@ -3,6 +3,8 @@ import math
 
 from connect4.datasets import TASKS
 from connect4.parse import score
+from connect4.positions import replay
+from connect4.prompts import RULES_BY_NAME
 
 def load_items(data_dir="data"):
     items = {}
@@ -19,6 +21,7 @@ def load_results(path, items):
         for line in f: 
             row = json.loads(line)
             row.update(score(items[row["id"]], row["response"]))
+            row["answer"] = items[row["id"]]["answer"]
             rows.append(row)
     return rows
 
@@ -33,19 +36,75 @@ def accuracy_table(rows):
     for row in rows: 
         key = (row["model"], row["task"], row["rules"], row["representation"])
         if key not in groups:
-            groups[key] = {"n":0, "correct":0,"valid":0}
-        groups[key]["n"] += 1
-        if row["correct"]:
-            groups[key]["correct"]+=1
-        if row["valid"]:
-                    groups[key]["valid"]+=1
+            groups[key] = []
+        groups[key].append(row)
 
     table = []
     for key in sorted(groups):
-        g = groups[key]
-        low, high = wilson(g["correct"], g["n"])
-        table.append({"model":key[0], "task":key[1], "rules":key[2],"representation":key[3],
-                      "n":g["n"], "accuracy":g["correct"]/g["n"],
-                      "low":low, "high":high,"valid_rate":g["valid"]/g["n"]})
+        group = groups[key]
+        n = len(group)
+        correct = len([r for r in group if r["correct"]])
+        valid = len([r for r in group if r["valid"]])
+        low, high = wilson(correct, valid)
+        line = {"model":key[0], "task":key[1], "rules":key[2],"representation":key[3],
+                "n":n, "accuracy":correct/n, "low":low, "high":high,"valid_rate":valid/n}
+        if key[1] in ["winner","state"]:
+            line["balanced"] = balanced_accuracy(group)
+        table.append(line)
     return table
 
+def balanced_accuracy(rows):
+    per_answer = {}
+    for row in rows: 
+        answer = row["answer"]
+        if answer not in per_answer:
+            per_answer[answer] = {"n":0,"correct":0}
+        per_answer[answer]["n"] += 1
+        if row["correct"]:
+            per_answer[answer]["correct"] += 1
+    total = 0
+    for g in per_answer.values():
+        total += g["correct"] / g["n"]
+    return total / len(per_answer)
+
+def chance_baselines(items):
+    groups = {}
+    for item in items.values():
+        key = (item["task"], item["rules"])
+        if key not in groups:
+            groups[key] = []
+        groups[key].append(item)
+
+    baselines = {}
+    for key, group in groups.items():
+        task = key[0]
+        rules = RULES_BY_NAME[key[1]]
+        if task in ["winner", "state"]:
+            answers = [item["answer"] for item in group]
+            most = max(answers.count(a) for a in set(answers))
+            baselines[key] = most/len(group)
+        elif task == "landing":
+            baselines[key] = 1/rules.rows
+        else:
+            total = 0
+            for item in group:
+                total += 1 /len(replay(rules, item["moves"]).legal_moves())
+            baselines[key] = total / len(group)
+    return baselines
+
+def print_table(table, baselines):
+    for t in table:
+        line = (f"{t['model']:14} {t['task']:8} {t['rules']:8} {t['representation']:6} "
+                f"n={t['n']:3} acc={t['accuracy']:.2f} [{t['low']:.2f}, {t['high']:.2f}] "
+                f"valid={t['valid_rate']:.2f} base={baselines[(t['task'], t['rules'])]:.2f}")
+        if "balanced" in t:
+            line += f" balanced={t['balanced']:.2f}"
+        print(line)
+
+if __name__ == "__main__":
+    import glob
+    items = load_items()
+    rows=[]
+    for path in sorted(glob.glob("results/*.jsonl")):
+        rows += load_results(path,items)  
+    print_table(accuracy_table(rows), chance_baselines(items))

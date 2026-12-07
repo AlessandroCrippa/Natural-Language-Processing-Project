@@ -1,4 +1,4 @@
-from connect4.evaluate import accuracy_table, wilson
+from connect4.evaluate import accuracy_table, wilson, balanced_accuracy, chance_baselines
 
 def test_wilson_known_values():
     low, high = wilson(8,10)
@@ -19,3 +19,20 @@ def test_accuracy_table_groups():
     grid = [t for t in table if t["representation"] == "grid"][0]
     assert grid["n"] == 2
     assert grid["accuracy"] == 0.5
+
+def test_balanced_accuracy_punishes_constant_answer():
+    rows = [{"answer":"none","correct":True}] *3+[{"answer":"X","correct":False}]
+    assert balanced_accuracy(rows) == 0.5
+
+def test_chance_baselines():
+    items = {
+        "a":{"task":"winner","rules":"classic","moves":[],"answer":"none"},
+        "b":{"task":"winner","rules":"classic","moves":[],"answer":"none"},
+        "c":{"task":"winner","rules":"classic","moves":[],"answer":"X"},
+        "d":{"task":"landing","rules":"5x5-k3","moves":[],"answer":4},
+        "e":{"task":"win","rules":"classic","moves":[],"answer":3},
+    }
+    baselines = chance_baselines(items)
+    assert baselines[("winner","classic")] == 2/3
+    assert baselines[("landing","5x5-k3")] == 1/5
+    assert baselines[("win","classic")] == 1/7
