@@ -14,7 +14,7 @@ To have more details and see results, read the paper.
 
 ## Reproduce
 ```
-pip install pytest torch transformers
+pip install pytest torch transformers matplotlib
 pytest -q 
 PYTHONPATH=src python -m connect4.datasets  #generate data
 PYTHONPATH=src python -m connect4.evaluate  #obtain tables and tests from results/
