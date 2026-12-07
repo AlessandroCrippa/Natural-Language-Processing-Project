@@ -223,8 +223,6 @@ def print_bottom_rows(table):
         print(f"{t['model']:14} landing {t['rules']:8} {t['representation']:6}"
               f"says_bottom={t['said']:.2f} truth_bottom={t['truth']:.2f}")
 
-
-
 def print_table(table, baselines):
     for t in table:
         line = (f"{t['model']:14} {t['task']:8} {t['rules']:8} {t['representation']:6} "
