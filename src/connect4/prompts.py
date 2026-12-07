@@ -56,5 +56,6 @@ def build_prompt(item, representation="grid"):
     rules = RULES_BY_NAME[item["rules"]]
     if item["task"] == "state":
         representation = "moves"
-    parts = [describe_rules(rules), describe_position(item, rules, representation), question(item, rules)]
+    parts = [describe_rules(rules), describe_position(item, rules, representation), question(item, rules), 
+            "Do not explain your reasoning. Reply only with the ANSWER line."]
     return "\n\n".join(parts)

@@ -48,3 +48,4 @@ def accuracy_table(rows):
                       "n":g["n"], "accuracy":g["correct"]/g["n"],
                       "low":low, "high":high,"valid_rate":g["valid"]/g["n"]})
     return table
+

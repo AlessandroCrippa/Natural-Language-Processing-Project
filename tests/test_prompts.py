@@ -35,6 +35,10 @@ def test_every_prompt_asks_for_answer():
     for task in ["landing", "winner","state","win","block"]:
         assert "ANSWER:" in build_prompt(make_item(task, row=0, col=0))
 
+def test_every_prompt_says_do_not_explain():
+    for task in ["landing", "winner","state","win","block"]:
+        assert "Do not explain" in build_prompt(make_item(task, row=0, col=0))
+
 def test_state_prompt_asks_for_one_cell():
     prompt = build_prompt(make_item("state", row=5, col=3), "moves")
     assert "row 5, column 3" in prompt
