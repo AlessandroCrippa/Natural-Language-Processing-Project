@@ -11,6 +11,7 @@ To have more details and see results, read the paper.
 - results/: model answers used in the paper
 - notebook/: notebook to run models on Kaggle
 - tests: unit tests
+- figures: plots used in the paper
 
 ## Reproduce
 ```
