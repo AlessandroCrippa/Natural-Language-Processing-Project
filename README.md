@@ -17,7 +17,8 @@ To have more details and see results, read the paper.
 pip install pytest torch transformers matplotlib
 pytest -q 
 PYTHONPATH=src python -m connect4.datasets  #generate data
-PYTHONPATH=src python -m connect4.evaluate  #obtain tables and tests from results/
+PYTHONPATH=src python -m connect4.evaluate  #tables and tests from results/
+PYTHONPATH=src python -m connect4.figures   #figures
 ```
 To rerun the models, open notebook/run_kaggle.ipynb on Kaggle with T4 GPU and Internet on.
 Decoding is greedy, so the answers are deterministic. 
