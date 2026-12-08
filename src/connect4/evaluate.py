@@ -46,7 +46,7 @@ def accuracy_table(rows):
         n = len(group)
         correct = len([r for r in group if r["correct"]])
         valid = len([r for r in group if r["valid"]])
-        low, high = wilson(correct, valid)
+        low, high = wilson(correct, n)
         line = {"model":key[0], "task":key[1], "rules":key[2],"representation":key[3],
                 "n":n, "accuracy":correct/n, "low":low, "high":high,"valid_rate":valid/n}
         if key[1] in ["winner","state"]:
