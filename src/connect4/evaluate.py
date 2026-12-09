@@ -93,6 +93,30 @@ def chance_baselines(items):
             baselines[key] = total / len(group)
     return baselines
 
+def unplayed_baseline(items):
+    groups = {}
+    for item in items.values():
+        if item["task"] not in ["win","block"]:
+            continue
+        key = (item["task"],item["rules"])
+        if key not in groups:
+            groups[key] = []
+        groups[key].append(item)
+
+    baselines = {}
+    for key, group in groups.items():
+        rules = RULES_BY_NAME[key[1]]
+        total = 0
+        for item in group:
+            legal = replay(rules, item["moves"]).legal_moves()
+            unplayed = [c for c in legal if c not in item["moves"]]
+            if not unplayed:
+                unplayed = legal
+            if item["answer"] in unplayed:
+                total += 1/len(unplayed)
+        baselines[key] = total/len(group)
+    return baselines
+
 def mcnemar_p(b,c):
     n = b+c
     if n == 0:
@@ -245,3 +269,6 @@ if __name__ == "__main__":
     print_errors(error_table(rows,items))
     print()
     print_bottom_rows(bottow_row_rate(rows,items))
+    print()
+    for key, value in sorted(unplayed_baseline(items).items()):
+        print(f"unplayed baseline {key[0]:6} {key[1]:8} {value:.2f}")
