@@ -116,4 +116,7 @@ if __name__ == "__main__":
     os.makedirs("figures",exist_ok=True)
     plot_accuracy(accuracy_table(rows),chance_baselines(items),"figures/accuracy.pdf")
     plot_defaults(default_rates(rows,items),"figures/defaults.pdf")
+    rates = default_rates(rows,items)
+    for key in sorted(rates):
+        print(f"{key[0]:14} {key[1]:8} {key[2]:8} said={rates[key]['said']:.2f} truth={rates[key]['truth']:.2f}")
     print("saved both figures")
