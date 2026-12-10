@@ -19,7 +19,7 @@ def find_line(table,model,task,rules,representation):
     return None
 
 def plot_accuracy(table,baselines,out_path):
-    fig,axes = plt.subplots(2,5,figsize=(14,5.5),sharey=True)
+    fig,axes = plt.subplots(2,5,figsize=(10,4.5),sharey=True)
     width = 0.36
     for i in range(len(MODELS)):
         model = MODELS[i]
@@ -31,15 +31,15 @@ def plot_accuracy(table,baselines,out_path):
                 grid = find_line(table,model,task,rules,"grid")
                 moves = find_line(table,model,task,rules,"moves")
                 if grid is not None:
-                    ax.bar(x-width/2, grid["accuracy"],width,color="#8fd19e",label="grid" if x == 0 else None)
+                    ax.bar(x-width/2, grid["accuracy"],width,color="#257de0",label="grid" if x == 0 else None)
                     ax.errorbar(x-width/2,grid["accuracy"],yerr=[[grid["accuracy"]-grid["low"]], [grid["high"]-grid["accuracy"]]],color="black",capsize=3,linewidth=1)
                 if moves is not None:
-                    ax.bar(x+width/2, moves["accuracy"],width,color="white",edgecolor="#1b7a3d",hatch="//",linewidth=1.5, label="moves" if x == 0 else None)
+                    ax.bar(x+width/2, moves["accuracy"],width,color="white",edgecolor="#f47230",hatch="//",linewidth=1.5, label="moves" if x == 0 else None)
                     ax.errorbar(x+width/2,moves["accuracy"],yerr=[[moves["accuracy"]-moves["low"]], [moves["high"]-moves["accuracy"]]],color="black",capsize=3,linewidth=1)
                 base = baselines[(task,rules)]
                 ax.hlines(base, x-0.45,x+0.45,colors="gray",linestyles="dashed",label="chance" if x == 0 else None)
             ax.set_xticks(range(len(VARIANTS)))
-            ax.set_xticklabels(VARIANTS)
+            ax.set_xticklabels(VARIANTS, fontsize=7)
             ax.set_ylim(0,1)
             ax.spines["top"].set_visible(False)
             ax.spines["right"].set_visible(False)
