@@ -1,3 +1,4 @@
+"""Construction of the prompts: rules, position and question."""
 from connect4.board import CLASSIC, INVERTED, SMALL
 from connect4.positions import replay
 from connect4.render import grid_to_text, moves_to_text
@@ -5,6 +6,7 @@ from connect4.render import grid_to_text, moves_to_text
 RULES_BY_NAME = {"classic":CLASSIC, "5x5-k3":SMALL, "inverted":INVERTED}
 
 def describe_rules(rules):
+    """Describe the rules of the variant in natural language."""
     if rules.gravity == "down":
         gravity = "A piece dropped in a column falls to the lowest empty cell of that column."
     else: 
@@ -20,6 +22,7 @@ def describe_rules(rules):
     )
 
 def describe_position(item, rules, representation):
+    """Describe the position as a grid or a list of moves."""
     if representation == "grid":
         board = replay(rules, item["moves"])
         return "Current board (. = empty cell): \n"+ grid_to_text(board)
@@ -28,9 +31,11 @@ def describe_position(item, rules, representation):
     return "Moves played (player:column): "+moves_to_text(item["moves"])
 
 def player_to_move(item):
+    """Return 'X' or 'O', the player to move after the moves of the item."""
     return "X" if len(item["moves"]) %2 == 0 else "O"
 
 def question(item, rules):
+    """Return the question of the item's task and the required answer format."""
     task = item["task"]
     player = player_to_move(item)
     if task == "landing":
@@ -53,6 +58,7 @@ def question(item, rules):
     raise ValueError(f"Unknown task: {task}")
 
 def build_prompt(item, representation="grid"):
+    """Build the prompt for an item (state task will always use the list of moves)."""
     rules = RULES_BY_NAME[item["rules"]]
     if item["task"] == "state":
         representation = "moves"

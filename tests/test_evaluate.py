@@ -1,4 +1,4 @@
-from connect4.evaluate import accuracy_table, wilson, balanced_accuracy, chance_baselines, mcnemar_p, grid_vs_moves, error_type, bottow_row_rate, unplayed_baseline
+from connect4.evaluate import accuracy_table, wilson, balanced_accuracy, chance_baselines, mcnemar_p, grid_vs_moves, error_type, bottom_row_rate, unplayed_baseline
 from connect4.parse import score
 
 def test_wilson_known_values():
@@ -85,7 +85,7 @@ def test_bottom_row_rate():
         {"id":"b","model":"m","task":"landing","rules":"classic","representation":"grid","parsed":5},
     ]
 
-    t = bottow_row_rate(rows,items)[0]
+    t = bottom_row_rate(rows,items)[0]
     assert t["said"] == 1.0
     assert t["truth"] == 0.5
 

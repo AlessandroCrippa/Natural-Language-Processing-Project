@@ -1,3 +1,4 @@
+"""Figures of accuracy and default answers."""
 import glob
 import os
 import matplotlib
@@ -13,12 +14,14 @@ MODELS = ["qwen2.5-1.5b", "qwen2.5-3b"]
 VARIANTS = ["classic", "5x5-k3","inverted"]
 
 def find_line(table,model,task,rules,representation):
+    """Return the accuracy line for a model, task, variant and representation, or None."""
     for t in table:
         if (t["model"] == model and t["task"] == task and t["rules"] == rules and t["representation"] == representation):
             return t
     return None
 
 def plot_accuracy(table,baselines,out_path):
+    """Plot accuracy with Wilson intervals and chance baselines, one panel per model and task."""
     fig,axes = plt.subplots(2,5,figsize=(10,4.5),sharey=True)
     width = 0.36
     for i in range(len(MODELS)):
@@ -56,11 +59,13 @@ def plot_accuracy(table,baselines,out_path):
 DEFAULTS = {"landing":"bottom row","winner":"none","state":"empty"}
 
 def is_default(task,rules,value):
+    """Return True if value is the default answer of the task (bottom row, none, empty)."""
     if task == "landing":
         return value == RULES_BY_NAME[rules].rows -1
     return value == DEFAULTS[task]
 
 def default_rates(rows,items):
+    """Share of default answers and share of items where the default answer is correct."""
     groups = {}
     for row in rows:
         task = row["task"]
@@ -81,6 +86,7 @@ def default_rates(rows,items):
     return rates
 
 def plot_defaults(rates,out_path):
+    """Plot the share of default answers for each model, task and variant."""
     tasks = ["landing","winner","state"]
     fig,axes = plt.subplots(1,3,figsize=(11,3.5),sharey=True)
     width = 0.27

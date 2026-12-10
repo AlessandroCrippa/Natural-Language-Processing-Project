@@ -1,3 +1,4 @@
+"""Run a model on all datasets and save the answers, resuming if interrupted."""
 import json
 import os
 
@@ -7,6 +8,7 @@ from connect4.prompts import build_prompt
 REPRESENTATIONS = ["grid","moves"]
 
 def load_items(path, limit=None):
+    """Load the items of a dataset, keeping only the first limit per variant if given."""
     items = []
     with open(path) as f:
         for line in f:
@@ -17,6 +19,7 @@ def load_items(path, limit=None):
     return items
 
 def already_done(out_path):
+    """Return the (id, representation) pairs already saved in out_path."""
     done = set()
     if os.path.exists(out_path):
         with open(out_path) as f: 
@@ -26,6 +29,7 @@ def already_done(out_path):
     return done
 
 def run(model, model_name, out_path, data_dir="data", limit=None, batch_size=16):
+    """Ask the model every item not yet answered and append the answers to out_path."""
     done = already_done(out_path)
     with open(out_path, "a") as out:
         for task in TASKS:

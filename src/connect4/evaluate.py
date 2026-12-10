@@ -1,3 +1,4 @@
+"""Analysis of the results: accuracy, baseline, McNemar tests and errors."""
 import json
 import math
 
@@ -8,6 +9,7 @@ from connect4.prompts import RULES_BY_NAME
 from connect4.board import CLASSIC
 
 def load_items(data_dir="data"):
+    """Load all items of all tasks, indexed by id."""
     items = {}
     for task in TASKS:
         with open(f"{data_dir}/{task}.jsonl") as f:
@@ -17,6 +19,7 @@ def load_items(data_dir="data"):
     return items
 
 def load_results(path, items):
+    """Load the answers of a model and add the score of each one."""
     rows = []
     with open(path) as f:
         for line in f: 
@@ -27,12 +30,14 @@ def load_results(path, items):
     return rows
 
 def wilson(k, n, z=1.96):
+    """Return the Wilson confidence interval for k successes out of n."""
     p = k/n
     centre = (p+z*z / (2*n)) / (1+z*z /n)
     half = z * math.sqrt(p*(1-p) /n +z*z / (4*n*n)) / (1+z*z/n)
     return max(0.0, centre-half), min(1.0, centre+half)
 
 def accuracy_table(rows):
+    """Accuracy with Wilson interval for each model, task, variant and representation."""
     groups = {}
     for row in rows: 
         key = (row["model"], row["task"], row["rules"], row["representation"])
@@ -55,6 +60,7 @@ def accuracy_table(rows):
     return table
 
 def balanced_accuracy(rows):
+    """Mean of the accuracies computed separately for each correct answer."""
     per_answer = {}
     for row in rows: 
         answer = row["answer"]
@@ -69,6 +75,7 @@ def balanced_accuracy(rows):
     return total / len(per_answer)
 
 def chance_baselines(items):
+    """Chance accuracy for each task and variant (random answer or most common answer)."""
     groups = {}
     for item in items.values():
         key = (item["task"], item["rules"])
@@ -94,6 +101,7 @@ def chance_baselines(items):
     return baselines
 
 def unplayed_baseline(items):
+    """Accuracy of picking at random among unplayed legal columns, for win and block."""
     groups = {}
     for item in items.values():
         if item["task"] not in ["win","block"]:
@@ -118,6 +126,7 @@ def unplayed_baseline(items):
     return baselines
 
 def mcnemar_p(b,c):
+    """Two sided exact McNemar p-value from the two discordant counts."""
     n = b+c
     if n == 0:
         return 1.0
@@ -127,6 +136,7 @@ def mcnemar_p(b,c):
     return min(1.0, 2*tail/2**n)
 
 def grid_vs_moves(rows):
+    """Compare grid and moves on the same items with the McNemar tests."""
     pairs = {}
     for row in rows:
         if row["task"] == "state":
@@ -152,11 +162,13 @@ def grid_vs_moves(rows):
     return table
 
 def print_mcnemar(table):
+    """Print the McNemar table."""
     for t in table:
         print(f"{t['model']:14} {t['task']:8} {t['rules']:8} "
               f"grid_only={t['grid_only']:3} moves_only={t['moves_only']:3} p={t['p']:.4f}")
 
 def landing_error(row,item):
+    """Classify a wrong landing answer: classic gravity, off by one or other."""
     rules = RULES_BY_NAME[item["rules"]]
     col = item["col"]
     if rules.gravity == "up":
@@ -173,6 +185,7 @@ def landing_error(row,item):
     return "other"   
 
 def error_type(row,item):
+    """Classify an answer as correct, invalid or a task specific error type."""
     if not row["valid"]:
         return "invalid"
     if row["correct"]:
@@ -199,6 +212,7 @@ def error_type(row,item):
     return "wrong_move"
 
 def error_table(rows,items):
+    """Count the error types for each model, task, variant and representation."""
     groups = {}
     for row in rows: 
         key = (row["model"], row["task"], row["rules"], row["representation"])
@@ -211,6 +225,7 @@ def error_table(rows,items):
     return groups
 
 def print_errors(groups):
+    """Print the share of each error type."""
     for key in sorted(groups):
         counts = groups[key]
         n = sum(counts.values())
@@ -220,7 +235,8 @@ def print_errors(groups):
                 parts.append(f"{kind}={counts[kind]/n:.2f}")
         print(f"{key[0]:14} {key[1]:8} {key[2]:8} {key[3]:6} "+" ".join(parts))
 
-def bottow_row_rate(rows,items):
+def bottom_row_rate(rows,items):
+    """How often the model answers the bottom row on landing, and how often it is correct."""
     groups = {}
     for row in rows:
         if row["task"] != "landing":
@@ -243,11 +259,13 @@ def bottow_row_rate(rows,items):
     return table
 
 def print_bottom_rows(table):
+    """Print the bottom row table."""
     for t in table:
         print(f"{t['model']:14} landing {t['rules']:8} {t['representation']:6}"
               f"says_bottom={t['said']:.2f} truth_bottom={t['truth']:.2f}")
 
 def print_table(table, baselines):
+    """Print the accuracy table with baselines."""
     for t in table:
         line = (f"{t['model']:14} {t['task']:8} {t['rules']:8} {t['representation']:6} "
                 f"n={t['n']:3} acc={t['accuracy']:.2f} [{t['low']:.2f}, {t['high']:.2f}] "
@@ -263,12 +281,12 @@ if __name__ == "__main__":
     for path in sorted(glob.glob("results/*.jsonl")):
         rows += load_results(path,items)  
     print_table(accuracy_table(rows), chance_baselines(items))
-    print()
+    print("--------------------------------")
     print_mcnemar(grid_vs_moves(rows))
-    print()
+    print("--------------------------------")
     print_errors(error_table(rows,items))
-    print()
-    print_bottom_rows(bottow_row_rate(rows,items))
-    print()
+    print("--------------------------------")
+    print_bottom_rows(bottom_row_rate(rows,items))
+    print("--------------------------------")
     for key, value in sorted(unplayed_baseline(items).items()):
         print(f"unplayed baseline {key[0]:6} {key[1]:8} {value:.2f}")

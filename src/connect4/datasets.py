@@ -1,3 +1,4 @@
+"""Generation of five datasets (one jsonl file per task in data/)."""
 import json
 import random
 from pathlib import Path
@@ -11,11 +12,13 @@ WINNER_NAMES = {0:"none", 1:"X", 2:"O"}
 CELL_NAMES = {0:"empty", 1:"X",2:"O"}
 
 def landing_item(rules, rng):
+    """Make a landing item with a position, a legal column and the row where the piece lands."""
     board = random_position(rules, rng)
     col = rng.choice(board.legal_moves())
     return {"moves":board.moves, "col":col, "answer":board.landing_row(col)}
 
 def winner_item(rules, rng):
+    """Make a winner item: half from finished games, half from games in progress."""
     if rng.random() < 0.5:
         board = random_game(rules, rng)
     else:
@@ -24,9 +27,11 @@ def winner_item(rules, rng):
     return {"moves":board.moves, "answer":WINNER_NAMES[winner]}
 
 def state_item(rules, rng):
+    """Make a state item: a cell whose content is X, O or empty with equal probability."""
     while True:    
         board = random_position(rules, rng)
         target = rng.choice([0,1,2])
+        # empty cells are always landing cells, so they are next to pieces
         if target == 0:
             col = rng.choice(board.legal_moves())
             row = board.landing_row(col)
@@ -41,6 +46,7 @@ def state_item(rules, rng):
             return {"moves":board.moves,"row":row,"col":col,"answer":CELL_NAMES[target]}
 
 def puzzle_item(rules, rng, kind):
+    """Make a win or block item with exactly one solution."""
     while True: 
         board = random_position(rules, rng)
         opponent = 2 if board.player == 1 else 1
@@ -52,6 +58,7 @@ def puzzle_item(rules, rng, kind):
             return {"moves":board.moves, "answer":theirs[0]}
 
 def make_items(task, rules, n, rng):
+    """Generate n distinct items of a task for one rule variant."""
     items = []
     seen = set()
     while len(items) < n: 
@@ -76,6 +83,7 @@ def make_items(task, rules, n, rng):
     return items
 
 def main(n=150, seed=42, out_dir="data"):
+    """Write all datasets to out_dir with a fixed seed."""
     rng = random.Random(seed)
     Path(out_dir).mkdir(exist_ok=True)
     for task in TASKS:

@@ -1,15 +1,18 @@
+"""Parsing and scoring of the model answers."""
 import re
 
 from connect4.positions import replay
 from connect4.prompts import RULES_BY_NAME
 
 def after_answer(text):
+    """Return the text after 'ANSWER:', or None if it is missing."""
     match = re.search(r"answer\s*:", text, re.IGNORECASE)
     if match is None: 
         return None
     return text[match.end():]
 
 def parse_number(text):
+    """Return the first number after 'ANSWER:', or None."""
     rest = after_answer(text)
     if rest is None:
         return None
@@ -19,6 +22,7 @@ def parse_number(text):
     return int(match.group())
 
 def parse_winner(text):
+    """Return 'X', 'O' or 'none' from the answer, or None."""
     rest = after_answer(text)
     if rest is None: 
         return None
@@ -31,6 +35,7 @@ def parse_winner(text):
     return word.upper()
 
 def parse_cell(text):
+    """Return 'X', 'O' or 'empty' from the answer, or None."""
     rest = after_answer(text)
     if rest is None: 
         return None
@@ -43,6 +48,7 @@ def parse_cell(text):
     return word.upper()
 
 def score(item, response):
+    """Parse a response and say if it is valid, correct, and for win and block, legal."""
     rules = RULES_BY_NAME[item["rules"]]
     task = item["task"]
     if task == "winner":
