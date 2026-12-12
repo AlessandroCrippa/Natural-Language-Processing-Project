@@ -13,7 +13,6 @@ To have more details and see results, read the paper "report.pdf".
 - tests/: unit tests
 - figures/: plots used in the paper
 - report.pdf: the paper
-- slide_NLP.pdf: presentation of the project
 
 ## Reproduce
 ```
