@@ -10,7 +10,6 @@ To have more details and see results, read the paper "report.pdf".
 - data/: generated datasets 
 - results/: model answers used in the paper
 - notebook/: notebook to run models on Kaggle
-- tests/: unit tests
 - figures/: plots used in the paper
 - report.pdf: the paper
 - slide_NLP.pdf: presentation of the project
